@@ -1,0 +1,14 @@
+.root { display: contents; }
+/* Three surface levels: the rail is darkest, the page sits above it, and cards rise above the page. Tokens only. */
+.root :global(.astryx-app-shell) { background: var(--color-background-body); }
+.root :global(.astryx-layout-panel) { background: var(--color-background-sidebar); border-inline-end: var(--border-width) solid var(--color-border); }
+.root :global(.astryx-side-nav) { background: var(--color-background-sidebar); }
+/* A faint mint and sky glow at the top of the main area. It extends under the page padding so it has no edge. */
+.glow { min-height: 100%; margin: calc(-1 * var(--spacing-6)); padding: var(--spacing-6); background:
+  radial-gradient(55% 300px at 30% 0, color-mix(in srgb, var(--color-accent) 9%, transparent), transparent 72%),
+  radial-gradient(45% 280px at 80% 0, color-mix(in srgb, var(--color-info) 8%, transparent), transparent 72%); }
+.mobileOnly { display: contents; }
+@media (min-width: 900px) { .mobileOnly { display: none; } }
+.avatarButton { display: inline-flex; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.avatarButton:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.footLinks a { color: var(--color-text-secondary); }

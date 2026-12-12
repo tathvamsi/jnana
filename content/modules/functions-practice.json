@@ -1,0 +1,13 @@
+{
+  "id": "functions-practice",
+  "title": "Practice: functions",
+  "kind": "practice",
+  "summary": "Drills on writing and using functions.",
+  "lessons": [
+    "practice-function-basic",
+    "practice-arrow",
+    "practice-default",
+    "practice-closure",
+    "practice-callback"
+  ]
+}

@@ -1,0 +1,10 @@
+/* Astryx, then the Nila theme. Nothing else: components style themselves from theme tokens. */
+@import "@astryxdesign/core/reset.css";
+@import "@astryxdesign/core/astryx.css";
+@import "../themes/nila.css";
+
+body {
+  background: var(--color-background-body);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-body);
+}

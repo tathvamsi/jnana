@@ -1,0 +1,17 @@
+{
+  "id": "modern-project",
+  "title": "Project: a quiz game",
+  "kind": "project",
+  "summary": "Put it all together in a quiz that scores the player.",
+  "projectDemoUrl": "https://jnana.example/demos/quiz-game",
+  "lessons": [
+    "js-modules",
+    "js-classes",
+    "js-inheritance",
+    "js-iterators-generators",
+    "js-map-set",
+    "js-immutability-pure",
+    "js-dates-regex",
+    "js-project-quiz"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "basics-practice",
+  "title": "Practice: values and operators",
+  "kind": "practice",
+  "summary": "Short drills on variables, types and operators.",
+  "lessons": [
+    "practice-variables",
+    "practice-types",
+    "practice-operators",
+    "practice-strings",
+    "practice-math"
+  ]
+}

@@ -1,0 +1,2049 @@
+{
+  "id": "practice-operators",
+  "title": "Drill: even or odd",
+  "topic": "use remainder and strict equality to determine even or odd",
+  "level": "beginner",
+  "language": "javascript",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "The remainder operator tells us what is left after division. It is written with a percent sign. Even numbers divide by two with no remainder, so this operator gives us a compact way to classify a number as even or odd. Keep the code editor open as we go. You can pause at any point and try the same steps yourself.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "The",
+          "file": "index.js",
+          "text": "const number = 14;\nconst remainder = number % 2;\nconst isEven = remainder === 0;\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-operators/beat-0-b67bedb8.wav",
+        "durationMs": 20515,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 80
+          },
+          {
+            "w": "remainder",
+            "startMs": 80,
+            "endMs": 380
+          },
+          {
+            "w": "operator",
+            "startMs": 380,
+            "endMs": 760
+          },
+          {
+            "w": "tells",
+            "startMs": 760,
+            "endMs": 1320
+          },
+          {
+            "w": "us",
+            "startMs": 1320,
+            "endMs": 1600
+          },
+          {
+            "w": "what",
+            "startMs": 1600,
+            "endMs": 1800
+          },
+          {
+            "w": "is",
+            "startMs": 1800,
+            "endMs": 1920
+          },
+          {
+            "w": "left",
+            "startMs": 1920,
+            "endMs": 2120
+          },
+          {
+            "w": "after",
+            "startMs": 2120,
+            "endMs": 2620
+          },
+          {
+            "w": "division.",
+            "startMs": 2620,
+            "endMs": 2820
+          },
+          {
+            "w": "It",
+            "startMs": 3700,
+            "endMs": 3820
+          },
+          {
+            "w": "is",
+            "startMs": 3820,
+            "endMs": 3920
+          },
+          {
+            "w": "written",
+            "startMs": 3920,
+            "endMs": 4180
+          },
+          {
+            "w": "with",
+            "startMs": 4180,
+            "endMs": 4500
+          },
+          {
+            "w": "a",
+            "startMs": 4500,
+            "endMs": 4600
+          },
+          {
+            "w": "percent",
+            "startMs": 4600,
+            "endMs": 4880
+          },
+          {
+            "w": "sign.",
+            "startMs": 4880,
+            "endMs": 5300
+          },
+          {
+            "w": "Even",
+            "startMs": 6160,
+            "endMs": 6160
+          },
+          {
+            "w": "numbers",
+            "startMs": 6160,
+            "endMs": 6520
+          },
+          {
+            "w": "divide",
+            "startMs": 6520,
+            "endMs": 6800
+          },
+          {
+            "w": "by",
+            "startMs": 6800,
+            "endMs": 7200
+          },
+          {
+            "w": "two",
+            "startMs": 7200,
+            "endMs": 7480
+          },
+          {
+            "w": "with",
+            "startMs": 7480,
+            "endMs": 7760
+          },
+          {
+            "w": "no",
+            "startMs": 7760,
+            "endMs": 7960
+          },
+          {
+            "w": "remainder,",
+            "startMs": 7960,
+            "endMs": 8300
+          },
+          {
+            "w": "so",
+            "startMs": 8860,
+            "endMs": 9040
+          },
+          {
+            "w": "this",
+            "startMs": 9040,
+            "endMs": 9180
+          },
+          {
+            "w": "operator",
+            "startMs": 9180,
+            "endMs": 9540
+          },
+          {
+            "w": "gives",
+            "startMs": 9540,
+            "endMs": 9920
+          },
+          {
+            "w": "us",
+            "startMs": 9920,
+            "endMs": 10120
+          },
+          {
+            "w": "a",
+            "startMs": 10120,
+            "endMs": 10240
+          },
+          {
+            "w": "compact",
+            "startMs": 10240,
+            "endMs": 10440
+          },
+          {
+            "w": "way",
+            "startMs": 10440,
+            "endMs": 10900
+          },
+          {
+            "w": "to",
+            "startMs": 10900,
+            "endMs": 11080
+          },
+          {
+            "w": "classify",
+            "startMs": 11080,
+            "endMs": 11400
+          },
+          {
+            "w": "a",
+            "startMs": 11400,
+            "endMs": 11800
+          },
+          {
+            "w": "number",
+            "startMs": 11800,
+            "endMs": 12060
+          },
+          {
+            "w": "as",
+            "startMs": 12060,
+            "endMs": 12340
+          },
+          {
+            "w": "even",
+            "startMs": 12340,
+            "endMs": 12720
+          },
+          {
+            "w": "or",
+            "startMs": 12720,
+            "endMs": 12980
+          },
+          {
+            "w": "odd.",
+            "startMs": 12980,
+            "endMs": 13320
+          },
+          {
+            "w": "Keep",
+            "startMs": 14140,
+            "endMs": 14220
+          },
+          {
+            "w": "the",
+            "startMs": 14220,
+            "endMs": 14420
+          },
+          {
+            "w": "code",
+            "startMs": 14420,
+            "endMs": 14620
+          },
+          {
+            "w": "editor",
+            "startMs": 14620,
+            "endMs": 15020
+          },
+          {
+            "w": "open",
+            "startMs": 15020,
+            "endMs": 15380
+          },
+          {
+            "w": "as",
+            "startMs": 15380,
+            "endMs": 15820
+          },
+          {
+            "w": "we",
+            "startMs": 15820,
+            "endMs": 15960
+          },
+          {
+            "w": "go.",
+            "startMs": 15960,
+            "endMs": 16220
+          },
+          {
+            "w": "You",
+            "startMs": 16960,
+            "endMs": 17100
+          },
+          {
+            "w": "can",
+            "startMs": 17100,
+            "endMs": 17220
+          },
+          {
+            "w": "pause",
+            "startMs": 17220,
+            "endMs": 17460
+          },
+          {
+            "w": "at",
+            "startMs": 17460,
+            "endMs": 17760
+          },
+          {
+            "w": "any",
+            "startMs": 17760,
+            "endMs": 17920
+          },
+          {
+            "w": "point",
+            "startMs": 17920,
+            "endMs": 18220
+          },
+          {
+            "w": "and",
+            "startMs": 18220,
+            "endMs": 18640
+          },
+          {
+            "w": "try",
+            "startMs": 18640,
+            "endMs": 18820
+          },
+          {
+            "w": "the",
+            "startMs": 18820,
+            "endMs": 19040
+          },
+          {
+            "w": "same",
+            "startMs": 19040,
+            "endMs": 19280
+          },
+          {
+            "w": "steps",
+            "startMs": 19280,
+            "endMs": 19600
+          },
+          {
+            "w": "yourself.",
+            "startMs": 19600,
+            "endMs": 19880
+          }
+        ]
+      }
+    },
+    {
+      "say": "For example, 8 divided by 2 leaves zero, while 9 divided by 2 leaves one. In JavaScript, value % 2 calculates that remainder. Compare it with zero using strict equality to get a boolean answer. Take this one line at a time. Notice the punctuation as well as the words; both affect what JavaScript does.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "For",
+          "file": "index.js",
+          "text": "const label = isEven ? \"even\" : \"odd\";\nconsole.log(number, label);\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-operators/beat-1-8dfa0dd6.wav",
+        "durationMs": 21539,
+        "words": [
+          {
+            "w": "For",
+            "startMs": 0,
+            "endMs": 120
+          },
+          {
+            "w": "example,",
+            "startMs": 120,
+            "endMs": 400
+          },
+          {
+            "w": "8",
+            "startMs": 860,
+            "endMs": 1000
+          },
+          {
+            "w": "divided",
+            "startMs": 1000,
+            "endMs": 1300
+          },
+          {
+            "w": "by",
+            "startMs": 1300,
+            "endMs": 1660
+          },
+          {
+            "w": "2",
+            "startMs": 1660,
+            "endMs": 1920
+          },
+          {
+            "w": "leaves",
+            "startMs": 1920,
+            "endMs": 2120
+          },
+          {
+            "w": "zero,",
+            "startMs": 2120,
+            "endMs": 3040
+          },
+          {
+            "w": "while",
+            "startMs": 3040,
+            "endMs": 3240
+          },
+          {
+            "w": "9",
+            "startMs": 3240,
+            "endMs": 3540
+          },
+          {
+            "w": "divided",
+            "startMs": 3540,
+            "endMs": 3920
+          },
+          {
+            "w": "by",
+            "startMs": 3920,
+            "endMs": 4260
+          },
+          {
+            "w": "2",
+            "startMs": 4260,
+            "endMs": 4520
+          },
+          {
+            "w": "leaves",
+            "startMs": 4520,
+            "endMs": 4860
+          },
+          {
+            "w": "one.",
+            "startMs": 4860,
+            "endMs": 5980
+          },
+          {
+            "w": "In",
+            "startMs": 5980,
+            "endMs": 5980
+          },
+          {
+            "w": "JavaScript,",
+            "startMs": 5980,
+            "endMs": 6260
+          },
+          {
+            "w": "value",
+            "startMs": 7040,
+            "endMs": 7400
+          },
+          {
+            "w": "%",
+            "startMs": 7400,
+            "endMs": 7680
+          },
+          {
+            "w": "2",
+            "startMs": 7680,
+            "endMs": 8060
+          },
+          {
+            "w": "calculates",
+            "startMs": 8060,
+            "endMs": 8480
+          },
+          {
+            "w": "that",
+            "startMs": 8480,
+            "endMs": 9000
+          },
+          {
+            "w": "remainder.",
+            "startMs": 9000,
+            "endMs": 9260
+          },
+          {
+            "w": "Compare",
+            "startMs": 10220,
+            "endMs": 10400
+          },
+          {
+            "w": "it",
+            "startMs": 10400,
+            "endMs": 10660
+          },
+          {
+            "w": "with",
+            "startMs": 10660,
+            "endMs": 10760
+          },
+          {
+            "w": "zero",
+            "startMs": 10760,
+            "endMs": 11080
+          },
+          {
+            "w": "using",
+            "startMs": 11080,
+            "endMs": 11560
+          },
+          {
+            "w": "strict",
+            "startMs": 11560,
+            "endMs": 11860
+          },
+          {
+            "w": "equality",
+            "startMs": 11860,
+            "endMs": 12200
+          },
+          {
+            "w": "to",
+            "startMs": 12200,
+            "endMs": 12820
+          },
+          {
+            "w": "get",
+            "startMs": 12820,
+            "endMs": 12940
+          },
+          {
+            "w": "a",
+            "startMs": 12940,
+            "endMs": 13000
+          },
+          {
+            "w": "boolean",
+            "startMs": 13000,
+            "endMs": 13220
+          },
+          {
+            "w": "answer.",
+            "startMs": 13220,
+            "endMs": 13660
+          },
+          {
+            "w": "Take",
+            "startMs": 14520,
+            "endMs": 14600
+          },
+          {
+            "w": "this",
+            "startMs": 14600,
+            "endMs": 14880
+          },
+          {
+            "w": "one",
+            "startMs": 14880,
+            "endMs": 15080
+          },
+          {
+            "w": "line",
+            "startMs": 15080,
+            "endMs": 15280
+          },
+          {
+            "w": "at",
+            "startMs": 15280,
+            "endMs": 15580
+          },
+          {
+            "w": "a",
+            "startMs": 15580,
+            "endMs": 15620
+          },
+          {
+            "w": "time.",
+            "startMs": 15620,
+            "endMs": 15960
+          },
+          {
+            "w": "Notice",
+            "startMs": 16560,
+            "endMs": 16760
+          },
+          {
+            "w": "the",
+            "startMs": 16760,
+            "endMs": 16980
+          },
+          {
+            "w": "punctuation",
+            "startMs": 16980,
+            "endMs": 17440
+          },
+          {
+            "w": "as",
+            "startMs": 17440,
+            "endMs": 17960
+          },
+          {
+            "w": "well",
+            "startMs": 17960,
+            "endMs": 18140
+          },
+          {
+            "w": "as",
+            "startMs": 18140,
+            "endMs": 18320
+          },
+          {
+            "w": "the",
+            "startMs": 18320,
+            "endMs": 18440
+          },
+          {
+            "w": "words;",
+            "startMs": 18440,
+            "endMs": 18660
+          },
+          {
+            "w": "both",
+            "startMs": 19260,
+            "endMs": 19420
+          },
+          {
+            "w": "affect",
+            "startMs": 19420,
+            "endMs": 19760
+          },
+          {
+            "w": "what",
+            "startMs": 19760,
+            "endMs": 20100
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 20100,
+            "endMs": 20480
+          },
+          {
+            "w": "does.",
+            "startMs": 20480,
+            "endMs": 21100
+          }
+        ]
+      }
+    },
+    {
+      "say": "The expression number % 2 does not calculate a percentage. It calculates a remainder. The strict comparison === produces true when the remainder is exactly zero and false otherwise. Naming the boolean isEven makes the result self-explanatory. Before we run it, make a prediction. Even a wrong guess gives us something useful to compare with the result.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "The"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-operators/beat-2-fa491f9f.wav",
+        "durationMs": 23395,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 100
+          },
+          {
+            "w": "expression",
+            "startMs": 100,
+            "endMs": 480
+          },
+          {
+            "w": "number",
+            "startMs": 480,
+            "endMs": 900
+          },
+          {
+            "w": "%",
+            "startMs": 900,
+            "endMs": 1250
+          },
+          {
+            "w": "2",
+            "startMs": 1250,
+            "endMs": 1600
+          },
+          {
+            "w": "does",
+            "startMs": 1600,
+            "endMs": 2080
+          },
+          {
+            "w": "not",
+            "startMs": 2080,
+            "endMs": 2260
+          },
+          {
+            "w": "calculate",
+            "startMs": 2260,
+            "endMs": 2660
+          },
+          {
+            "w": "a",
+            "startMs": 2660,
+            "endMs": 2860
+          },
+          {
+            "w": "percentage.",
+            "startMs": 2860,
+            "endMs": 3220
+          },
+          {
+            "w": "It",
+            "startMs": 4120,
+            "endMs": 4160
+          },
+          {
+            "w": "calculates",
+            "startMs": 4160,
+            "endMs": 4420
+          },
+          {
+            "w": "a",
+            "startMs": 4420,
+            "endMs": 4880
+          },
+          {
+            "w": "remainder.",
+            "startMs": 4880,
+            "endMs": 5100
+          },
+          {
+            "w": "The",
+            "startMs": 6180,
+            "endMs": 6180
+          },
+          {
+            "w": "strict",
+            "startMs": 6180,
+            "endMs": 6400
+          },
+          {
+            "w": "comparison",
+            "startMs": 6400,
+            "endMs": 6860
+          },
+          {
+            "w": "===",
+            "startMs": 6860,
+            "endMs": 8100
+          },
+          {
+            "w": "produces",
+            "startMs": 8100,
+            "endMs": 8760
+          },
+          {
+            "w": "true",
+            "startMs": 8760,
+            "endMs": 9100
+          },
+          {
+            "w": "when",
+            "startMs": 9100,
+            "endMs": 9660
+          },
+          {
+            "w": "the",
+            "startMs": 9660,
+            "endMs": 9760
+          },
+          {
+            "w": "remainder",
+            "startMs": 9760,
+            "endMs": 10040
+          },
+          {
+            "w": "is",
+            "startMs": 10040,
+            "endMs": 10400
+          },
+          {
+            "w": "exactly",
+            "startMs": 10400,
+            "endMs": 10800
+          },
+          {
+            "w": "zero",
+            "startMs": 10800,
+            "endMs": 11340
+          },
+          {
+            "w": "and",
+            "startMs": 11340,
+            "endMs": 11640
+          },
+          {
+            "w": "false",
+            "startMs": 11640,
+            "endMs": 11820
+          },
+          {
+            "w": "otherwise.",
+            "startMs": 11820,
+            "endMs": 12220
+          },
+          {
+            "w": "Naming",
+            "startMs": 13360,
+            "endMs": 13500
+          },
+          {
+            "w": "the",
+            "startMs": 13500,
+            "endMs": 13720
+          },
+          {
+            "w": "boolean",
+            "startMs": 13720,
+            "endMs": 13940
+          },
+          {
+            "w": "isEven",
+            "startMs": 13940,
+            "endMs": 14500
+          },
+          {
+            "w": "makes",
+            "startMs": 14500,
+            "endMs": 14780
+          },
+          {
+            "w": "the",
+            "startMs": 14780,
+            "endMs": 15020
+          },
+          {
+            "w": "result",
+            "startMs": 15020,
+            "endMs": 15280
+          },
+          {
+            "w": "self-explanatory.",
+            "startMs": 15280,
+            "endMs": 17180
+          },
+          {
+            "w": "Before",
+            "startMs": 17180,
+            "endMs": 17440
+          },
+          {
+            "w": "we",
+            "startMs": 17440,
+            "endMs": 17600
+          },
+          {
+            "w": "run",
+            "startMs": 17600,
+            "endMs": 17760
+          },
+          {
+            "w": "it,",
+            "startMs": 17760,
+            "endMs": 17960
+          },
+          {
+            "w": "make",
+            "startMs": 18220,
+            "endMs": 18380
+          },
+          {
+            "w": "a",
+            "startMs": 18380,
+            "endMs": 18500
+          },
+          {
+            "w": "prediction.",
+            "startMs": 18500,
+            "endMs": 18700
+          },
+          {
+            "w": "Even",
+            "startMs": 19840,
+            "endMs": 19860
+          },
+          {
+            "w": "a",
+            "startMs": 19860,
+            "endMs": 20000
+          },
+          {
+            "w": "wrong",
+            "startMs": 20000,
+            "endMs": 20220
+          },
+          {
+            "w": "guess",
+            "startMs": 20220,
+            "endMs": 20560
+          },
+          {
+            "w": "gives",
+            "startMs": 20560,
+            "endMs": 20900
+          },
+          {
+            "w": "us",
+            "startMs": 20900,
+            "endMs": 21060
+          },
+          {
+            "w": "something",
+            "startMs": 21060,
+            "endMs": 21360
+          },
+          {
+            "w": "useful",
+            "startMs": 21360,
+            "endMs": 21640
+          },
+          {
+            "w": "to",
+            "startMs": 21640,
+            "endMs": 22000
+          },
+          {
+            "w": "compare",
+            "startMs": 22000,
+            "endMs": 22240
+          },
+          {
+            "w": "with",
+            "startMs": 22240,
+            "endMs": 22560
+          },
+          {
+            "w": "the",
+            "startMs": 22560,
+            "endMs": 22680
+          },
+          {
+            "w": "result.",
+            "startMs": 22680,
+            "endMs": 22920
+          }
+        ]
+      }
+    },
+    {
+      "say": "We can also use a conditional expression or if statement to choose a word, but first keep the calculation separate. Separating the remainder from the comparison makes it easier to inspect each result when a program behaves unexpectedly. Look at the output beside the code. We are checking one idea at a time, so it is easier to see what changed.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-operators/beat-3-2c81771e.wav",
+        "durationMs": 21667,
+        "words": [
+          {
+            "w": "We",
+            "startMs": 0,
+            "endMs": 100
+          },
+          {
+            "w": "can",
+            "startMs": 100,
+            "endMs": 180
+          },
+          {
+            "w": "also",
+            "startMs": 180,
+            "endMs": 380
+          },
+          {
+            "w": "use",
+            "startMs": 380,
+            "endMs": 740
+          },
+          {
+            "w": "a",
+            "startMs": 740,
+            "endMs": 880
+          },
+          {
+            "w": "conditional",
+            "startMs": 880,
+            "endMs": 1100
+          },
+          {
+            "w": "expression",
+            "startMs": 1100,
+            "endMs": 1820
+          },
+          {
+            "w": "or",
+            "startMs": 2380,
+            "endMs": 2520
+          },
+          {
+            "w": "if",
+            "startMs": 2520,
+            "endMs": 2720
+          },
+          {
+            "w": "statement",
+            "startMs": 2720,
+            "endMs": 2980
+          },
+          {
+            "w": "to",
+            "startMs": 2980,
+            "endMs": 3320
+          },
+          {
+            "w": "choose",
+            "startMs": 3320,
+            "endMs": 3520
+          },
+          {
+            "w": "a",
+            "startMs": 3520,
+            "endMs": 3680
+          },
+          {
+            "w": "word,",
+            "startMs": 3680,
+            "endMs": 3920
+          },
+          {
+            "w": "but",
+            "startMs": 4460,
+            "endMs": 4600
+          },
+          {
+            "w": "first",
+            "startMs": 4600,
+            "endMs": 4840
+          },
+          {
+            "w": "keep",
+            "startMs": 4840,
+            "endMs": 5120
+          },
+          {
+            "w": "the",
+            "startMs": 5120,
+            "endMs": 5280
+          },
+          {
+            "w": "calculation",
+            "startMs": 5280,
+            "endMs": 5540
+          },
+          {
+            "w": "separate.",
+            "startMs": 5540,
+            "endMs": 6400
+          },
+          {
+            "w": "Separating",
+            "startMs": 7120,
+            "endMs": 7600
+          },
+          {
+            "w": "the",
+            "startMs": 7600,
+            "endMs": 7760
+          },
+          {
+            "w": "remainder",
+            "startMs": 7760,
+            "endMs": 8060
+          },
+          {
+            "w": "from",
+            "startMs": 8060,
+            "endMs": 8420
+          },
+          {
+            "w": "the",
+            "startMs": 8420,
+            "endMs": 8520
+          },
+          {
+            "w": "comparison",
+            "startMs": 8520,
+            "endMs": 8920
+          },
+          {
+            "w": "makes",
+            "startMs": 8920,
+            "endMs": 9660
+          },
+          {
+            "w": "it",
+            "startMs": 9660,
+            "endMs": 9860
+          },
+          {
+            "w": "easier",
+            "startMs": 9860,
+            "endMs": 10240
+          },
+          {
+            "w": "to",
+            "startMs": 10240,
+            "endMs": 10480
+          },
+          {
+            "w": "inspect",
+            "startMs": 10480,
+            "endMs": 10860
+          },
+          {
+            "w": "each",
+            "startMs": 10860,
+            "endMs": 11300
+          },
+          {
+            "w": "result",
+            "startMs": 11300,
+            "endMs": 11720
+          },
+          {
+            "w": "when",
+            "startMs": 11720,
+            "endMs": 12180
+          },
+          {
+            "w": "a",
+            "startMs": 12180,
+            "endMs": 12260
+          },
+          {
+            "w": "program",
+            "startMs": 12260,
+            "endMs": 12580
+          },
+          {
+            "w": "behaves",
+            "startMs": 12580,
+            "endMs": 13140
+          },
+          {
+            "w": "unexpectedly.",
+            "startMs": 13140,
+            "endMs": 13480
+          },
+          {
+            "w": "Look",
+            "startMs": 15100,
+            "endMs": 15120
+          },
+          {
+            "w": "at",
+            "startMs": 15120,
+            "endMs": 15220
+          },
+          {
+            "w": "the",
+            "startMs": 15220,
+            "endMs": 15300
+          },
+          {
+            "w": "output",
+            "startMs": 15300,
+            "endMs": 15620
+          },
+          {
+            "w": "beside",
+            "startMs": 15620,
+            "endMs": 16000
+          },
+          {
+            "w": "the",
+            "startMs": 16000,
+            "endMs": 16280
+          },
+          {
+            "w": "code.",
+            "startMs": 16280,
+            "endMs": 16520
+          },
+          {
+            "w": "We",
+            "startMs": 17160,
+            "endMs": 17320
+          },
+          {
+            "w": "are",
+            "startMs": 17320,
+            "endMs": 17400
+          },
+          {
+            "w": "checking",
+            "startMs": 17400,
+            "endMs": 17620
+          },
+          {
+            "w": "one",
+            "startMs": 17620,
+            "endMs": 17940
+          },
+          {
+            "w": "idea",
+            "startMs": 17940,
+            "endMs": 18320
+          },
+          {
+            "w": "at",
+            "startMs": 18320,
+            "endMs": 18600
+          },
+          {
+            "w": "a",
+            "startMs": 18600,
+            "endMs": 18660
+          },
+          {
+            "w": "time,",
+            "startMs": 18660,
+            "endMs": 19000
+          },
+          {
+            "w": "so",
+            "startMs": 19340,
+            "endMs": 19540
+          },
+          {
+            "w": "it",
+            "startMs": 19540,
+            "endMs": 19680
+          },
+          {
+            "w": "is",
+            "startMs": 19680,
+            "endMs": 19760
+          },
+          {
+            "w": "easier",
+            "startMs": 19760,
+            "endMs": 20180
+          },
+          {
+            "w": "to",
+            "startMs": 20180,
+            "endMs": 20380
+          },
+          {
+            "w": "see",
+            "startMs": 20380,
+            "endMs": 20560
+          },
+          {
+            "w": "what",
+            "startMs": 20560,
+            "endMs": 20800
+          },
+          {
+            "w": "changed.",
+            "startMs": 20800,
+            "endMs": 21100
+          }
+        ]
+      }
+    },
+    {
+      "say": "The question mark and colon form a conditional expression: use the value before the colon when the condition is true, otherwise use the value after it. This is a concise choice between two values, not a replacement for every longer if statement. If that part felt quick, pause and read the expression again. We will use this idea in the challenge.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "The"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-operators/beat-4-364a7132.wav",
+        "durationMs": 21560,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 80
+          },
+          {
+            "w": "question",
+            "startMs": 80,
+            "endMs": 360
+          },
+          {
+            "w": "mark",
+            "startMs": 360,
+            "endMs": 680
+          },
+          {
+            "w": "and",
+            "startMs": 680,
+            "endMs": 920
+          },
+          {
+            "w": "colon",
+            "startMs": 920,
+            "endMs": 1160
+          },
+          {
+            "w": "form",
+            "startMs": 1160,
+            "endMs": 1660
+          },
+          {
+            "w": "a",
+            "startMs": 1660,
+            "endMs": 1880
+          },
+          {
+            "w": "conditional",
+            "startMs": 1880,
+            "endMs": 2200
+          },
+          {
+            "w": "expression:",
+            "startMs": 2200,
+            "endMs": 2860
+          },
+          {
+            "w": "use",
+            "startMs": 3700,
+            "endMs": 3920
+          },
+          {
+            "w": "the",
+            "startMs": 3920,
+            "endMs": 4120
+          },
+          {
+            "w": "value",
+            "startMs": 4120,
+            "endMs": 4420
+          },
+          {
+            "w": "before",
+            "startMs": 4420,
+            "endMs": 4660
+          },
+          {
+            "w": "the",
+            "startMs": 4660,
+            "endMs": 4880
+          },
+          {
+            "w": "colon",
+            "startMs": 4880,
+            "endMs": 5080
+          },
+          {
+            "w": "when",
+            "startMs": 5080,
+            "endMs": 5440
+          },
+          {
+            "w": "the",
+            "startMs": 5440,
+            "endMs": 5540
+          },
+          {
+            "w": "condition",
+            "startMs": 5540,
+            "endMs": 5820
+          },
+          {
+            "w": "is",
+            "startMs": 5820,
+            "endMs": 6180
+          },
+          {
+            "w": "true,",
+            "startMs": 6180,
+            "endMs": 6460
+          },
+          {
+            "w": "otherwise",
+            "startMs": 6980,
+            "endMs": 7200
+          },
+          {
+            "w": "use",
+            "startMs": 7200,
+            "endMs": 7660
+          },
+          {
+            "w": "the",
+            "startMs": 7660,
+            "endMs": 7860
+          },
+          {
+            "w": "value",
+            "startMs": 7860,
+            "endMs": 8180
+          },
+          {
+            "w": "after",
+            "startMs": 8180,
+            "endMs": 8520
+          },
+          {
+            "w": "it.",
+            "startMs": 8520,
+            "endMs": 8760
+          },
+          {
+            "w": "This",
+            "startMs": 9360,
+            "endMs": 9580
+          },
+          {
+            "w": "is",
+            "startMs": 9580,
+            "endMs": 9720
+          },
+          {
+            "w": "a",
+            "startMs": 9720,
+            "endMs": 9840
+          },
+          {
+            "w": "concise",
+            "startMs": 9840,
+            "endMs": 10000
+          },
+          {
+            "w": "choice",
+            "startMs": 10000,
+            "endMs": 10580
+          },
+          {
+            "w": "between",
+            "startMs": 10580,
+            "endMs": 10980
+          },
+          {
+            "w": "two",
+            "startMs": 10980,
+            "endMs": 11260
+          },
+          {
+            "w": "values,",
+            "startMs": 11260,
+            "endMs": 11680
+          },
+          {
+            "w": "not",
+            "startMs": 12160,
+            "endMs": 12360
+          },
+          {
+            "w": "a",
+            "startMs": 12360,
+            "endMs": 12460
+          },
+          {
+            "w": "replacement",
+            "startMs": 12460,
+            "endMs": 12860
+          },
+          {
+            "w": "for",
+            "startMs": 12860,
+            "endMs": 13240
+          },
+          {
+            "w": "every",
+            "startMs": 13240,
+            "endMs": 13520
+          },
+          {
+            "w": "longer",
+            "startMs": 13520,
+            "endMs": 13840
+          },
+          {
+            "w": "if",
+            "startMs": 13840,
+            "endMs": 14080
+          },
+          {
+            "w": "statement.",
+            "startMs": 14080,
+            "endMs": 14320
+          },
+          {
+            "w": "If",
+            "startMs": 15240,
+            "endMs": 15320
+          },
+          {
+            "w": "that",
+            "startMs": 15320,
+            "endMs": 15480
+          },
+          {
+            "w": "part",
+            "startMs": 15480,
+            "endMs": 15700
+          },
+          {
+            "w": "felt",
+            "startMs": 15700,
+            "endMs": 16020
+          },
+          {
+            "w": "quick,",
+            "startMs": 16020,
+            "endMs": 16360
+          },
+          {
+            "w": "pause",
+            "startMs": 16800,
+            "endMs": 17080
+          },
+          {
+            "w": "and",
+            "startMs": 17080,
+            "endMs": 17520
+          },
+          {
+            "w": "read",
+            "startMs": 17520,
+            "endMs": 17740
+          },
+          {
+            "w": "the",
+            "startMs": 17740,
+            "endMs": 17940
+          },
+          {
+            "w": "expression",
+            "startMs": 17940,
+            "endMs": 18280
+          },
+          {
+            "w": "again.",
+            "startMs": 18280,
+            "endMs": 18700
+          },
+          {
+            "w": "We",
+            "startMs": 19340,
+            "endMs": 19460
+          },
+          {
+            "w": "will",
+            "startMs": 19460,
+            "endMs": 19540
+          },
+          {
+            "w": "use",
+            "startMs": 19540,
+            "endMs": 19720
+          },
+          {
+            "w": "this",
+            "startMs": 19720,
+            "endMs": 19920
+          },
+          {
+            "w": "idea",
+            "startMs": 19920,
+            "endMs": 20320
+          },
+          {
+            "w": "in",
+            "startMs": 20320,
+            "endMs": 20640
+          },
+          {
+            "w": "the",
+            "startMs": 20640,
+            "endMs": 20740
+          },
+          {
+            "w": "challenge.",
+            "startMs": 20740,
+            "endMs": 21000
+          }
+        ]
+      }
+    },
+    {
+      "say": "Pause here and try it before looking at the finished code. Create a number called candidate with value 21 and store whether it is even in candidateIsEven. Read the prompt once more and decide what value you need to create.",
+      "actions": [
+        {
+          "prompt": "Create a number called candidate with value 21 and store whether it is even in candidateIsEven.",
+          "hint": "Think about the value and type required. Use the variables already in the file, then check the result.",
+          "solution": [
+            {
+              "path": "index.js",
+              "content": "const number = 14;\nconst remainder = number % 2;\nconst isEven = remainder === 0;\nconst label = isEven ? \"even\" : \"odd\";\nconsole.log(number, label);\nconst candidate = 21;\nconst candidateIsEven = candidate % 2 === 0;\n"
+            }
+          ],
+          "tests": [
+            {
+              "description": "21 is not even",
+              "assert": "candidateIsEven === false"
+            },
+            {
+              "description": "the example identifies 14 as even",
+              "assert": "isEven === true"
+            }
+          ],
+          "do": "challenge",
+          "at": "Pause"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-operators/beat-5-92274dbd.wav",
+        "durationMs": 14264,
+        "words": [
+          {
+            "w": "Pause",
+            "startMs": 0,
+            "endMs": 240
+          },
+          {
+            "w": "here",
+            "startMs": 240,
+            "endMs": 540
+          },
+          {
+            "w": "and",
+            "startMs": 540,
+            "endMs": 840
+          },
+          {
+            "w": "try",
+            "startMs": 840,
+            "endMs": 1080
+          },
+          {
+            "w": "it",
+            "startMs": 1080,
+            "endMs": 1320
+          },
+          {
+            "w": "before",
+            "startMs": 1320,
+            "endMs": 1480
+          },
+          {
+            "w": "looking",
+            "startMs": 1480,
+            "endMs": 1920
+          },
+          {
+            "w": "at",
+            "startMs": 1920,
+            "endMs": 2140
+          },
+          {
+            "w": "the",
+            "startMs": 2140,
+            "endMs": 2220
+          },
+          {
+            "w": "finished",
+            "startMs": 2220,
+            "endMs": 2480
+          },
+          {
+            "w": "code.",
+            "startMs": 2480,
+            "endMs": 2820
+          },
+          {
+            "w": "Create",
+            "startMs": 3580,
+            "endMs": 3780
+          },
+          {
+            "w": "a",
+            "startMs": 3780,
+            "endMs": 3980
+          },
+          {
+            "w": "number",
+            "startMs": 3980,
+            "endMs": 4220
+          },
+          {
+            "w": "called",
+            "startMs": 4220,
+            "endMs": 4600
+          },
+          {
+            "w": "candidate",
+            "startMs": 4600,
+            "endMs": 5040
+          },
+          {
+            "w": "with",
+            "startMs": 5040,
+            "endMs": 5460
+          },
+          {
+            "w": "value",
+            "startMs": 5460,
+            "endMs": 5720
+          },
+          {
+            "w": "21",
+            "startMs": 5720,
+            "endMs": 6100
+          },
+          {
+            "w": "and",
+            "startMs": 6760,
+            "endMs": 6940
+          },
+          {
+            "w": "store",
+            "startMs": 6940,
+            "endMs": 7200
+          },
+          {
+            "w": "whether",
+            "startMs": 7200,
+            "endMs": 7580
+          },
+          {
+            "w": "it",
+            "startMs": 7580,
+            "endMs": 7740
+          },
+          {
+            "w": "is",
+            "startMs": 7740,
+            "endMs": 7820
+          },
+          {
+            "w": "even",
+            "startMs": 7820,
+            "endMs": 8160
+          },
+          {
+            "w": "in",
+            "startMs": 8160,
+            "endMs": 8340
+          },
+          {
+            "w": "candidateIsEven.",
+            "startMs": 8340,
+            "endMs": 10240
+          },
+          {
+            "w": "Read",
+            "startMs": 10240,
+            "endMs": 10460
+          },
+          {
+            "w": "the",
+            "startMs": 10460,
+            "endMs": 10640
+          },
+          {
+            "w": "prompt",
+            "startMs": 10640,
+            "endMs": 10880
+          },
+          {
+            "w": "once",
+            "startMs": 10880,
+            "endMs": 11200
+          },
+          {
+            "w": "more",
+            "startMs": 11200,
+            "endMs": 11540
+          },
+          {
+            "w": "and",
+            "startMs": 11880,
+            "endMs": 12020
+          },
+          {
+            "w": "decide",
+            "startMs": 12020,
+            "endMs": 12200
+          },
+          {
+            "w": "what",
+            "startMs": 12200,
+            "endMs": 12640
+          },
+          {
+            "w": "value",
+            "startMs": 12640,
+            "endMs": 12980
+          },
+          {
+            "w": "you",
+            "startMs": 12980,
+            "endMs": 13180
+          },
+          {
+            "w": "need",
+            "startMs": 13180,
+            "endMs": 13360
+          },
+          {
+            "w": "to",
+            "startMs": 13360,
+            "endMs": 13500
+          },
+          {
+            "w": "create.",
+            "startMs": 13500,
+            "endMs": 13740
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's review what changed. The challenge added the requested behavior, and the earlier example still works. You have the foundations for decisions and loops. Next, the course uses them to build a guessing game. If your result differed, compare the variable names and values line by line.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-operators/beat-6-e7904de8.wav",
+        "durationMs": 18125,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 280
+          },
+          {
+            "w": "review",
+            "startMs": 280,
+            "endMs": 540
+          },
+          {
+            "w": "what",
+            "startMs": 540,
+            "endMs": 820
+          },
+          {
+            "w": "changed.",
+            "startMs": 820,
+            "endMs": 1120
+          },
+          {
+            "w": "The",
+            "startMs": 2040,
+            "endMs": 2060
+          },
+          {
+            "w": "challenge",
+            "startMs": 2060,
+            "endMs": 2380
+          },
+          {
+            "w": "added",
+            "startMs": 2380,
+            "endMs": 2840
+          },
+          {
+            "w": "the",
+            "startMs": 2840,
+            "endMs": 3060
+          },
+          {
+            "w": "requested",
+            "startMs": 3060,
+            "endMs": 3420
+          },
+          {
+            "w": "behavior,",
+            "startMs": 3420,
+            "endMs": 3860
+          },
+          {
+            "w": "and",
+            "startMs": 4310,
+            "endMs": 4620
+          },
+          {
+            "w": "the",
+            "startMs": 4620,
+            "endMs": 4720
+          },
+          {
+            "w": "earlier",
+            "startMs": 4720,
+            "endMs": 5080
+          },
+          {
+            "w": "example",
+            "startMs": 5080,
+            "endMs": 5520
+          },
+          {
+            "w": "still",
+            "startMs": 5520,
+            "endMs": 5920
+          },
+          {
+            "w": "works.",
+            "startMs": 5920,
+            "endMs": 6300
+          },
+          {
+            "w": "You",
+            "startMs": 7020,
+            "endMs": 7100
+          },
+          {
+            "w": "have",
+            "startMs": 7100,
+            "endMs": 7260
+          },
+          {
+            "w": "the",
+            "startMs": 7260,
+            "endMs": 7380
+          },
+          {
+            "w": "foundations",
+            "startMs": 7380,
+            "endMs": 7720
+          },
+          {
+            "w": "for",
+            "startMs": 7720,
+            "endMs": 8220
+          },
+          {
+            "w": "decisions",
+            "startMs": 8220,
+            "endMs": 8540
+          },
+          {
+            "w": "and",
+            "startMs": 8540,
+            "endMs": 9100
+          },
+          {
+            "w": "loops.",
+            "startMs": 9100,
+            "endMs": 9300
+          },
+          {
+            "w": "Next,",
+            "startMs": 10180,
+            "endMs": 10420
+          },
+          {
+            "w": "the",
+            "startMs": 10500,
+            "endMs": 10840
+          },
+          {
+            "w": "course",
+            "startMs": 10840,
+            "endMs": 11040
+          },
+          {
+            "w": "uses",
+            "startMs": 11040,
+            "endMs": 11480
+          },
+          {
+            "w": "them",
+            "startMs": 11480,
+            "endMs": 11760
+          },
+          {
+            "w": "to",
+            "startMs": 11760,
+            "endMs": 11940
+          },
+          {
+            "w": "build",
+            "startMs": 11940,
+            "endMs": 12140
+          },
+          {
+            "w": "a",
+            "startMs": 12140,
+            "endMs": 12260
+          },
+          {
+            "w": "guessing",
+            "startMs": 12260,
+            "endMs": 12480
+          },
+          {
+            "w": "game.",
+            "startMs": 12480,
+            "endMs": 12800
+          },
+          {
+            "w": "If",
+            "startMs": 13520,
+            "endMs": 13540
+          },
+          {
+            "w": "your",
+            "startMs": 13540,
+            "endMs": 13640
+          },
+          {
+            "w": "result",
+            "startMs": 13640,
+            "endMs": 13920
+          },
+          {
+            "w": "differed,",
+            "startMs": 13920,
+            "endMs": 14400
+          },
+          {
+            "w": "compare",
+            "startMs": 14920,
+            "endMs": 15100
+          },
+          {
+            "w": "the",
+            "startMs": 15100,
+            "endMs": 15380
+          },
+          {
+            "w": "variable",
+            "startMs": 15380,
+            "endMs": 15720
+          },
+          {
+            "w": "names",
+            "startMs": 15720,
+            "endMs": 16140
+          },
+          {
+            "w": "and",
+            "startMs": 16140,
+            "endMs": 16420
+          },
+          {
+            "w": "values",
+            "startMs": 16420,
+            "endMs": 16840
+          },
+          {
+            "w": "line",
+            "startMs": 16840,
+            "endMs": 17140
+          },
+          {
+            "w": "by",
+            "startMs": 17140,
+            "endMs": 17400
+          },
+          {
+            "w": "line.",
+            "startMs": 17400,
+            "endMs": 17740
+          }
+        ]
+      }
+    }
+  ]
+}

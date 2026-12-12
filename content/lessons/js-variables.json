@@ -1,0 +1,2059 @@
+{
+  "id": "js-variables",
+  "title": "Variables with let and const",
+  "topic": "declaring variables with let and const",
+  "level": "beginner",
+  "language": "javascript",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "Programs become more useful when they can remember information. A variable gives a value a name, so later instructions can use that value without typing it again. We will keep a learner's name and a lesson count, then print both values in the console. Keep the code editor open as we go. You can pause at any point and try the same steps yourself.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "Programs",
+          "file": "index.js",
+          "text": "const learner = \"Asha\";\nlet lessons = 1;\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-variables/beat-0-cac6d33b.wav",
+        "durationMs": 21432,
+        "words": [
+          {
+            "w": "Programs",
+            "startMs": 0,
+            "endMs": 300
+          },
+          {
+            "w": "become",
+            "startMs": 300,
+            "endMs": 740
+          },
+          {
+            "w": "more",
+            "startMs": 740,
+            "endMs": 1080
+          },
+          {
+            "w": "useful",
+            "startMs": 1080,
+            "endMs": 1400
+          },
+          {
+            "w": "when",
+            "startMs": 1400,
+            "endMs": 1760
+          },
+          {
+            "w": "they",
+            "startMs": 1760,
+            "endMs": 1860
+          },
+          {
+            "w": "can",
+            "startMs": 1860,
+            "endMs": 2020
+          },
+          {
+            "w": "remember",
+            "startMs": 2020,
+            "endMs": 2300
+          },
+          {
+            "w": "information.",
+            "startMs": 2300,
+            "endMs": 2700
+          },
+          {
+            "w": "A",
+            "startMs": 3860,
+            "endMs": 3900
+          },
+          {
+            "w": "variable",
+            "startMs": 3900,
+            "endMs": 4160
+          },
+          {
+            "w": "gives",
+            "startMs": 4160,
+            "endMs": 4560
+          },
+          {
+            "w": "a",
+            "startMs": 4560,
+            "endMs": 4720
+          },
+          {
+            "w": "value",
+            "startMs": 4720,
+            "endMs": 4980
+          },
+          {
+            "w": "a",
+            "startMs": 4980,
+            "endMs": 5120
+          },
+          {
+            "w": "name,",
+            "startMs": 5120,
+            "endMs": 5380
+          },
+          {
+            "w": "so",
+            "startMs": 5720,
+            "endMs": 5900
+          },
+          {
+            "w": "later",
+            "startMs": 5900,
+            "endMs": 6160
+          },
+          {
+            "w": "instructions",
+            "startMs": 6160,
+            "endMs": 6540
+          },
+          {
+            "w": "can",
+            "startMs": 6540,
+            "endMs": 7240
+          },
+          {
+            "w": "use",
+            "startMs": 7240,
+            "endMs": 7440
+          },
+          {
+            "w": "that",
+            "startMs": 7440,
+            "endMs": 7680
+          },
+          {
+            "w": "value",
+            "startMs": 7680,
+            "endMs": 8080
+          },
+          {
+            "w": "without",
+            "startMs": 8080,
+            "endMs": 8360
+          },
+          {
+            "w": "typing",
+            "startMs": 8360,
+            "endMs": 8780
+          },
+          {
+            "w": "it",
+            "startMs": 8780,
+            "endMs": 9000
+          },
+          {
+            "w": "again.",
+            "startMs": 9000,
+            "endMs": 9200
+          },
+          {
+            "w": "We",
+            "startMs": 10000,
+            "endMs": 10100
+          },
+          {
+            "w": "will",
+            "startMs": 10100,
+            "endMs": 10180
+          },
+          {
+            "w": "keep",
+            "startMs": 10180,
+            "endMs": 10340
+          },
+          {
+            "w": "a",
+            "startMs": 10340,
+            "endMs": 10460
+          },
+          {
+            "w": "learner's",
+            "startMs": 10460,
+            "endMs": 10900
+          },
+          {
+            "w": "name",
+            "startMs": 10900,
+            "endMs": 11080
+          },
+          {
+            "w": "and",
+            "startMs": 11080,
+            "endMs": 11380
+          },
+          {
+            "w": "a",
+            "startMs": 11380,
+            "endMs": 11480
+          },
+          {
+            "w": "lesson",
+            "startMs": 11480,
+            "endMs": 11740
+          },
+          {
+            "w": "count,",
+            "startMs": 11740,
+            "endMs": 12080
+          },
+          {
+            "w": "then",
+            "startMs": 12500,
+            "endMs": 12720
+          },
+          {
+            "w": "print",
+            "startMs": 12720,
+            "endMs": 12940
+          },
+          {
+            "w": "both",
+            "startMs": 12940,
+            "endMs": 13200
+          },
+          {
+            "w": "values",
+            "startMs": 13200,
+            "endMs": 13660
+          },
+          {
+            "w": "in",
+            "startMs": 13660,
+            "endMs": 13900
+          },
+          {
+            "w": "the",
+            "startMs": 13900,
+            "endMs": 13980
+          },
+          {
+            "w": "console.",
+            "startMs": 13980,
+            "endMs": 14220
+          },
+          {
+            "w": "Keep",
+            "startMs": 15340,
+            "endMs": 15340
+          },
+          {
+            "w": "the",
+            "startMs": 15340,
+            "endMs": 15500
+          },
+          {
+            "w": "code",
+            "startMs": 15500,
+            "endMs": 15680
+          },
+          {
+            "w": "editor",
+            "startMs": 15680,
+            "endMs": 16080
+          },
+          {
+            "w": "open",
+            "startMs": 16080,
+            "endMs": 16400
+          },
+          {
+            "w": "as",
+            "startMs": 16400,
+            "endMs": 16880
+          },
+          {
+            "w": "we",
+            "startMs": 16880,
+            "endMs": 17040
+          },
+          {
+            "w": "go.",
+            "startMs": 17040,
+            "endMs": 17260
+          },
+          {
+            "w": "You",
+            "startMs": 17960,
+            "endMs": 18060
+          },
+          {
+            "w": "can",
+            "startMs": 18060,
+            "endMs": 18200
+          },
+          {
+            "w": "pause",
+            "startMs": 18200,
+            "endMs": 18420
+          },
+          {
+            "w": "at",
+            "startMs": 18420,
+            "endMs": 18780
+          },
+          {
+            "w": "any",
+            "startMs": 18780,
+            "endMs": 18920
+          },
+          {
+            "w": "point",
+            "startMs": 18920,
+            "endMs": 19220
+          },
+          {
+            "w": "and",
+            "startMs": 19220,
+            "endMs": 19560
+          },
+          {
+            "w": "try",
+            "startMs": 19560,
+            "endMs": 19760
+          },
+          {
+            "w": "the",
+            "startMs": 19760,
+            "endMs": 19960
+          },
+          {
+            "w": "same",
+            "startMs": 19960,
+            "endMs": 20200
+          },
+          {
+            "w": "steps",
+            "startMs": 20200,
+            "endMs": 20540
+          },
+          {
+            "w": "yourself.",
+            "startMs": 20540,
+            "endMs": 20800
+          }
+        ]
+      }
+    },
+    {
+      "say": "Use const when a binding should keep pointing to the same value. Use let when the binding needs a new value later. A declaration has a keyword, a clear name, an equals sign, and the starting value. Text needs quotes; a number does not. Take this one line at a time. Notice the punctuation as well as the words; both affect what JavaScript does.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "Use",
+          "file": "index.js",
+          "text": "console.log(learner);\nlessons = 2;\nconsole.log(lessons);\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-variables/beat-1-474029cb.wav",
+        "durationMs": 22200,
+        "words": [
+          {
+            "w": "Use",
+            "startMs": 0,
+            "endMs": 180
+          },
+          {
+            "w": "const",
+            "startMs": 180,
+            "endMs": 520
+          },
+          {
+            "w": "when",
+            "startMs": 520,
+            "endMs": 880
+          },
+          {
+            "w": "a",
+            "startMs": 880,
+            "endMs": 940
+          },
+          {
+            "w": "binding",
+            "startMs": 940,
+            "endMs": 1240
+          },
+          {
+            "w": "should",
+            "startMs": 1240,
+            "endMs": 1560
+          },
+          {
+            "w": "keep",
+            "startMs": 1560,
+            "endMs": 1740
+          },
+          {
+            "w": "pointing",
+            "startMs": 1740,
+            "endMs": 2080
+          },
+          {
+            "w": "to",
+            "startMs": 2080,
+            "endMs": 2380
+          },
+          {
+            "w": "the",
+            "startMs": 2380,
+            "endMs": 2460
+          },
+          {
+            "w": "same",
+            "startMs": 2460,
+            "endMs": 2700
+          },
+          {
+            "w": "value.",
+            "startMs": 2700,
+            "endMs": 3160
+          },
+          {
+            "w": "Use",
+            "startMs": 3960,
+            "endMs": 3980
+          },
+          {
+            "w": "let",
+            "startMs": 3980,
+            "endMs": 4280
+          },
+          {
+            "w": "when",
+            "startMs": 4280,
+            "endMs": 4440
+          },
+          {
+            "w": "the",
+            "startMs": 4440,
+            "endMs": 4520
+          },
+          {
+            "w": "binding",
+            "startMs": 4520,
+            "endMs": 4820
+          },
+          {
+            "w": "needs",
+            "startMs": 4820,
+            "endMs": 5200
+          },
+          {
+            "w": "a",
+            "startMs": 5200,
+            "endMs": 5400
+          },
+          {
+            "w": "new",
+            "startMs": 5400,
+            "endMs": 5540
+          },
+          {
+            "w": "value",
+            "startMs": 5540,
+            "endMs": 5800
+          },
+          {
+            "w": "later.",
+            "startMs": 5800,
+            "endMs": 6200
+          },
+          {
+            "w": "A",
+            "startMs": 6960,
+            "endMs": 7020
+          },
+          {
+            "w": "declaration",
+            "startMs": 7020,
+            "endMs": 7260
+          },
+          {
+            "w": "has",
+            "startMs": 7260,
+            "endMs": 7840
+          },
+          {
+            "w": "a",
+            "startMs": 7840,
+            "endMs": 7960
+          },
+          {
+            "w": "keyword,",
+            "startMs": 7960,
+            "endMs": 8220
+          },
+          {
+            "w": "a",
+            "startMs": 8820,
+            "endMs": 8920
+          },
+          {
+            "w": "clear",
+            "startMs": 8920,
+            "endMs": 9120
+          },
+          {
+            "w": "name,",
+            "startMs": 9120,
+            "endMs": 9420
+          },
+          {
+            "w": "an",
+            "startMs": 9840,
+            "endMs": 9860
+          },
+          {
+            "w": "equals",
+            "startMs": 9860,
+            "endMs": 10100
+          },
+          {
+            "w": "sign,",
+            "startMs": 10100,
+            "endMs": 10480
+          },
+          {
+            "w": "and",
+            "startMs": 10820,
+            "endMs": 10920
+          },
+          {
+            "w": "the",
+            "startMs": 10920,
+            "endMs": 11020
+          },
+          {
+            "w": "starting",
+            "startMs": 11020,
+            "endMs": 11280
+          },
+          {
+            "w": "value.",
+            "startMs": 11280,
+            "endMs": 11780
+          },
+          {
+            "w": "Text",
+            "startMs": 12460,
+            "endMs": 12640
+          },
+          {
+            "w": "needs",
+            "startMs": 12640,
+            "endMs": 12900
+          },
+          {
+            "w": "quotes;",
+            "startMs": 12900,
+            "endMs": 13300
+          },
+          {
+            "w": "a",
+            "startMs": 13780,
+            "endMs": 13800
+          },
+          {
+            "w": "number",
+            "startMs": 13800,
+            "endMs": 14000
+          },
+          {
+            "w": "does",
+            "startMs": 14000,
+            "endMs": 14200
+          },
+          {
+            "w": "not.",
+            "startMs": 14200,
+            "endMs": 14460
+          },
+          {
+            "w": "Take",
+            "startMs": 15240,
+            "endMs": 15240
+          },
+          {
+            "w": "this",
+            "startMs": 15240,
+            "endMs": 15480
+          },
+          {
+            "w": "one",
+            "startMs": 15480,
+            "endMs": 15680
+          },
+          {
+            "w": "line",
+            "startMs": 15680,
+            "endMs": 15900
+          },
+          {
+            "w": "at",
+            "startMs": 15900,
+            "endMs": 16180
+          },
+          {
+            "w": "a",
+            "startMs": 16180,
+            "endMs": 16240
+          },
+          {
+            "w": "time.",
+            "startMs": 16240,
+            "endMs": 16600
+          },
+          {
+            "w": "Notice",
+            "startMs": 17480,
+            "endMs": 17500
+          },
+          {
+            "w": "the",
+            "startMs": 17500,
+            "endMs": 17720
+          },
+          {
+            "w": "punctuation",
+            "startMs": 17720,
+            "endMs": 18180
+          },
+          {
+            "w": "as",
+            "startMs": 18180,
+            "endMs": 18660
+          },
+          {
+            "w": "well",
+            "startMs": 18660,
+            "endMs": 18840
+          },
+          {
+            "w": "as",
+            "startMs": 18840,
+            "endMs": 19040
+          },
+          {
+            "w": "the",
+            "startMs": 19040,
+            "endMs": 19140
+          },
+          {
+            "w": "words;",
+            "startMs": 19140,
+            "endMs": 19380
+          },
+          {
+            "w": "both",
+            "startMs": 19800,
+            "endMs": 20060
+          },
+          {
+            "w": "affect",
+            "startMs": 20060,
+            "endMs": 20440
+          },
+          {
+            "w": "what",
+            "startMs": 20440,
+            "endMs": 20760
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 20760,
+            "endMs": 21120
+          },
+          {
+            "w": "does.",
+            "startMs": 21120,
+            "endMs": 21760
+          }
+        ]
+      }
+    },
+    {
+      "say": "The equals sign assigns the value on its right to the name on its left. It is not a claim that the two sides are mathematically identical. JavaScript remembers the text Asha under learner and the number one under lessons. Before we run it, make a prediction. Even a wrong guess gives us something useful to compare with the result.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "The"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-variables/beat-2-d5575e0b.wav",
+        "durationMs": 20515,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 80
+          },
+          {
+            "w": "equals",
+            "startMs": 80,
+            "endMs": 360
+          },
+          {
+            "w": "sign",
+            "startMs": 360,
+            "endMs": 760
+          },
+          {
+            "w": "assigns",
+            "startMs": 760,
+            "endMs": 1160
+          },
+          {
+            "w": "the",
+            "startMs": 1160,
+            "endMs": 1640
+          },
+          {
+            "w": "value",
+            "startMs": 1640,
+            "endMs": 1960
+          },
+          {
+            "w": "on",
+            "startMs": 1960,
+            "endMs": 2220
+          },
+          {
+            "w": "its",
+            "startMs": 2220,
+            "endMs": 2360
+          },
+          {
+            "w": "right",
+            "startMs": 2360,
+            "endMs": 2600
+          },
+          {
+            "w": "to",
+            "startMs": 2600,
+            "endMs": 2800
+          },
+          {
+            "w": "the",
+            "startMs": 2800,
+            "endMs": 2880
+          },
+          {
+            "w": "name",
+            "startMs": 2880,
+            "endMs": 3080
+          },
+          {
+            "w": "on",
+            "startMs": 3080,
+            "endMs": 3300
+          },
+          {
+            "w": "its",
+            "startMs": 3300,
+            "endMs": 3460
+          },
+          {
+            "w": "left.",
+            "startMs": 3460,
+            "endMs": 3700
+          },
+          {
+            "w": "It",
+            "startMs": 4420,
+            "endMs": 4480
+          },
+          {
+            "w": "is",
+            "startMs": 4480,
+            "endMs": 4560
+          },
+          {
+            "w": "not",
+            "startMs": 4560,
+            "endMs": 4740
+          },
+          {
+            "w": "a",
+            "startMs": 4740,
+            "endMs": 4840
+          },
+          {
+            "w": "claim",
+            "startMs": 4840,
+            "endMs": 5080
+          },
+          {
+            "w": "that",
+            "startMs": 5080,
+            "endMs": 5360
+          },
+          {
+            "w": "the",
+            "startMs": 5360,
+            "endMs": 5460
+          },
+          {
+            "w": "two",
+            "startMs": 5460,
+            "endMs": 5680
+          },
+          {
+            "w": "sides",
+            "startMs": 5680,
+            "endMs": 6140
+          },
+          {
+            "w": "are",
+            "startMs": 6140,
+            "endMs": 6440
+          },
+          {
+            "w": "mathematically",
+            "startMs": 6440,
+            "endMs": 7280
+          },
+          {
+            "w": "identical.",
+            "startMs": 7280,
+            "endMs": 7820
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 8900,
+            "endMs": 9400
+          },
+          {
+            "w": "remembers",
+            "startMs": 9400,
+            "endMs": 9900
+          },
+          {
+            "w": "the",
+            "startMs": 9900,
+            "endMs": 10220
+          },
+          {
+            "w": "text",
+            "startMs": 10220,
+            "endMs": 10500
+          },
+          {
+            "w": "Asha",
+            "startMs": 10500,
+            "endMs": 10920
+          },
+          {
+            "w": "under",
+            "startMs": 10920,
+            "endMs": 11260
+          },
+          {
+            "w": "learner",
+            "startMs": 11260,
+            "endMs": 11680
+          },
+          {
+            "w": "and",
+            "startMs": 11680,
+            "endMs": 12200
+          },
+          {
+            "w": "the",
+            "startMs": 12200,
+            "endMs": 12280
+          },
+          {
+            "w": "number",
+            "startMs": 12280,
+            "endMs": 12480
+          },
+          {
+            "w": "one",
+            "startMs": 12480,
+            "endMs": 12760
+          },
+          {
+            "w": "under",
+            "startMs": 12760,
+            "endMs": 13000
+          },
+          {
+            "w": "lessons.",
+            "startMs": 13000,
+            "endMs": 13340
+          },
+          {
+            "w": "Before",
+            "startMs": 14280,
+            "endMs": 14440
+          },
+          {
+            "w": "we",
+            "startMs": 14440,
+            "endMs": 14600
+          },
+          {
+            "w": "run",
+            "startMs": 14600,
+            "endMs": 14780
+          },
+          {
+            "w": "it,",
+            "startMs": 14780,
+            "endMs": 14980
+          },
+          {
+            "w": "make",
+            "startMs": 15260,
+            "endMs": 15400
+          },
+          {
+            "w": "a",
+            "startMs": 15400,
+            "endMs": 15520
+          },
+          {
+            "w": "prediction.",
+            "startMs": 15520,
+            "endMs": 15720
+          },
+          {
+            "w": "Even",
+            "startMs": 16920,
+            "endMs": 16940
+          },
+          {
+            "w": "a",
+            "startMs": 16940,
+            "endMs": 17080
+          },
+          {
+            "w": "wrong",
+            "startMs": 17080,
+            "endMs": 17280
+          },
+          {
+            "w": "guess",
+            "startMs": 17280,
+            "endMs": 17620
+          },
+          {
+            "w": "gives",
+            "startMs": 17620,
+            "endMs": 17960
+          },
+          {
+            "w": "us",
+            "startMs": 17960,
+            "endMs": 18120
+          },
+          {
+            "w": "something",
+            "startMs": 18120,
+            "endMs": 18420
+          },
+          {
+            "w": "useful",
+            "startMs": 18420,
+            "endMs": 18720
+          },
+          {
+            "w": "to",
+            "startMs": 18720,
+            "endMs": 19100
+          },
+          {
+            "w": "compare",
+            "startMs": 19100,
+            "endMs": 19340
+          },
+          {
+            "w": "with",
+            "startMs": 19340,
+            "endMs": 19660
+          },
+          {
+            "w": "the",
+            "startMs": 19660,
+            "endMs": 19780
+          },
+          {
+            "w": "result.",
+            "startMs": 19780,
+            "endMs": 19980
+          }
+        ]
+      }
+    },
+    {
+      "say": "Now use the names in output. Without quotes, learner refers to the stored value. With quotes, the word learner would be printed literally. We can also update a let variable by assigning a new number to its existing name. Look at the output beside the code. We are checking one idea at a time, so it is easier to see what changed.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-variables/beat-3-21dde1cc.wav",
+        "durationMs": 20493,
+        "words": [
+          {
+            "w": "Now",
+            "startMs": 0,
+            "endMs": 240
+          },
+          {
+            "w": "use",
+            "startMs": 240,
+            "endMs": 580
+          },
+          {
+            "w": "the",
+            "startMs": 580,
+            "endMs": 780
+          },
+          {
+            "w": "names",
+            "startMs": 780,
+            "endMs": 1020
+          },
+          {
+            "w": "in",
+            "startMs": 1020,
+            "endMs": 1260
+          },
+          {
+            "w": "output.",
+            "startMs": 1260,
+            "endMs": 1500
+          },
+          {
+            "w": "Without",
+            "startMs": 2460,
+            "endMs": 2460
+          },
+          {
+            "w": "quotes,",
+            "startMs": 2460,
+            "endMs": 2760
+          },
+          {
+            "w": "learner",
+            "startMs": 3300,
+            "endMs": 3560
+          },
+          {
+            "w": "refers",
+            "startMs": 3560,
+            "endMs": 3900
+          },
+          {
+            "w": "to",
+            "startMs": 3900,
+            "endMs": 4220
+          },
+          {
+            "w": "the",
+            "startMs": 4220,
+            "endMs": 4300
+          },
+          {
+            "w": "stored",
+            "startMs": 4300,
+            "endMs": 4460
+          },
+          {
+            "w": "value.",
+            "startMs": 4460,
+            "endMs": 4980
+          },
+          {
+            "w": "With",
+            "startMs": 5640,
+            "endMs": 5760
+          },
+          {
+            "w": "quotes,",
+            "startMs": 5760,
+            "endMs": 6020
+          },
+          {
+            "w": "the",
+            "startMs": 6460,
+            "endMs": 6580
+          },
+          {
+            "w": "word",
+            "startMs": 6580,
+            "endMs": 6780
+          },
+          {
+            "w": "learner",
+            "startMs": 6780,
+            "endMs": 7220
+          },
+          {
+            "w": "would",
+            "startMs": 7220,
+            "endMs": 7380
+          },
+          {
+            "w": "be",
+            "startMs": 7380,
+            "endMs": 7480
+          },
+          {
+            "w": "printed",
+            "startMs": 7480,
+            "endMs": 7680
+          },
+          {
+            "w": "literally.",
+            "startMs": 7680,
+            "endMs": 8180
+          },
+          {
+            "w": "We",
+            "startMs": 8820,
+            "endMs": 9100
+          },
+          {
+            "w": "can",
+            "startMs": 9100,
+            "endMs": 9200
+          },
+          {
+            "w": "also",
+            "startMs": 9200,
+            "endMs": 9540
+          },
+          {
+            "w": "update",
+            "startMs": 9540,
+            "endMs": 9960
+          },
+          {
+            "w": "a",
+            "startMs": 9960,
+            "endMs": 10100
+          },
+          {
+            "w": "let",
+            "startMs": 10100,
+            "endMs": 10240
+          },
+          {
+            "w": "variable",
+            "startMs": 10240,
+            "endMs": 10560
+          },
+          {
+            "w": "by",
+            "startMs": 10560,
+            "endMs": 11000
+          },
+          {
+            "w": "assigning",
+            "startMs": 11000,
+            "endMs": 11320
+          },
+          {
+            "w": "a",
+            "startMs": 11320,
+            "endMs": 11660
+          },
+          {
+            "w": "new",
+            "startMs": 11660,
+            "endMs": 11800
+          },
+          {
+            "w": "number",
+            "startMs": 11800,
+            "endMs": 12140
+          },
+          {
+            "w": "to",
+            "startMs": 12140,
+            "endMs": 12380
+          },
+          {
+            "w": "its",
+            "startMs": 12380,
+            "endMs": 12540
+          },
+          {
+            "w": "existing",
+            "startMs": 12540,
+            "endMs": 12760
+          },
+          {
+            "w": "name.",
+            "startMs": 12760,
+            "endMs": 13320
+          },
+          {
+            "w": "Look",
+            "startMs": 13960,
+            "endMs": 14120
+          },
+          {
+            "w": "at",
+            "startMs": 14120,
+            "endMs": 14260
+          },
+          {
+            "w": "the",
+            "startMs": 14260,
+            "endMs": 14340
+          },
+          {
+            "w": "output",
+            "startMs": 14340,
+            "endMs": 14620
+          },
+          {
+            "w": "beside",
+            "startMs": 14620,
+            "endMs": 14980
+          },
+          {
+            "w": "the",
+            "startMs": 14980,
+            "endMs": 15240
+          },
+          {
+            "w": "code.",
+            "startMs": 15240,
+            "endMs": 15500
+          },
+          {
+            "w": "We",
+            "startMs": 16060,
+            "endMs": 16200
+          },
+          {
+            "w": "are",
+            "startMs": 16200,
+            "endMs": 16260
+          },
+          {
+            "w": "checking",
+            "startMs": 16260,
+            "endMs": 16500
+          },
+          {
+            "w": "one",
+            "startMs": 16500,
+            "endMs": 16820
+          },
+          {
+            "w": "idea",
+            "startMs": 16820,
+            "endMs": 17180
+          },
+          {
+            "w": "at",
+            "startMs": 17180,
+            "endMs": 17480
+          },
+          {
+            "w": "a",
+            "startMs": 17480,
+            "endMs": 17520
+          },
+          {
+            "w": "time,",
+            "startMs": 17520,
+            "endMs": 17880
+          },
+          {
+            "w": "so",
+            "startMs": 17880,
+            "endMs": 18380
+          },
+          {
+            "w": "it",
+            "startMs": 18380,
+            "endMs": 18540
+          },
+          {
+            "w": "is",
+            "startMs": 18540,
+            "endMs": 18640
+          },
+          {
+            "w": "easier",
+            "startMs": 18640,
+            "endMs": 19020
+          },
+          {
+            "w": "to",
+            "startMs": 19020,
+            "endMs": 19280
+          },
+          {
+            "w": "see",
+            "startMs": 19280,
+            "endMs": 19440
+          },
+          {
+            "w": "what",
+            "startMs": 19440,
+            "endMs": 19660
+          },
+          {
+            "w": "changed.",
+            "startMs": 19660,
+            "endMs": 19960
+          }
+        ]
+      }
+    },
+    {
+      "say": "The first output is Asha, and the second is 2. Notice that the declaration uses let once. Later assignments use the existing name directly. Re-declaring a const or assigning a new value to it would be an error. If that part felt quick, pause and read the expression again. We will use this idea in the challenge.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "The"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-variables/beat-4-0f6cd1be.wav",
+        "durationMs": 20173,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 60
+          },
+          {
+            "w": "first",
+            "startMs": 60,
+            "endMs": 280
+          },
+          {
+            "w": "output",
+            "startMs": 280,
+            "endMs": 620
+          },
+          {
+            "w": "is",
+            "startMs": 620,
+            "endMs": 1000
+          },
+          {
+            "w": "Asha,",
+            "startMs": 1000,
+            "endMs": 1260
+          },
+          {
+            "w": "and",
+            "startMs": 1260,
+            "endMs": 1900
+          },
+          {
+            "w": "the",
+            "startMs": 1900,
+            "endMs": 2020
+          },
+          {
+            "w": "second",
+            "startMs": 2020,
+            "endMs": 2320
+          },
+          {
+            "w": "is",
+            "startMs": 2320,
+            "endMs": 2540
+          },
+          {
+            "w": "2.",
+            "startMs": 2540,
+            "endMs": 3740
+          },
+          {
+            "w": "Notice",
+            "startMs": 3740,
+            "endMs": 3740
+          },
+          {
+            "w": "that",
+            "startMs": 3740,
+            "endMs": 4040
+          },
+          {
+            "w": "the",
+            "startMs": 4040,
+            "endMs": 4160
+          },
+          {
+            "w": "declaration",
+            "startMs": 4160,
+            "endMs": 4520
+          },
+          {
+            "w": "uses",
+            "startMs": 4520,
+            "endMs": 5080
+          },
+          {
+            "w": "let",
+            "startMs": 5080,
+            "endMs": 5400
+          },
+          {
+            "w": "once.",
+            "startMs": 5400,
+            "endMs": 5620
+          },
+          {
+            "w": "Later",
+            "startMs": 6420,
+            "endMs": 6600
+          },
+          {
+            "w": "assignments",
+            "startMs": 6600,
+            "endMs": 7160
+          },
+          {
+            "w": "use",
+            "startMs": 7160,
+            "endMs": 7560
+          },
+          {
+            "w": "the",
+            "startMs": 7560,
+            "endMs": 7800
+          },
+          {
+            "w": "existing",
+            "startMs": 7800,
+            "endMs": 8020
+          },
+          {
+            "w": "name",
+            "startMs": 8020,
+            "endMs": 8520
+          },
+          {
+            "w": "directly.",
+            "startMs": 8520,
+            "endMs": 8900
+          },
+          {
+            "w": "Re-declaring",
+            "startMs": 9840,
+            "endMs": 10280
+          },
+          {
+            "w": "a",
+            "startMs": 10280,
+            "endMs": 10400
+          },
+          {
+            "w": "const",
+            "startMs": 10400,
+            "endMs": 10680
+          },
+          {
+            "w": "or",
+            "startMs": 10680,
+            "endMs": 11140
+          },
+          {
+            "w": "assigning",
+            "startMs": 11140,
+            "endMs": 11500
+          },
+          {
+            "w": "a",
+            "startMs": 11500,
+            "endMs": 11800
+          },
+          {
+            "w": "new",
+            "startMs": 11800,
+            "endMs": 11960
+          },
+          {
+            "w": "value",
+            "startMs": 11960,
+            "endMs": 12280
+          },
+          {
+            "w": "to",
+            "startMs": 12280,
+            "endMs": 12540
+          },
+          {
+            "w": "it",
+            "startMs": 12540,
+            "endMs": 12680
+          },
+          {
+            "w": "would",
+            "startMs": 12680,
+            "endMs": 12820
+          },
+          {
+            "w": "be",
+            "startMs": 12820,
+            "endMs": 12980
+          },
+          {
+            "w": "an",
+            "startMs": 12980,
+            "endMs": 13080
+          },
+          {
+            "w": "error.",
+            "startMs": 13080,
+            "endMs": 13300
+          },
+          {
+            "w": "If",
+            "startMs": 14100,
+            "endMs": 14200
+          },
+          {
+            "w": "that",
+            "startMs": 14200,
+            "endMs": 14340
+          },
+          {
+            "w": "part",
+            "startMs": 14340,
+            "endMs": 14560
+          },
+          {
+            "w": "felt",
+            "startMs": 14560,
+            "endMs": 14880
+          },
+          {
+            "w": "quick,",
+            "startMs": 14880,
+            "endMs": 15200
+          },
+          {
+            "w": "pause",
+            "startMs": 15640,
+            "endMs": 15860
+          },
+          {
+            "w": "and",
+            "startMs": 15860,
+            "endMs": 16300
+          },
+          {
+            "w": "read",
+            "startMs": 16300,
+            "endMs": 16500
+          },
+          {
+            "w": "the",
+            "startMs": 16500,
+            "endMs": 16720
+          },
+          {
+            "w": "expression",
+            "startMs": 16720,
+            "endMs": 17080
+          },
+          {
+            "w": "again.",
+            "startMs": 17080,
+            "endMs": 17500
+          },
+          {
+            "w": "We",
+            "startMs": 18000,
+            "endMs": 18120
+          },
+          {
+            "w": "will",
+            "startMs": 18120,
+            "endMs": 18200
+          },
+          {
+            "w": "use",
+            "startMs": 18200,
+            "endMs": 18380
+          },
+          {
+            "w": "this",
+            "startMs": 18380,
+            "endMs": 18600
+          },
+          {
+            "w": "idea",
+            "startMs": 18600,
+            "endMs": 18920
+          },
+          {
+            "w": "in",
+            "startMs": 18920,
+            "endMs": 19300
+          },
+          {
+            "w": "the",
+            "startMs": 19300,
+            "endMs": 19400
+          },
+          {
+            "w": "challenge.",
+            "startMs": 19400,
+            "endMs": 19700
+          }
+        ]
+      }
+    },
+    {
+      "say": "Pause here and try it before looking at the finished code. Create a const named city with the text Mysuru, then print it with console.log. Read the prompt once more and decide what value you need to create.",
+      "actions": [
+        {
+          "prompt": "Create a const named city with the text Mysuru, then print it with console.log.",
+          "hint": "Think about the value and type required. Use the variables already in the file, then check the result.",
+          "solution": [
+            {
+              "path": "index.js",
+              "content": "const learner = \"Asha\";\nlet lessons = 1;\nconsole.log(learner);\nlessons = 2;\nconsole.log(lessons);\nconst city = \"Mysuru\";\nconsole.log(city);\n"
+            }
+          ],
+          "tests": [
+            {
+              "description": "city stores Mysuru",
+              "assert": "city === \"Mysuru\""
+            },
+            {
+              "description": "Mysuru is printed",
+              "assert": "logs.includes(\"Mysuru\")"
+            }
+          ],
+          "do": "challenge",
+          "at": "Pause"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-variables/beat-5-1aecdd07.wav",
+        "durationMs": 13261,
+        "words": [
+          {
+            "w": "Pause",
+            "startMs": 0,
+            "endMs": 240
+          },
+          {
+            "w": "here",
+            "startMs": 240,
+            "endMs": 540
+          },
+          {
+            "w": "and",
+            "startMs": 540,
+            "endMs": 760
+          },
+          {
+            "w": "try",
+            "startMs": 760,
+            "endMs": 1000
+          },
+          {
+            "w": "it",
+            "startMs": 1000,
+            "endMs": 1240
+          },
+          {
+            "w": "before",
+            "startMs": 1240,
+            "endMs": 1400
+          },
+          {
+            "w": "looking",
+            "startMs": 1400,
+            "endMs": 1780
+          },
+          {
+            "w": "at",
+            "startMs": 1780,
+            "endMs": 2020
+          },
+          {
+            "w": "the",
+            "startMs": 2020,
+            "endMs": 2080
+          },
+          {
+            "w": "finished",
+            "startMs": 2080,
+            "endMs": 2380
+          },
+          {
+            "w": "code.",
+            "startMs": 2380,
+            "endMs": 2740
+          },
+          {
+            "w": "Create",
+            "startMs": 3760,
+            "endMs": 3760
+          },
+          {
+            "w": "a",
+            "startMs": 3760,
+            "endMs": 3880
+          },
+          {
+            "w": "const",
+            "startMs": 3880,
+            "endMs": 4160
+          },
+          {
+            "w": "named",
+            "startMs": 4160,
+            "endMs": 4520
+          },
+          {
+            "w": "city",
+            "startMs": 4520,
+            "endMs": 4860
+          },
+          {
+            "w": "with",
+            "startMs": 4860,
+            "endMs": 5160
+          },
+          {
+            "w": "the",
+            "startMs": 5160,
+            "endMs": 5260
+          },
+          {
+            "w": "text",
+            "startMs": 5260,
+            "endMs": 5520
+          },
+          {
+            "w": "Mysuru,",
+            "startMs": 5520,
+            "endMs": 6720
+          },
+          {
+            "w": "then",
+            "startMs": 6720,
+            "endMs": 6820
+          },
+          {
+            "w": "print",
+            "startMs": 6820,
+            "endMs": 7040
+          },
+          {
+            "w": "it",
+            "startMs": 7040,
+            "endMs": 7240
+          },
+          {
+            "w": "with",
+            "startMs": 7240,
+            "endMs": 7340
+          },
+          {
+            "w": "console.log.",
+            "startMs": 7340,
+            "endMs": 9340
+          },
+          {
+            "w": "Read",
+            "startMs": 9340,
+            "endMs": 9640
+          },
+          {
+            "w": "the",
+            "startMs": 9640,
+            "endMs": 9820
+          },
+          {
+            "w": "prompt",
+            "startMs": 9820,
+            "endMs": 10000
+          },
+          {
+            "w": "once",
+            "startMs": 10000,
+            "endMs": 10380
+          },
+          {
+            "w": "more",
+            "startMs": 10380,
+            "endMs": 10640
+          },
+          {
+            "w": "and",
+            "startMs": 10960,
+            "endMs": 11100
+          },
+          {
+            "w": "decide",
+            "startMs": 11100,
+            "endMs": 11280
+          },
+          {
+            "w": "what",
+            "startMs": 11280,
+            "endMs": 11680
+          },
+          {
+            "w": "value",
+            "startMs": 11680,
+            "endMs": 12020
+          },
+          {
+            "w": "you",
+            "startMs": 12020,
+            "endMs": 12240
+          },
+          {
+            "w": "need",
+            "startMs": 12240,
+            "endMs": 12400
+          },
+          {
+            "w": "to",
+            "startMs": 12400,
+            "endMs": 12540
+          },
+          {
+            "w": "create.",
+            "startMs": 12540,
+            "endMs": 12780
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's review what changed. The challenge added the requested behavior, and the earlier example still works. Next we will compare strings, numbers, booleans, null, and undefined. If your result differed, compare the variable names and values line by line.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-variables/beat-6-91234e98.wav",
+        "durationMs": 16611,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 280
+          },
+          {
+            "w": "review",
+            "startMs": 280,
+            "endMs": 540
+          },
+          {
+            "w": "what",
+            "startMs": 540,
+            "endMs": 780
+          },
+          {
+            "w": "changed.",
+            "startMs": 780,
+            "endMs": 1060
+          },
+          {
+            "w": "The",
+            "startMs": 1960,
+            "endMs": 1980
+          },
+          {
+            "w": "challenge",
+            "startMs": 1980,
+            "endMs": 2300
+          },
+          {
+            "w": "added",
+            "startMs": 2300,
+            "endMs": 2720
+          },
+          {
+            "w": "the",
+            "startMs": 2720,
+            "endMs": 2900
+          },
+          {
+            "w": "requested",
+            "startMs": 2900,
+            "endMs": 3220
+          },
+          {
+            "w": "behavior,",
+            "startMs": 3220,
+            "endMs": 3640
+          },
+          {
+            "w": "and",
+            "startMs": 4080,
+            "endMs": 4400
+          },
+          {
+            "w": "the",
+            "startMs": 4400,
+            "endMs": 4480
+          },
+          {
+            "w": "earlier",
+            "startMs": 4480,
+            "endMs": 4800
+          },
+          {
+            "w": "example",
+            "startMs": 4800,
+            "endMs": 5240
+          },
+          {
+            "w": "still",
+            "startMs": 5240,
+            "endMs": 5660
+          },
+          {
+            "w": "works.",
+            "startMs": 5660,
+            "endMs": 6000
+          },
+          {
+            "w": "Next",
+            "startMs": 6820,
+            "endMs": 7020
+          },
+          {
+            "w": "we",
+            "startMs": 7220,
+            "endMs": 7320
+          },
+          {
+            "w": "will",
+            "startMs": 7320,
+            "endMs": 7420
+          },
+          {
+            "w": "compare",
+            "startMs": 7420,
+            "endMs": 7700
+          },
+          {
+            "w": "strings,",
+            "startMs": 7700,
+            "endMs": 8000
+          },
+          {
+            "w": "numbers,",
+            "startMs": 8260,
+            "endMs": 8760
+          },
+          {
+            "w": "booleans,",
+            "startMs": 8760,
+            "endMs": 10220
+          },
+          {
+            "w": "null,",
+            "startMs": 10220,
+            "endMs": 10220
+          },
+          {
+            "w": "and",
+            "startMs": 10660,
+            "endMs": 10700
+          },
+          {
+            "w": "undefined.",
+            "startMs": 10700,
+            "endMs": 11020
+          },
+          {
+            "w": "If",
+            "startMs": 11980,
+            "endMs": 12060
+          },
+          {
+            "w": "your",
+            "startMs": 12060,
+            "endMs": 12160
+          },
+          {
+            "w": "result",
+            "startMs": 12160,
+            "endMs": 12460
+          },
+          {
+            "w": "differed,",
+            "startMs": 12460,
+            "endMs": 12900
+          },
+          {
+            "w": "compare",
+            "startMs": 13400,
+            "endMs": 13540
+          },
+          {
+            "w": "the",
+            "startMs": 13540,
+            "endMs": 13820
+          },
+          {
+            "w": "variable",
+            "startMs": 13820,
+            "endMs": 14200
+          },
+          {
+            "w": "names",
+            "startMs": 14200,
+            "endMs": 14560
+          },
+          {
+            "w": "and",
+            "startMs": 14560,
+            "endMs": 14880
+          },
+          {
+            "w": "values",
+            "startMs": 14880,
+            "endMs": 15280
+          },
+          {
+            "w": "line",
+            "startMs": 15280,
+            "endMs": 15600
+          },
+          {
+            "w": "by",
+            "startMs": 15600,
+            "endMs": 15920
+          },
+          {
+            "w": "line.",
+            "startMs": 15920,
+            "endMs": 16220
+          }
+        ]
+      }
+    }
+  ]
+}

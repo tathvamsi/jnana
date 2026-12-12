@@ -1,0 +1,1891 @@
+{
+  "id": "js-hello-world",
+  "title": "Hello, JavaScript",
+  "topic": "console.log and running a JavaScript file",
+  "concepts": [
+    "console output",
+    "text in quotes",
+    "semicolons",
+    "running code"
+  ],
+  "level": "beginner",
+  "language": "javascript",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "Every app you have ever used began with a program that did something small, like showing you a message. Today you make the computer talk to you.",
+      "actions": [
+        {
+          "do": "point",
+          "at": "Every app",
+          "target": {
+            "ui": "tabs"
+          }
+        },
+        {
+          "do": "point",
+          "at": "showing you a message",
+          "target": {
+            "ui": "console"
+          }
+        },
+        {
+          "do": "point",
+          "at": "talk to you",
+          "target": {
+            "ui": "tabs"
+          }
+        }
+      ],
+      "pauseAfterMs": 400,
+      "audio": {
+        "src": "audio/js-hello-world/beat-0-fa27accf.wav",
+        "durationMs": 8376,
+        "words": [
+          {
+            "w": "Every",
+            "startMs": 0,
+            "endMs": 160
+          },
+          {
+            "w": "app",
+            "startMs": 160,
+            "endMs": 440
+          },
+          {
+            "w": "you",
+            "startMs": 440,
+            "endMs": 620
+          },
+          {
+            "w": "have",
+            "startMs": 620,
+            "endMs": 720
+          },
+          {
+            "w": "ever",
+            "startMs": 720,
+            "endMs": 960
+          },
+          {
+            "w": "used",
+            "startMs": 960,
+            "endMs": 1320
+          },
+          {
+            "w": "began",
+            "startMs": 1320,
+            "endMs": 1580
+          },
+          {
+            "w": "with",
+            "startMs": 1580,
+            "endMs": 1900
+          },
+          {
+            "w": "a",
+            "startMs": 1900,
+            "endMs": 1960
+          },
+          {
+            "w": "program",
+            "startMs": 1960,
+            "endMs": 2320
+          },
+          {
+            "w": "that",
+            "startMs": 2320,
+            "endMs": 2640
+          },
+          {
+            "w": "did",
+            "startMs": 2640,
+            "endMs": 2800
+          },
+          {
+            "w": "something",
+            "startMs": 2800,
+            "endMs": 3020
+          },
+          {
+            "w": "small,",
+            "startMs": 3020,
+            "endMs": 3560
+          },
+          {
+            "w": "like",
+            "startMs": 3560,
+            "endMs": 4160
+          },
+          {
+            "w": "showing",
+            "startMs": 4160,
+            "endMs": 4500
+          },
+          {
+            "w": "you",
+            "startMs": 4500,
+            "endMs": 4740
+          },
+          {
+            "w": "a",
+            "startMs": 4740,
+            "endMs": 4820
+          },
+          {
+            "w": "message.",
+            "startMs": 4820,
+            "endMs": 5120
+          },
+          {
+            "w": "Today",
+            "startMs": 5920,
+            "endMs": 6100
+          },
+          {
+            "w": "you",
+            "startMs": 6500,
+            "endMs": 6680
+          },
+          {
+            "w": "make",
+            "startMs": 6680,
+            "endMs": 6820
+          },
+          {
+            "w": "the",
+            "startMs": 6820,
+            "endMs": 7000
+          },
+          {
+            "w": "computer",
+            "startMs": 7000,
+            "endMs": 7280
+          },
+          {
+            "w": "talk",
+            "startMs": 7280,
+            "endMs": 7600
+          },
+          {
+            "w": "to",
+            "startMs": 7600,
+            "endMs": 7860
+          },
+          {
+            "w": "you.",
+            "startMs": 7860,
+            "endMs": 8060
+          }
+        ]
+      }
+    },
+    {
+      "say": "That is the first skill in programming: tell the computer what to do, then watch it happen. It takes one short line, and you will write it yourself in a minute.",
+      "actions": [
+        {
+          "do": "point",
+          "at": "tell the computer",
+          "target": {
+            "ui": "run"
+          }
+        },
+        {
+          "do": "point",
+          "at": "watch it happen",
+          "target": {
+            "ui": "console"
+          }
+        },
+        {
+          "do": "point",
+          "at": "yourself",
+          "target": {
+            "ui": "tabs"
+          }
+        }
+      ],
+      "pauseAfterMs": 600,
+      "audio": {
+        "src": "audio/js-hello-world/beat-1-7e007dad.wav",
+        "durationMs": 9293,
+        "words": [
+          {
+            "w": "That",
+            "startMs": 0,
+            "endMs": 200
+          },
+          {
+            "w": "is",
+            "startMs": 200,
+            "endMs": 340
+          },
+          {
+            "w": "the",
+            "startMs": 340,
+            "endMs": 500
+          },
+          {
+            "w": "first",
+            "startMs": 500,
+            "endMs": 760
+          },
+          {
+            "w": "skill",
+            "startMs": 760,
+            "endMs": 1120
+          },
+          {
+            "w": "in",
+            "startMs": 1120,
+            "endMs": 1320
+          },
+          {
+            "w": "programming:",
+            "startMs": 1320,
+            "endMs": 1600
+          },
+          {
+            "w": "tell",
+            "startMs": 2640,
+            "endMs": 2640
+          },
+          {
+            "w": "the",
+            "startMs": 2640,
+            "endMs": 2800
+          },
+          {
+            "w": "computer",
+            "startMs": 2800,
+            "endMs": 3080
+          },
+          {
+            "w": "what",
+            "startMs": 3080,
+            "endMs": 3400
+          },
+          {
+            "w": "to",
+            "startMs": 3400,
+            "endMs": 3540
+          },
+          {
+            "w": "do,",
+            "startMs": 3540,
+            "endMs": 3720
+          },
+          {
+            "w": "then",
+            "startMs": 4200,
+            "endMs": 4280
+          },
+          {
+            "w": "watch",
+            "startMs": 4280,
+            "endMs": 4480
+          },
+          {
+            "w": "it",
+            "startMs": 4480,
+            "endMs": 4700
+          },
+          {
+            "w": "happen.",
+            "startMs": 4700,
+            "endMs": 4920
+          },
+          {
+            "w": "It",
+            "startMs": 5700,
+            "endMs": 5800
+          },
+          {
+            "w": "takes",
+            "startMs": 5800,
+            "endMs": 6020
+          },
+          {
+            "w": "one",
+            "startMs": 6020,
+            "endMs": 6280
+          },
+          {
+            "w": "short",
+            "startMs": 6280,
+            "endMs": 6560
+          },
+          {
+            "w": "line,",
+            "startMs": 6560,
+            "endMs": 6980
+          },
+          {
+            "w": "and",
+            "startMs": 6980,
+            "endMs": 7480
+          },
+          {
+            "w": "you",
+            "startMs": 7480,
+            "endMs": 7620
+          },
+          {
+            "w": "will",
+            "startMs": 7620,
+            "endMs": 7760
+          },
+          {
+            "w": "write",
+            "startMs": 7760,
+            "endMs": 7940
+          },
+          {
+            "w": "it",
+            "startMs": 7940,
+            "endMs": 8100
+          },
+          {
+            "w": "yourself",
+            "startMs": 8100,
+            "endMs": 8320
+          },
+          {
+            "w": "in",
+            "startMs": 8320,
+            "endMs": 8640
+          },
+          {
+            "w": "a",
+            "startMs": 8640,
+            "endMs": 8680
+          },
+          {
+            "w": "minute.",
+            "startMs": 8680,
+            "endMs": 8900
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's write that line. We type console dot log, and the console is where a program shows what it has to say.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "console dot log",
+          "text": "console.log(\"Hello, world!\");\n"
+        },
+        {
+          "do": "point",
+          "at": "the console is where",
+          "target": {
+            "ui": "console"
+          }
+        }
+      ],
+      "pauseAfterMs": 500,
+      "audio": {
+        "src": "audio/js-hello-world/beat-2-53ea73e3.wav",
+        "durationMs": 6627,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 280
+          },
+          {
+            "w": "write",
+            "startMs": 280,
+            "endMs": 460
+          },
+          {
+            "w": "that",
+            "startMs": 460,
+            "endMs": 660
+          },
+          {
+            "w": "line.",
+            "startMs": 660,
+            "endMs": 980
+          },
+          {
+            "w": "We",
+            "startMs": 1660,
+            "endMs": 1680
+          },
+          {
+            "w": "type",
+            "startMs": 1680,
+            "endMs": 1860
+          },
+          {
+            "w": "console",
+            "startMs": 1860,
+            "endMs": 2200
+          },
+          {
+            "w": "dot",
+            "startMs": 2200,
+            "endMs": 2200
+          },
+          {
+            "w": "log,",
+            "startMs": 2200,
+            "endMs": 2980
+          },
+          {
+            "w": "and",
+            "startMs": 3380,
+            "endMs": 3620
+          },
+          {
+            "w": "the",
+            "startMs": 3620,
+            "endMs": 3700
+          },
+          {
+            "w": "console",
+            "startMs": 3700,
+            "endMs": 3940
+          },
+          {
+            "w": "is",
+            "startMs": 3940,
+            "endMs": 4440
+          },
+          {
+            "w": "where",
+            "startMs": 4440,
+            "endMs": 4580
+          },
+          {
+            "w": "a",
+            "startMs": 4580,
+            "endMs": 4660
+          },
+          {
+            "w": "program",
+            "startMs": 4660,
+            "endMs": 4980
+          },
+          {
+            "w": "shows",
+            "startMs": 4980,
+            "endMs": 5340
+          },
+          {
+            "w": "what",
+            "startMs": 5340,
+            "endMs": 5660
+          },
+          {
+            "w": "it",
+            "startMs": 5660,
+            "endMs": 5740
+          },
+          {
+            "w": "has",
+            "startMs": 5740,
+            "endMs": 5860
+          },
+          {
+            "w": "to",
+            "startMs": 5860,
+            "endMs": 6020
+          },
+          {
+            "w": "say.",
+            "startMs": 6020,
+            "endMs": 6260
+          }
+        ]
+      }
+    },
+    {
+      "say": "Read it from left to right. Console names the screen for messages. Log means put this message there. The brackets hold what to show.",
+      "actions": [
+        {
+          "do": "highlight",
+          "at": "Console names",
+          "target": {
+            "find": "console"
+          }
+        },
+        {
+          "do": "highlight",
+          "at": "Log means",
+          "target": {
+            "find": "log"
+          }
+        },
+        {
+          "do": "highlight",
+          "at": "brackets",
+          "target": {
+            "find": "("
+          }
+        }
+      ],
+      "pauseAfterMs": 500,
+      "audio": {
+        "src": "audio/js-hello-world/beat-3-badcc787.wav",
+        "durationMs": 8227,
+        "words": [
+          {
+            "w": "Read",
+            "startMs": 0,
+            "endMs": 200
+          },
+          {
+            "w": "it",
+            "startMs": 200,
+            "endMs": 320
+          },
+          {
+            "w": "from",
+            "startMs": 320,
+            "endMs": 480
+          },
+          {
+            "w": "left",
+            "startMs": 480,
+            "endMs": 680
+          },
+          {
+            "w": "to",
+            "startMs": 680,
+            "endMs": 920
+          },
+          {
+            "w": "right.",
+            "startMs": 920,
+            "endMs": 1140
+          },
+          {
+            "w": "Console",
+            "startMs": 1800,
+            "endMs": 1900
+          },
+          {
+            "w": "names",
+            "startMs": 1900,
+            "endMs": 2460
+          },
+          {
+            "w": "the",
+            "startMs": 2460,
+            "endMs": 2700
+          },
+          {
+            "w": "screen",
+            "startMs": 2700,
+            "endMs": 2900
+          },
+          {
+            "w": "for",
+            "startMs": 2900,
+            "endMs": 3200
+          },
+          {
+            "w": "messages.",
+            "startMs": 3200,
+            "endMs": 3560
+          },
+          {
+            "w": "Log",
+            "startMs": 4500,
+            "endMs": 4520
+          },
+          {
+            "w": "means",
+            "startMs": 4520,
+            "endMs": 4780
+          },
+          {
+            "w": "put",
+            "startMs": 4780,
+            "endMs": 5080
+          },
+          {
+            "w": "this",
+            "startMs": 5080,
+            "endMs": 5260
+          },
+          {
+            "w": "message",
+            "startMs": 5260,
+            "endMs": 5480
+          },
+          {
+            "w": "there.",
+            "startMs": 5480,
+            "endMs": 5960
+          },
+          {
+            "w": "The",
+            "startMs": 6480,
+            "endMs": 6520
+          },
+          {
+            "w": "brackets",
+            "startMs": 6520,
+            "endMs": 6760
+          },
+          {
+            "w": "hold",
+            "startMs": 6760,
+            "endMs": 7200
+          },
+          {
+            "w": "what",
+            "startMs": 7200,
+            "endMs": 7420
+          },
+          {
+            "w": "to",
+            "startMs": 7420,
+            "endMs": 7580
+          },
+          {
+            "w": "show.",
+            "startMs": 7580,
+            "endMs": 7800
+          }
+        ]
+      }
+    },
+    {
+      "say": "The quote marks tell JavaScript this part is plain text, so it shows it exactly as written. The semicolon at the end says this instruction is finished.",
+      "actions": [
+        {
+          "do": "highlight",
+          "at": "quote marks",
+          "target": {
+            "find": "\"Hello, world!\""
+          }
+        },
+        {
+          "do": "highlight",
+          "at": "semicolon",
+          "target": {
+            "find": ";"
+          }
+        }
+      ],
+      "pauseAfterMs": 600,
+      "audio": {
+        "src": "audio/js-hello-world/beat-4-c605f2a5.wav",
+        "durationMs": 9699,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 100
+          },
+          {
+            "w": "quote",
+            "startMs": 100,
+            "endMs": 280
+          },
+          {
+            "w": "marks",
+            "startMs": 280,
+            "endMs": 540
+          },
+          {
+            "w": "tell",
+            "startMs": 540,
+            "endMs": 920
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 920,
+            "endMs": 1400
+          },
+          {
+            "w": "this",
+            "startMs": 1400,
+            "endMs": 1940
+          },
+          {
+            "w": "part",
+            "startMs": 1940,
+            "endMs": 2200
+          },
+          {
+            "w": "is",
+            "startMs": 2200,
+            "endMs": 2480
+          },
+          {
+            "w": "plain",
+            "startMs": 2480,
+            "endMs": 2700
+          },
+          {
+            "w": "text,",
+            "startMs": 2700,
+            "endMs": 3040
+          },
+          {
+            "w": "so",
+            "startMs": 3600,
+            "endMs": 3840
+          },
+          {
+            "w": "it",
+            "startMs": 3840,
+            "endMs": 3940
+          },
+          {
+            "w": "shows",
+            "startMs": 3940,
+            "endMs": 4100
+          },
+          {
+            "w": "it",
+            "startMs": 4100,
+            "endMs": 4340
+          },
+          {
+            "w": "exactly",
+            "startMs": 4340,
+            "endMs": 4640
+          },
+          {
+            "w": "as",
+            "startMs": 4640,
+            "endMs": 5080
+          },
+          {
+            "w": "written.",
+            "startMs": 5080,
+            "endMs": 5260
+          },
+          {
+            "w": "The",
+            "startMs": 6140,
+            "endMs": 6200
+          },
+          {
+            "w": "semicolon",
+            "startMs": 6200,
+            "endMs": 6820
+          },
+          {
+            "w": "at",
+            "startMs": 6820,
+            "endMs": 6940
+          },
+          {
+            "w": "the",
+            "startMs": 6940,
+            "endMs": 7040
+          },
+          {
+            "w": "end",
+            "startMs": 7040,
+            "endMs": 7300
+          },
+          {
+            "w": "says",
+            "startMs": 7300,
+            "endMs": 7800
+          },
+          {
+            "w": "this",
+            "startMs": 7800,
+            "endMs": 8040
+          },
+          {
+            "w": "instruction",
+            "startMs": 8040,
+            "endMs": 8440
+          },
+          {
+            "w": "is",
+            "startMs": 8440,
+            "endMs": 8880
+          },
+          {
+            "w": "finished.",
+            "startMs": 8880,
+            "endMs": 9160
+          }
+        ]
+      }
+    },
+    {
+      "say": "Before the code runs, make a guess. What will the console show?",
+      "actions": [
+        {
+          "do": "point",
+          "at": "console show",
+          "target": {
+            "ui": "console"
+          }
+        }
+      ],
+      "pauseAfterMs": 2500,
+      "audio": {
+        "src": "audio/js-hello-world/beat-5-a764951a.wav",
+        "durationMs": 3448,
+        "words": [
+          {
+            "w": "Before",
+            "startMs": 0,
+            "endMs": 220
+          },
+          {
+            "w": "the",
+            "startMs": 220,
+            "endMs": 360
+          },
+          {
+            "w": "code",
+            "startMs": 360,
+            "endMs": 540
+          },
+          {
+            "w": "runs,",
+            "startMs": 540,
+            "endMs": 820
+          },
+          {
+            "w": "make",
+            "startMs": 820,
+            "endMs": 1140
+          },
+          {
+            "w": "a",
+            "startMs": 1140,
+            "endMs": 1280
+          },
+          {
+            "w": "guess.",
+            "startMs": 1280,
+            "endMs": 1460
+          },
+          {
+            "w": "What",
+            "startMs": 2120,
+            "endMs": 2160
+          },
+          {
+            "w": "will",
+            "startMs": 2160,
+            "endMs": 2260
+          },
+          {
+            "w": "the",
+            "startMs": 2260,
+            "endMs": 2360
+          },
+          {
+            "w": "console",
+            "startMs": 2360,
+            "endMs": 2580
+          },
+          {
+            "w": "show?",
+            "startMs": 2580,
+            "endMs": 3000
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's run it and see. There it is, the message appeared in the console, exactly as written.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "run it"
+        },
+        {
+          "do": "point",
+          "at": "the console",
+          "target": {
+            "ui": "console"
+          }
+        }
+      ],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/js-hello-world/beat-6-e7d983b5.wav",
+        "durationMs": 5475,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 260
+          },
+          {
+            "w": "run",
+            "startMs": 260,
+            "endMs": 400
+          },
+          {
+            "w": "it",
+            "startMs": 400,
+            "endMs": 540
+          },
+          {
+            "w": "and",
+            "startMs": 540,
+            "endMs": 620
+          },
+          {
+            "w": "see.",
+            "startMs": 620,
+            "endMs": 820
+          },
+          {
+            "w": "There",
+            "startMs": 1520,
+            "endMs": 1600
+          },
+          {
+            "w": "it",
+            "startMs": 1600,
+            "endMs": 1720
+          },
+          {
+            "w": "is,",
+            "startMs": 1720,
+            "endMs": 1920
+          },
+          {
+            "w": "the",
+            "startMs": 2260,
+            "endMs": 2300
+          },
+          {
+            "w": "message",
+            "startMs": 2300,
+            "endMs": 2580
+          },
+          {
+            "w": "appeared",
+            "startMs": 2580,
+            "endMs": 2920
+          },
+          {
+            "w": "in",
+            "startMs": 2920,
+            "endMs": 3160
+          },
+          {
+            "w": "the",
+            "startMs": 3160,
+            "endMs": 3240
+          },
+          {
+            "w": "console,",
+            "startMs": 3240,
+            "endMs": 3640
+          },
+          {
+            "w": "exactly",
+            "startMs": 4080,
+            "endMs": 4360
+          },
+          {
+            "w": "as",
+            "startMs": 4360,
+            "endMs": 4780
+          },
+          {
+            "w": "written.",
+            "startMs": 4780,
+            "endMs": 4980
+          }
+        ]
+      }
+    },
+    {
+      "say": "Now let's add a second line. This one says something of your own. Each line you write gets its own row of output.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "second line",
+          "text": "console.log(\"I made the computer say this!\");\n"
+        }
+      ],
+      "pauseAfterMs": 500,
+      "audio": {
+        "src": "audio/js-hello-world/beat-7-c792dd03.wav",
+        "durationMs": 6648,
+        "words": [
+          {
+            "w": "Now",
+            "startMs": 0,
+            "endMs": 220
+          },
+          {
+            "w": "let's",
+            "startMs": 220,
+            "endMs": 600
+          },
+          {
+            "w": "add",
+            "startMs": 600,
+            "endMs": 740
+          },
+          {
+            "w": "a",
+            "startMs": 740,
+            "endMs": 820
+          },
+          {
+            "w": "second",
+            "startMs": 820,
+            "endMs": 1100
+          },
+          {
+            "w": "line.",
+            "startMs": 1100,
+            "endMs": 1380
+          },
+          {
+            "w": "This",
+            "startMs": 2060,
+            "endMs": 2080
+          },
+          {
+            "w": "one",
+            "startMs": 2080,
+            "endMs": 2280
+          },
+          {
+            "w": "says",
+            "startMs": 2280,
+            "endMs": 2500
+          },
+          {
+            "w": "something",
+            "startMs": 2500,
+            "endMs": 2780
+          },
+          {
+            "w": "of",
+            "startMs": 2780,
+            "endMs": 2960
+          },
+          {
+            "w": "your",
+            "startMs": 2960,
+            "endMs": 3060
+          },
+          {
+            "w": "own.",
+            "startMs": 3060,
+            "endMs": 3320
+          },
+          {
+            "w": "Each",
+            "startMs": 4000,
+            "endMs": 4060
+          },
+          {
+            "w": "line",
+            "startMs": 4060,
+            "endMs": 4380
+          },
+          {
+            "w": "you",
+            "startMs": 4380,
+            "endMs": 4540
+          },
+          {
+            "w": "write",
+            "startMs": 4540,
+            "endMs": 4760
+          },
+          {
+            "w": "gets",
+            "startMs": 4760,
+            "endMs": 5040
+          },
+          {
+            "w": "its",
+            "startMs": 5040,
+            "endMs": 5240
+          },
+          {
+            "w": "own",
+            "startMs": 5240,
+            "endMs": 5440
+          },
+          {
+            "w": "row",
+            "startMs": 5440,
+            "endMs": 5660
+          },
+          {
+            "w": "of",
+            "startMs": 5660,
+            "endMs": 5880
+          },
+          {
+            "w": "output.",
+            "startMs": 5880,
+            "endMs": 6160
+          }
+        ]
+      }
+    },
+    {
+      "say": "Run it again. Two lines in the code, two lines in the console. The computer follows your instructions in order, from the top down.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "Run it again"
+        },
+        {
+          "do": "point",
+          "at": "two lines in the console",
+          "target": {
+            "ui": "console"
+          }
+        }
+      ],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/js-hello-world/beat-8-e7d81e1e.wav",
+        "durationMs": 8333,
+        "words": [
+          {
+            "w": "Run",
+            "startMs": 0,
+            "endMs": 200
+          },
+          {
+            "w": "it",
+            "startMs": 200,
+            "endMs": 340
+          },
+          {
+            "w": "again.",
+            "startMs": 340,
+            "endMs": 540
+          },
+          {
+            "w": "Two",
+            "startMs": 1100,
+            "endMs": 1260
+          },
+          {
+            "w": "lines",
+            "startMs": 1260,
+            "endMs": 1600
+          },
+          {
+            "w": "in",
+            "startMs": 1600,
+            "endMs": 1800
+          },
+          {
+            "w": "the",
+            "startMs": 1800,
+            "endMs": 1880
+          },
+          {
+            "w": "code,",
+            "startMs": 1880,
+            "endMs": 2100
+          },
+          {
+            "w": "two",
+            "startMs": 2540,
+            "endMs": 2640
+          },
+          {
+            "w": "lines",
+            "startMs": 2640,
+            "endMs": 2940
+          },
+          {
+            "w": "in",
+            "startMs": 2940,
+            "endMs": 3200
+          },
+          {
+            "w": "the",
+            "startMs": 3200,
+            "endMs": 3280
+          },
+          {
+            "w": "console.",
+            "startMs": 3280,
+            "endMs": 3560
+          },
+          {
+            "w": "The",
+            "startMs": 4560,
+            "endMs": 4640
+          },
+          {
+            "w": "computer",
+            "startMs": 4640,
+            "endMs": 4920
+          },
+          {
+            "w": "follows",
+            "startMs": 4920,
+            "endMs": 5500
+          },
+          {
+            "w": "your",
+            "startMs": 5500,
+            "endMs": 5720
+          },
+          {
+            "w": "instructions",
+            "startMs": 5720,
+            "endMs": 6060
+          },
+          {
+            "w": "in",
+            "startMs": 6060,
+            "endMs": 6540
+          },
+          {
+            "w": "order,",
+            "startMs": 6540,
+            "endMs": 6760
+          },
+          {
+            "w": "from",
+            "startMs": 6760,
+            "endMs": 7260
+          },
+          {
+            "w": "the",
+            "startMs": 7260,
+            "endMs": 7380
+          },
+          {
+            "w": "top",
+            "startMs": 7380,
+            "endMs": 7580
+          },
+          {
+            "w": "down.",
+            "startMs": 7580,
+            "endMs": 7860
+          }
+        ]
+      }
+    },
+    {
+      "say": "Over to you. I'll clear the file and leave you a note. Write a console dot log that prints your name. Keep the text in quotes, end with a semicolon, and be creative. Then run it. Take your time, there is no rush. Pause here.",
+      "actions": [
+        {
+          "do": "clearFile",
+          "at": "clear the file"
+        },
+        {
+          "do": "type",
+          "at": "leave you a note",
+          "text": "// Your turn: write a console.log that prints your name.\n"
+        },
+        {
+          "do": "type",
+          "at": "Keep the text in quotes",
+          "text": "// Rules: \"text in quotes\", then end with ;\n// Be creative!\n"
+        },
+        {
+          "prompt": "Write a console.log line that prints your own name, with the text in quotes and a semicolon at the end. Then run it.",
+          "hint": "Put the words you want to print between the quote marks, inside the brackets after console.log.",
+          "solution": [
+            {
+              "path": "index.js",
+              "content": "// Your turn: write a console.log that prints your name.\n// Rules: \"text in quotes\", then end with ;\n// Be creative!\nconsole.log(\"Hi, I'm Ada!\");\n"
+            }
+          ],
+          "tests": [
+            {
+              "description": "Your code prints at least one line.",
+              "assert": "logs.length >= 1"
+            },
+            {
+              "description": "The line it prints is not empty.",
+              "assert": "logs.length >= 1 && String(logs[0]).trim().length > 0"
+            }
+          ],
+          "do": "challenge",
+          "at": "Pause here"
+        }
+      ],
+      "pauseAfterMs": 500,
+      "audio": {
+        "src": "audio/js-hello-world/beat-9-9763ddaa.wav",
+        "durationMs": 14285,
+        "words": [
+          {
+            "w": "Over",
+            "startMs": 0,
+            "endMs": 140
+          },
+          {
+            "w": "to",
+            "startMs": 140,
+            "endMs": 380
+          },
+          {
+            "w": "you.",
+            "startMs": 380,
+            "endMs": 580
+          },
+          {
+            "w": "I'll",
+            "startMs": 1060,
+            "endMs": 1240
+          },
+          {
+            "w": "clear",
+            "startMs": 1240,
+            "endMs": 1440
+          },
+          {
+            "w": "the",
+            "startMs": 1440,
+            "endMs": 1620
+          },
+          {
+            "w": "file",
+            "startMs": 1620,
+            "endMs": 1900
+          },
+          {
+            "w": "and",
+            "startMs": 1900,
+            "endMs": 2220
+          },
+          {
+            "w": "leave",
+            "startMs": 2220,
+            "endMs": 2400
+          },
+          {
+            "w": "you",
+            "startMs": 2400,
+            "endMs": 2560
+          },
+          {
+            "w": "a",
+            "startMs": 2560,
+            "endMs": 2620
+          },
+          {
+            "w": "note.",
+            "startMs": 2620,
+            "endMs": 2820
+          },
+          {
+            "w": "Write",
+            "startMs": 3520,
+            "endMs": 3560
+          },
+          {
+            "w": "a",
+            "startMs": 3560,
+            "endMs": 3680
+          },
+          {
+            "w": "console",
+            "startMs": 3680,
+            "endMs": 3980
+          },
+          {
+            "w": "dot",
+            "startMs": 3980,
+            "endMs": 3980
+          },
+          {
+            "w": "log",
+            "startMs": 3980,
+            "endMs": 4700
+          },
+          {
+            "w": "that",
+            "startMs": 4700,
+            "endMs": 4980
+          },
+          {
+            "w": "prints",
+            "startMs": 4980,
+            "endMs": 5160
+          },
+          {
+            "w": "your",
+            "startMs": 5160,
+            "endMs": 5380
+          },
+          {
+            "w": "name.",
+            "startMs": 5380,
+            "endMs": 5640
+          },
+          {
+            "w": "Keep",
+            "startMs": 6180,
+            "endMs": 6300
+          },
+          {
+            "w": "the",
+            "startMs": 6300,
+            "endMs": 6460
+          },
+          {
+            "w": "text",
+            "startMs": 6460,
+            "endMs": 6660
+          },
+          {
+            "w": "in",
+            "startMs": 6660,
+            "endMs": 6900
+          },
+          {
+            "w": "quotes,",
+            "startMs": 6900,
+            "endMs": 7160
+          },
+          {
+            "w": "end",
+            "startMs": 7540,
+            "endMs": 7780
+          },
+          {
+            "w": "with",
+            "startMs": 7780,
+            "endMs": 7960
+          },
+          {
+            "w": "a",
+            "startMs": 7960,
+            "endMs": 8040
+          },
+          {
+            "w": "semicolon,",
+            "startMs": 8040,
+            "endMs": 8700
+          },
+          {
+            "w": "and",
+            "startMs": 8880,
+            "endMs": 8920
+          },
+          {
+            "w": "be",
+            "startMs": 8920,
+            "endMs": 9060
+          },
+          {
+            "w": "creative.",
+            "startMs": 9060,
+            "endMs": 9380
+          },
+          {
+            "w": "Then",
+            "startMs": 10320,
+            "endMs": 10320
+          },
+          {
+            "w": "run",
+            "startMs": 10320,
+            "endMs": 10540
+          },
+          {
+            "w": "it.",
+            "startMs": 10540,
+            "endMs": 10740
+          },
+          {
+            "w": "Take",
+            "startMs": 11360,
+            "endMs": 11480
+          },
+          {
+            "w": "your",
+            "startMs": 11480,
+            "endMs": 11640
+          },
+          {
+            "w": "time,",
+            "startMs": 11640,
+            "endMs": 11920
+          },
+          {
+            "w": "there",
+            "startMs": 11920,
+            "endMs": 12260
+          },
+          {
+            "w": "is",
+            "startMs": 12260,
+            "endMs": 12400
+          },
+          {
+            "w": "no",
+            "startMs": 12400,
+            "endMs": 12600
+          },
+          {
+            "w": "rush.",
+            "startMs": 12600,
+            "endMs": 12900
+          },
+          {
+            "w": "Pause",
+            "startMs": 13460,
+            "endMs": 13660
+          },
+          {
+            "w": "here.",
+            "startMs": 13660,
+            "endMs": 13940
+          }
+        ]
+      }
+    },
+    {
+      "say": "Here's my solution. I write a console dot log with a name inside quotes, and end it with a semicolon.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "console dot log",
+          "text": "console.log(\"Hi, I'm Ada!\");\n"
+        }
+      ],
+      "pauseAfterMs": 500,
+      "audio": {
+        "src": "audio/js-hello-world/beat-10-5b748601.wav",
+        "durationMs": 6477,
+        "words": [
+          {
+            "w": "Here's",
+            "startMs": 0,
+            "endMs": 280
+          },
+          {
+            "w": "my",
+            "startMs": 280,
+            "endMs": 400
+          },
+          {
+            "w": "solution.",
+            "startMs": 400,
+            "endMs": 800
+          },
+          {
+            "w": "I",
+            "startMs": 1680,
+            "endMs": 1700
+          },
+          {
+            "w": "write",
+            "startMs": 1700,
+            "endMs": 1840
+          },
+          {
+            "w": "a",
+            "startMs": 1840,
+            "endMs": 1980
+          },
+          {
+            "w": "console",
+            "startMs": 1980,
+            "endMs": 2280
+          },
+          {
+            "w": "dot",
+            "startMs": 2280,
+            "endMs": 2280
+          },
+          {
+            "w": "log",
+            "startMs": 2280,
+            "endMs": 2960
+          },
+          {
+            "w": "with",
+            "startMs": 2960,
+            "endMs": 3200
+          },
+          {
+            "w": "a",
+            "startMs": 3200,
+            "endMs": 3280
+          },
+          {
+            "w": "name",
+            "startMs": 3280,
+            "endMs": 3500
+          },
+          {
+            "w": "inside",
+            "startMs": 3500,
+            "endMs": 3840
+          },
+          {
+            "w": "quotes,",
+            "startMs": 3840,
+            "endMs": 4300
+          },
+          {
+            "w": "and",
+            "startMs": 4300,
+            "endMs": 4880
+          },
+          {
+            "w": "end",
+            "startMs": 4880,
+            "endMs": 5120
+          },
+          {
+            "w": "it",
+            "startMs": 5120,
+            "endMs": 5320
+          },
+          {
+            "w": "with",
+            "startMs": 5320,
+            "endMs": 5460
+          },
+          {
+            "w": "a",
+            "startMs": 5460,
+            "endMs": 5540
+          },
+          {
+            "w": "semicolon.",
+            "startMs": 5540,
+            "endMs": 6240
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's run it, and there is my message in the console.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "run it"
+        },
+        {
+          "do": "point",
+          "at": "the console",
+          "target": {
+            "ui": "console"
+          }
+        }
+      ],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/js-hello-world/beat-11-2ab2627e.wav",
+        "durationMs": 3064,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 280
+          },
+          {
+            "w": "run",
+            "startMs": 280,
+            "endMs": 480
+          },
+          {
+            "w": "it,",
+            "startMs": 480,
+            "endMs": 640
+          },
+          {
+            "w": "and",
+            "startMs": 940,
+            "endMs": 1080
+          },
+          {
+            "w": "there",
+            "startMs": 1080,
+            "endMs": 1200
+          },
+          {
+            "w": "is",
+            "startMs": 1200,
+            "endMs": 1340
+          },
+          {
+            "w": "my",
+            "startMs": 1340,
+            "endMs": 1540
+          },
+          {
+            "w": "message",
+            "startMs": 1540,
+            "endMs": 1940
+          },
+          {
+            "w": "in",
+            "startMs": 1940,
+            "endMs": 2140
+          },
+          {
+            "w": "the",
+            "startMs": 2140,
+            "endMs": 2220
+          },
+          {
+            "w": "console.",
+            "startMs": 2220,
+            "endMs": 2540
+          }
+        ]
+      }
+    },
+    {
+      "say": "That's the whole idea. One line tells the computer to show a message, and the console is where it appears. Well done.",
+      "actions": [
+        {
+          "do": "point",
+          "at": "That's the whole idea",
+          "target": {
+            "ui": "tabs"
+          }
+        },
+        {
+          "do": "point",
+          "at": "the console is where",
+          "target": {
+            "ui": "console"
+          }
+        }
+      ],
+      "pauseAfterMs": 500,
+      "audio": {
+        "src": "audio/js-hello-world/beat-12-31703821.wav",
+        "durationMs": 7373,
+        "words": [
+          {
+            "w": "That's",
+            "startMs": 0,
+            "endMs": 220
+          },
+          {
+            "w": "the",
+            "startMs": 220,
+            "endMs": 320
+          },
+          {
+            "w": "whole",
+            "startMs": 320,
+            "endMs": 460
+          },
+          {
+            "w": "idea.",
+            "startMs": 460,
+            "endMs": 960
+          },
+          {
+            "w": "One",
+            "startMs": 1740,
+            "endMs": 1740
+          },
+          {
+            "w": "line",
+            "startMs": 1740,
+            "endMs": 2020
+          },
+          {
+            "w": "tells",
+            "startMs": 2020,
+            "endMs": 2340
+          },
+          {
+            "w": "the",
+            "startMs": 2340,
+            "endMs": 2580
+          },
+          {
+            "w": "computer",
+            "startMs": 2580,
+            "endMs": 2840
+          },
+          {
+            "w": "to",
+            "startMs": 2840,
+            "endMs": 3100
+          },
+          {
+            "w": "show",
+            "startMs": 3100,
+            "endMs": 3300
+          },
+          {
+            "w": "a",
+            "startMs": 3300,
+            "endMs": 3440
+          },
+          {
+            "w": "message,",
+            "startMs": 3440,
+            "endMs": 3780
+          },
+          {
+            "w": "and",
+            "startMs": 4300,
+            "endMs": 4340
+          },
+          {
+            "w": "the",
+            "startMs": 4340,
+            "endMs": 4420
+          },
+          {
+            "w": "console",
+            "startMs": 4420,
+            "endMs": 4660
+          },
+          {
+            "w": "is",
+            "startMs": 4660,
+            "endMs": 5160
+          },
+          {
+            "w": "where",
+            "startMs": 5160,
+            "endMs": 5340
+          },
+          {
+            "w": "it",
+            "startMs": 5340,
+            "endMs": 5480
+          },
+          {
+            "w": "appears.",
+            "startMs": 5480,
+            "endMs": 5680
+          },
+          {
+            "w": "Well",
+            "startMs": 6500,
+            "endMs": 6660
+          },
+          {
+            "w": "done.",
+            "startMs": 6660,
+            "endMs": 6940
+          }
+        ]
+      }
+    }
+  ]
+}

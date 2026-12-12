@@ -1,0 +1,15 @@
+{
+  "id": "async-project",
+  "title": "Project: a quote of the day",
+  "kind": "project",
+  "summary": "Fetch a quote from the internet and show it.",
+  "projectDemoUrl": "https://jnana.example/demos/quote-of-the-day",
+  "lessons": [
+    "js-timers",
+    "js-promises",
+    "js-async-await",
+    "js-fetch",
+    "js-errors",
+    "js-project-quote"
+  ]
+}

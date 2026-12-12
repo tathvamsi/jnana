@@ -1,0 +1,14 @@
+{
+  "id": "data-practice",
+  "title": "Practice: arrays and objects",
+  "kind": "practice",
+  "summary": "Drills on lists and records.",
+  "lessons": [
+    "practice-array-push",
+    "practice-map",
+    "practice-filter",
+    "practice-reduce",
+    "practice-object",
+    "practice-entries"
+  ]
+}

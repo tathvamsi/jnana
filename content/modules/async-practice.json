@@ -1,0 +1,12 @@
+{
+  "id": "async-practice",
+  "title": "Practice: asynchronous code",
+  "kind": "practice",
+  "summary": "Drills on waiting for things.",
+  "lessons": [
+    "practice-timeout",
+    "practice-promise",
+    "practice-await",
+    "practice-try-catch"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "functions-project",
+  "title": "Project: a word toolkit",
+  "kind": "project",
+  "summary": "Build small reusable functions that work on words.",
+  "projectDemoUrl": "https://jnana.example/demos/word-toolkit",
+  "lessons": [
+    "javascript-functions",
+    "js-function-defaults",
+    "js-arrow-functions",
+    "js-scope",
+    "js-closures",
+    "js-callbacks",
+    "js-project-word-toolkit"
+  ]
+}

@@ -1,0 +1,2064 @@
+{
+  "id": "practice-types",
+  "title": "Drill: what type is it?",
+  "topic": "use typeof and type conversion to classify values",
+  "level": "beginner",
+  "language": "javascript",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "This quick drill is about checking what kind of value a variable holds. The same-looking information can behave differently depending on whether it is text or a number. typeof helps us inspect values, and Number can convert numeric text when we need arithmetic. Keep the code editor open as we go. You can pause at any point and try the same steps yourself.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "This",
+          "file": "index.js",
+          "text": "const scoreText = \"42\";\nconst score = Number(scoreText);\nconsole.log(typeof scoreText, typeof score);\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-types/beat-0-70fd486b.wav",
+        "durationMs": 22371,
+        "words": [
+          {
+            "w": "This",
+            "startMs": 0,
+            "endMs": 140
+          },
+          {
+            "w": "quick",
+            "startMs": 140,
+            "endMs": 340
+          },
+          {
+            "w": "drill",
+            "startMs": 340,
+            "endMs": 600
+          },
+          {
+            "w": "is",
+            "startMs": 600,
+            "endMs": 940
+          },
+          {
+            "w": "about",
+            "startMs": 940,
+            "endMs": 1100
+          },
+          {
+            "w": "checking",
+            "startMs": 1100,
+            "endMs": 1460
+          },
+          {
+            "w": "what",
+            "startMs": 1460,
+            "endMs": 1800
+          },
+          {
+            "w": "kind",
+            "startMs": 1800,
+            "endMs": 2000
+          },
+          {
+            "w": "of",
+            "startMs": 2000,
+            "endMs": 2120
+          },
+          {
+            "w": "value",
+            "startMs": 2120,
+            "endMs": 2460
+          },
+          {
+            "w": "a",
+            "startMs": 2460,
+            "endMs": 2660
+          },
+          {
+            "w": "variable",
+            "startMs": 2660,
+            "endMs": 2880
+          },
+          {
+            "w": "holds.",
+            "startMs": 2880,
+            "endMs": 3360
+          },
+          {
+            "w": "The",
+            "startMs": 4300,
+            "endMs": 4340
+          },
+          {
+            "w": "same-looking",
+            "startMs": 4340,
+            "endMs": 4800
+          },
+          {
+            "w": "information",
+            "startMs": 4800,
+            "endMs": 5260
+          },
+          {
+            "w": "can",
+            "startMs": 5260,
+            "endMs": 5960
+          },
+          {
+            "w": "behave",
+            "startMs": 5960,
+            "endMs": 6180
+          },
+          {
+            "w": "differently",
+            "startMs": 6180,
+            "endMs": 6700
+          },
+          {
+            "w": "depending",
+            "startMs": 6700,
+            "endMs": 7120
+          },
+          {
+            "w": "on",
+            "startMs": 7120,
+            "endMs": 7520
+          },
+          {
+            "w": "whether",
+            "startMs": 7520,
+            "endMs": 7800
+          },
+          {
+            "w": "it",
+            "startMs": 7800,
+            "endMs": 8000
+          },
+          {
+            "w": "is",
+            "startMs": 8000,
+            "endMs": 8100
+          },
+          {
+            "w": "text",
+            "startMs": 8100,
+            "endMs": 8340
+          },
+          {
+            "w": "or",
+            "startMs": 8340,
+            "endMs": 8840
+          },
+          {
+            "w": "a",
+            "startMs": 8840,
+            "endMs": 8960
+          },
+          {
+            "w": "number.",
+            "startMs": 8960,
+            "endMs": 9240
+          },
+          {
+            "w": "typeof",
+            "startMs": 9240,
+            "endMs": 10460
+          },
+          {
+            "w": "helps",
+            "startMs": 10460,
+            "endMs": 10720
+          },
+          {
+            "w": "us",
+            "startMs": 10720,
+            "endMs": 10940
+          },
+          {
+            "w": "inspect",
+            "startMs": 10940,
+            "endMs": 11340
+          },
+          {
+            "w": "values,",
+            "startMs": 11340,
+            "endMs": 11940
+          },
+          {
+            "w": "and",
+            "startMs": 11940,
+            "endMs": 12560
+          },
+          {
+            "w": "Number",
+            "startMs": 12560,
+            "endMs": 12760
+          },
+          {
+            "w": "can",
+            "startMs": 12760,
+            "endMs": 13000
+          },
+          {
+            "w": "convert",
+            "startMs": 13000,
+            "endMs": 13380
+          },
+          {
+            "w": "numeric",
+            "startMs": 13380,
+            "endMs": 13580
+          },
+          {
+            "w": "text",
+            "startMs": 13580,
+            "endMs": 14120
+          },
+          {
+            "w": "when",
+            "startMs": 14120,
+            "endMs": 14580
+          },
+          {
+            "w": "we",
+            "startMs": 14580,
+            "endMs": 14700
+          },
+          {
+            "w": "need",
+            "startMs": 14700,
+            "endMs": 14920
+          },
+          {
+            "w": "arithmetic.",
+            "startMs": 14920,
+            "endMs": 15060
+          },
+          {
+            "w": "Keep",
+            "startMs": 16220,
+            "endMs": 16300
+          },
+          {
+            "w": "the",
+            "startMs": 16300,
+            "endMs": 16460
+          },
+          {
+            "w": "code",
+            "startMs": 16460,
+            "endMs": 16620
+          },
+          {
+            "w": "editor",
+            "startMs": 16620,
+            "endMs": 17000
+          },
+          {
+            "w": "open",
+            "startMs": 17000,
+            "endMs": 17320
+          },
+          {
+            "w": "as",
+            "startMs": 17320,
+            "endMs": 17820
+          },
+          {
+            "w": "we",
+            "startMs": 17820,
+            "endMs": 17980
+          },
+          {
+            "w": "go.",
+            "startMs": 17980,
+            "endMs": 18200
+          },
+          {
+            "w": "You",
+            "startMs": 18940,
+            "endMs": 19040
+          },
+          {
+            "w": "can",
+            "startMs": 19040,
+            "endMs": 19160
+          },
+          {
+            "w": "pause",
+            "startMs": 19160,
+            "endMs": 19420
+          },
+          {
+            "w": "at",
+            "startMs": 19420,
+            "endMs": 19720
+          },
+          {
+            "w": "any",
+            "startMs": 19720,
+            "endMs": 19860
+          },
+          {
+            "w": "point",
+            "startMs": 19860,
+            "endMs": 20140
+          },
+          {
+            "w": "and",
+            "startMs": 20140,
+            "endMs": 20540
+          },
+          {
+            "w": "try",
+            "startMs": 20540,
+            "endMs": 20740
+          },
+          {
+            "w": "the",
+            "startMs": 20740,
+            "endMs": 20940
+          },
+          {
+            "w": "same",
+            "startMs": 20940,
+            "endMs": 21160
+          },
+          {
+            "w": "steps",
+            "startMs": 21160,
+            "endMs": 21520
+          },
+          {
+            "w": "yourself.",
+            "startMs": 21520,
+            "endMs": 21740
+          }
+        ]
+      }
+    },
+    {
+      "say": "The string \"42\" is text, while 42 is a number. typeof returns the type name as a string. Number converts a numeric string to a number, but invalid numeric text becomes NaN, which means not a number. Take this one line at a time. Notice the punctuation as well as the words; both affect what JavaScript does.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "The",
+          "file": "index.js",
+          "text": "const priceText = \"99\";\nconst price = Number(priceText);\nconsole.log(typeof price);\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-types/beat-1-6809f5b8.wav",
+        "durationMs": 21261,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 80
+          },
+          {
+            "w": "string",
+            "startMs": 80,
+            "endMs": 340
+          },
+          {
+            "w": "\"42\"",
+            "startMs": 340,
+            "endMs": 820
+          },
+          {
+            "w": "is",
+            "startMs": 820,
+            "endMs": 1360
+          },
+          {
+            "w": "text,",
+            "startMs": 1360,
+            "endMs": 1560
+          },
+          {
+            "w": "while",
+            "startMs": 2080,
+            "endMs": 2220
+          },
+          {
+            "w": "42",
+            "startMs": 2220,
+            "endMs": 2520
+          },
+          {
+            "w": "is",
+            "startMs": 2520,
+            "endMs": 2980
+          },
+          {
+            "w": "a",
+            "startMs": 2980,
+            "endMs": 3060
+          },
+          {
+            "w": "number.",
+            "startMs": 3060,
+            "endMs": 3300
+          },
+          {
+            "w": "typeof",
+            "startMs": 3300,
+            "endMs": 4480
+          },
+          {
+            "w": "returns",
+            "startMs": 4480,
+            "endMs": 4820
+          },
+          {
+            "w": "the",
+            "startMs": 4820,
+            "endMs": 5180
+          },
+          {
+            "w": "type",
+            "startMs": 5180,
+            "endMs": 5400
+          },
+          {
+            "w": "name",
+            "startMs": 5400,
+            "endMs": 5640
+          },
+          {
+            "w": "as",
+            "startMs": 5640,
+            "endMs": 5900
+          },
+          {
+            "w": "a",
+            "startMs": 5900,
+            "endMs": 5980
+          },
+          {
+            "w": "string.",
+            "startMs": 5980,
+            "endMs": 6260
+          },
+          {
+            "w": "Number",
+            "startMs": 6960,
+            "endMs": 7220
+          },
+          {
+            "w": "converts",
+            "startMs": 7220,
+            "endMs": 7520
+          },
+          {
+            "w": "a",
+            "startMs": 7520,
+            "endMs": 7900
+          },
+          {
+            "w": "numeric",
+            "startMs": 7900,
+            "endMs": 8060
+          },
+          {
+            "w": "string",
+            "startMs": 8060,
+            "endMs": 8540
+          },
+          {
+            "w": "to",
+            "startMs": 8540,
+            "endMs": 8800
+          },
+          {
+            "w": "a",
+            "startMs": 8800,
+            "endMs": 8900
+          },
+          {
+            "w": "number,",
+            "startMs": 8900,
+            "endMs": 9160
+          },
+          {
+            "w": "but",
+            "startMs": 9520,
+            "endMs": 9620
+          },
+          {
+            "w": "invalid",
+            "startMs": 9620,
+            "endMs": 9880
+          },
+          {
+            "w": "numeric",
+            "startMs": 9880,
+            "endMs": 10340
+          },
+          {
+            "w": "text",
+            "startMs": 10340,
+            "endMs": 10760
+          },
+          {
+            "w": "becomes",
+            "startMs": 10760,
+            "endMs": 11340
+          },
+          {
+            "w": "NaN,",
+            "startMs": 11340,
+            "endMs": 12380
+          },
+          {
+            "w": "which",
+            "startMs": 12380,
+            "endMs": 12540
+          },
+          {
+            "w": "means",
+            "startMs": 12540,
+            "endMs": 12760
+          },
+          {
+            "w": "not",
+            "startMs": 12760,
+            "endMs": 13120
+          },
+          {
+            "w": "a",
+            "startMs": 13120,
+            "endMs": 13260
+          },
+          {
+            "w": "number.",
+            "startMs": 13260,
+            "endMs": 13500
+          },
+          {
+            "w": "Take",
+            "startMs": 14380,
+            "endMs": 14380
+          },
+          {
+            "w": "this",
+            "startMs": 14380,
+            "endMs": 14620
+          },
+          {
+            "w": "one",
+            "startMs": 14620,
+            "endMs": 14800
+          },
+          {
+            "w": "line",
+            "startMs": 14800,
+            "endMs": 15040
+          },
+          {
+            "w": "at",
+            "startMs": 15040,
+            "endMs": 15340
+          },
+          {
+            "w": "a",
+            "startMs": 15340,
+            "endMs": 15380
+          },
+          {
+            "w": "time.",
+            "startMs": 15380,
+            "endMs": 15720
+          },
+          {
+            "w": "Notice",
+            "startMs": 16340,
+            "endMs": 16540
+          },
+          {
+            "w": "the",
+            "startMs": 16540,
+            "endMs": 16780
+          },
+          {
+            "w": "punctuation",
+            "startMs": 16780,
+            "endMs": 17220
+          },
+          {
+            "w": "as",
+            "startMs": 17220,
+            "endMs": 17740
+          },
+          {
+            "w": "well",
+            "startMs": 17740,
+            "endMs": 17900
+          },
+          {
+            "w": "as",
+            "startMs": 17900,
+            "endMs": 18100
+          },
+          {
+            "w": "the",
+            "startMs": 18100,
+            "endMs": 18220
+          },
+          {
+            "w": "words;",
+            "startMs": 18220,
+            "endMs": 18440
+          },
+          {
+            "w": "both",
+            "startMs": 18860,
+            "endMs": 19140
+          },
+          {
+            "w": "affect",
+            "startMs": 19140,
+            "endMs": 19540
+          },
+          {
+            "w": "what",
+            "startMs": 19540,
+            "endMs": 19860
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 19860,
+            "endMs": 20220
+          },
+          {
+            "w": "does.",
+            "startMs": 20220,
+            "endMs": 20840
+          }
+        ]
+      }
+    },
+    {
+      "say": "Conversion should be intentional. If we add two strings, JavaScript may join them; if we add two numbers, it calculates. Inspecting or converting a value at the boundary of user input can prevent confusing results later. Before we run it, make a prediction. Even a wrong guess gives us something useful to compare with the result.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "Conversion"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-types/beat-2-7b8f6daa.wav",
+        "durationMs": 21069,
+        "words": [
+          {
+            "w": "Conversion",
+            "startMs": 0,
+            "endMs": 260
+          },
+          {
+            "w": "should",
+            "startMs": 260,
+            "endMs": 740
+          },
+          {
+            "w": "be",
+            "startMs": 740,
+            "endMs": 880
+          },
+          {
+            "w": "intentional.",
+            "startMs": 880,
+            "endMs": 1180
+          },
+          {
+            "w": "If",
+            "startMs": 2160,
+            "endMs": 2160
+          },
+          {
+            "w": "we",
+            "startMs": 2160,
+            "endMs": 2260
+          },
+          {
+            "w": "add",
+            "startMs": 2260,
+            "endMs": 2460
+          },
+          {
+            "w": "two",
+            "startMs": 2460,
+            "endMs": 2700
+          },
+          {
+            "w": "strings,",
+            "startMs": 2700,
+            "endMs": 3100
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 3840,
+            "endMs": 3880
+          },
+          {
+            "w": "may",
+            "startMs": 3880,
+            "endMs": 4460
+          },
+          {
+            "w": "join",
+            "startMs": 4460,
+            "endMs": 4680
+          },
+          {
+            "w": "them;",
+            "startMs": 4680,
+            "endMs": 4980
+          },
+          {
+            "w": "if",
+            "startMs": 5520,
+            "endMs": 5600
+          },
+          {
+            "w": "we",
+            "startMs": 5600,
+            "endMs": 5700
+          },
+          {
+            "w": "add",
+            "startMs": 5700,
+            "endMs": 5920
+          },
+          {
+            "w": "two",
+            "startMs": 5920,
+            "endMs": 6140
+          },
+          {
+            "w": "numbers,",
+            "startMs": 6140,
+            "endMs": 6520
+          },
+          {
+            "w": "it",
+            "startMs": 6900,
+            "endMs": 6940
+          },
+          {
+            "w": "calculates.",
+            "startMs": 6940,
+            "endMs": 7300
+          },
+          {
+            "w": "Inspecting",
+            "startMs": 8680,
+            "endMs": 9020
+          },
+          {
+            "w": "or",
+            "startMs": 9020,
+            "endMs": 9280
+          },
+          {
+            "w": "converting",
+            "startMs": 9280,
+            "endMs": 9600
+          },
+          {
+            "w": "a",
+            "startMs": 9600,
+            "endMs": 9920
+          },
+          {
+            "w": "value",
+            "startMs": 9920,
+            "endMs": 10220
+          },
+          {
+            "w": "at",
+            "startMs": 10220,
+            "endMs": 10460
+          },
+          {
+            "w": "the",
+            "startMs": 10460,
+            "endMs": 10540
+          },
+          {
+            "w": "boundary",
+            "startMs": 10540,
+            "endMs": 10840
+          },
+          {
+            "w": "of",
+            "startMs": 10840,
+            "endMs": 11100
+          },
+          {
+            "w": "user",
+            "startMs": 11100,
+            "endMs": 11340
+          },
+          {
+            "w": "input",
+            "startMs": 11340,
+            "endMs": 11640
+          },
+          {
+            "w": "can",
+            "startMs": 11640,
+            "endMs": 12240
+          },
+          {
+            "w": "prevent",
+            "startMs": 12240,
+            "endMs": 12520
+          },
+          {
+            "w": "confusing",
+            "startMs": 12520,
+            "endMs": 13040
+          },
+          {
+            "w": "results",
+            "startMs": 13040,
+            "endMs": 13560
+          },
+          {
+            "w": "later.",
+            "startMs": 13560,
+            "endMs": 13980
+          },
+          {
+            "w": "Before",
+            "startMs": 14980,
+            "endMs": 14980
+          },
+          {
+            "w": "we",
+            "startMs": 14980,
+            "endMs": 15160
+          },
+          {
+            "w": "run",
+            "startMs": 15160,
+            "endMs": 15320
+          },
+          {
+            "w": "it,",
+            "startMs": 15320,
+            "endMs": 15540
+          },
+          {
+            "w": "make",
+            "startMs": 15760,
+            "endMs": 15940
+          },
+          {
+            "w": "a",
+            "startMs": 15940,
+            "endMs": 16060
+          },
+          {
+            "w": "prediction.",
+            "startMs": 16060,
+            "endMs": 16220
+          },
+          {
+            "w": "Even",
+            "startMs": 17260,
+            "endMs": 17460
+          },
+          {
+            "w": "a",
+            "startMs": 17460,
+            "endMs": 17600
+          },
+          {
+            "w": "wrong",
+            "startMs": 17600,
+            "endMs": 17820
+          },
+          {
+            "w": "guess",
+            "startMs": 17820,
+            "endMs": 18200
+          },
+          {
+            "w": "gives",
+            "startMs": 18200,
+            "endMs": 18540
+          },
+          {
+            "w": "us",
+            "startMs": 18540,
+            "endMs": 18700
+          },
+          {
+            "w": "something",
+            "startMs": 18700,
+            "endMs": 19020
+          },
+          {
+            "w": "useful",
+            "startMs": 19020,
+            "endMs": 19300
+          },
+          {
+            "w": "to",
+            "startMs": 19300,
+            "endMs": 19680
+          },
+          {
+            "w": "compare",
+            "startMs": 19680,
+            "endMs": 19900
+          },
+          {
+            "w": "with",
+            "startMs": 19900,
+            "endMs": 20220
+          },
+          {
+            "w": "the",
+            "startMs": 20220,
+            "endMs": 20320
+          },
+          {
+            "w": "result.",
+            "startMs": 20320,
+            "endMs": 20520
+          }
+        ]
+      }
+    },
+    {
+      "say": "Now we will classify a second piece of input and keep both its converted value and type name. The goal is not to call typeof everywhere; it is to understand the difference between the characters a user typed and the numeric value a calculation needs. Look at the output beside the code. We are checking one idea at a time, so it is easier to see what changed.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-types/beat-3-879a0d7f.wav",
+        "durationMs": 22520,
+        "words": [
+          {
+            "w": "Now",
+            "startMs": 0,
+            "endMs": 240
+          },
+          {
+            "w": "we",
+            "startMs": 240,
+            "endMs": 440
+          },
+          {
+            "w": "will",
+            "startMs": 440,
+            "endMs": 560
+          },
+          {
+            "w": "classify",
+            "startMs": 560,
+            "endMs": 860
+          },
+          {
+            "w": "a",
+            "startMs": 860,
+            "endMs": 1320
+          },
+          {
+            "w": "second",
+            "startMs": 1320,
+            "endMs": 1580
+          },
+          {
+            "w": "piece",
+            "startMs": 1580,
+            "endMs": 1820
+          },
+          {
+            "w": "of",
+            "startMs": 1820,
+            "endMs": 2000
+          },
+          {
+            "w": "input",
+            "startMs": 2000,
+            "endMs": 2200
+          },
+          {
+            "w": "and",
+            "startMs": 2620,
+            "endMs": 2860
+          },
+          {
+            "w": "keep",
+            "startMs": 2860,
+            "endMs": 3080
+          },
+          {
+            "w": "both",
+            "startMs": 3080,
+            "endMs": 3360
+          },
+          {
+            "w": "its",
+            "startMs": 3360,
+            "endMs": 3560
+          },
+          {
+            "w": "converted",
+            "startMs": 3560,
+            "endMs": 3920
+          },
+          {
+            "w": "value",
+            "startMs": 3920,
+            "endMs": 4440
+          },
+          {
+            "w": "and",
+            "startMs": 4440,
+            "endMs": 4920
+          },
+          {
+            "w": "type",
+            "startMs": 4920,
+            "endMs": 5180
+          },
+          {
+            "w": "name.",
+            "startMs": 5180,
+            "endMs": 5400
+          },
+          {
+            "w": "The",
+            "startMs": 6200,
+            "endMs": 6300
+          },
+          {
+            "w": "goal",
+            "startMs": 6300,
+            "endMs": 6500
+          },
+          {
+            "w": "is",
+            "startMs": 6500,
+            "endMs": 6740
+          },
+          {
+            "w": "not",
+            "startMs": 6740,
+            "endMs": 6940
+          },
+          {
+            "w": "to",
+            "startMs": 6940,
+            "endMs": 7120
+          },
+          {
+            "w": "call",
+            "startMs": 7120,
+            "endMs": 7340
+          },
+          {
+            "w": "typeof",
+            "startMs": 7340,
+            "endMs": 7840
+          },
+          {
+            "w": "everywhere;",
+            "startMs": 7840,
+            "endMs": 8140
+          },
+          {
+            "w": "it",
+            "startMs": 8860,
+            "endMs": 9040
+          },
+          {
+            "w": "is",
+            "startMs": 9040,
+            "endMs": 9140
+          },
+          {
+            "w": "to",
+            "startMs": 9140,
+            "endMs": 9280
+          },
+          {
+            "w": "understand",
+            "startMs": 9280,
+            "endMs": 9520
+          },
+          {
+            "w": "the",
+            "startMs": 9520,
+            "endMs": 9960
+          },
+          {
+            "w": "difference",
+            "startMs": 9960,
+            "endMs": 10240
+          },
+          {
+            "w": "between",
+            "startMs": 10240,
+            "endMs": 10600
+          },
+          {
+            "w": "the",
+            "startMs": 10600,
+            "endMs": 10740
+          },
+          {
+            "w": "characters",
+            "startMs": 10740,
+            "endMs": 11040
+          },
+          {
+            "w": "a",
+            "startMs": 11620,
+            "endMs": 11660
+          },
+          {
+            "w": "user",
+            "startMs": 11660,
+            "endMs": 11940
+          },
+          {
+            "w": "typed",
+            "startMs": 11940,
+            "endMs": 12200
+          },
+          {
+            "w": "and",
+            "startMs": 12780,
+            "endMs": 12900
+          },
+          {
+            "w": "the",
+            "startMs": 12900,
+            "endMs": 13020
+          },
+          {
+            "w": "numeric",
+            "startMs": 13020,
+            "endMs": 13240
+          },
+          {
+            "w": "value",
+            "startMs": 13240,
+            "endMs": 13780
+          },
+          {
+            "w": "a",
+            "startMs": 13780,
+            "endMs": 13980
+          },
+          {
+            "w": "calculation",
+            "startMs": 13980,
+            "endMs": 14240
+          },
+          {
+            "w": "needs.",
+            "startMs": 14240,
+            "endMs": 14880
+          },
+          {
+            "w": "Look",
+            "startMs": 15880,
+            "endMs": 15940
+          },
+          {
+            "w": "at",
+            "startMs": 15940,
+            "endMs": 16040
+          },
+          {
+            "w": "the",
+            "startMs": 16040,
+            "endMs": 16120
+          },
+          {
+            "w": "output",
+            "startMs": 16120,
+            "endMs": 16420
+          },
+          {
+            "w": "beside",
+            "startMs": 16420,
+            "endMs": 16780
+          },
+          {
+            "w": "the",
+            "startMs": 16780,
+            "endMs": 17060
+          },
+          {
+            "w": "code.",
+            "startMs": 17060,
+            "endMs": 17300
+          },
+          {
+            "w": "We",
+            "startMs": 17900,
+            "endMs": 18080
+          },
+          {
+            "w": "are",
+            "startMs": 18080,
+            "endMs": 18140
+          },
+          {
+            "w": "checking",
+            "startMs": 18140,
+            "endMs": 18360
+          },
+          {
+            "w": "one",
+            "startMs": 18360,
+            "endMs": 18720
+          },
+          {
+            "w": "idea",
+            "startMs": 18720,
+            "endMs": 19140
+          },
+          {
+            "w": "at",
+            "startMs": 19140,
+            "endMs": 19440
+          },
+          {
+            "w": "a",
+            "startMs": 19440,
+            "endMs": 19480
+          },
+          {
+            "w": "time,",
+            "startMs": 19480,
+            "endMs": 19840
+          },
+          {
+            "w": "so",
+            "startMs": 20200,
+            "endMs": 20400
+          },
+          {
+            "w": "it",
+            "startMs": 20400,
+            "endMs": 20540
+          },
+          {
+            "w": "is",
+            "startMs": 20540,
+            "endMs": 20640
+          },
+          {
+            "w": "easier",
+            "startMs": 20640,
+            "endMs": 21060
+          },
+          {
+            "w": "to",
+            "startMs": 21060,
+            "endMs": 21300
+          },
+          {
+            "w": "see",
+            "startMs": 21300,
+            "endMs": 21460
+          },
+          {
+            "w": "what",
+            "startMs": 21460,
+            "endMs": 21680
+          },
+          {
+            "w": "changed.",
+            "startMs": 21680,
+            "endMs": 21960
+          }
+        ]
+      }
+    },
+    {
+      "say": "The output type is number because Number converted the text. scoreText remains a string; conversion creates a new value rather than changing the original. If the input might be invalid, a real form should check the result before using it. If that part felt quick, pause and read the expression again. We will use this idea in the challenge.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "The"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-types/beat-4-001bfbd3.wav",
+        "durationMs": 21304,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 80
+          },
+          {
+            "w": "output",
+            "startMs": 80,
+            "endMs": 320
+          },
+          {
+            "w": "type",
+            "startMs": 320,
+            "endMs": 660
+          },
+          {
+            "w": "is",
+            "startMs": 660,
+            "endMs": 900
+          },
+          {
+            "w": "number",
+            "startMs": 900,
+            "endMs": 1080
+          },
+          {
+            "w": "because",
+            "startMs": 1080,
+            "endMs": 1520
+          },
+          {
+            "w": "Number",
+            "startMs": 1520,
+            "endMs": 1880
+          },
+          {
+            "w": "converted",
+            "startMs": 1880,
+            "endMs": 2280
+          },
+          {
+            "w": "the",
+            "startMs": 2280,
+            "endMs": 2540
+          },
+          {
+            "w": "text.",
+            "startMs": 2540,
+            "endMs": 2740
+          },
+          {
+            "w": "scoreText",
+            "startMs": 2740,
+            "endMs": 4100
+          },
+          {
+            "w": "remains",
+            "startMs": 4100,
+            "endMs": 4660
+          },
+          {
+            "w": "a",
+            "startMs": 4660,
+            "endMs": 4920
+          },
+          {
+            "w": "string;",
+            "startMs": 4920,
+            "endMs": 5240
+          },
+          {
+            "w": "conversion",
+            "startMs": 5940,
+            "endMs": 5940
+          },
+          {
+            "w": "creates",
+            "startMs": 5940,
+            "endMs": 6660
+          },
+          {
+            "w": "a",
+            "startMs": 6660,
+            "endMs": 6860
+          },
+          {
+            "w": "new",
+            "startMs": 6860,
+            "endMs": 7000
+          },
+          {
+            "w": "value",
+            "startMs": 7000,
+            "endMs": 7300
+          },
+          {
+            "w": "rather",
+            "startMs": 7300,
+            "endMs": 7700
+          },
+          {
+            "w": "than",
+            "startMs": 7700,
+            "endMs": 8040
+          },
+          {
+            "w": "changing",
+            "startMs": 8040,
+            "endMs": 8320
+          },
+          {
+            "w": "the",
+            "startMs": 8320,
+            "endMs": 8700
+          },
+          {
+            "w": "original.",
+            "startMs": 8700,
+            "endMs": 8880
+          },
+          {
+            "w": "If",
+            "startMs": 9960,
+            "endMs": 10020
+          },
+          {
+            "w": "the",
+            "startMs": 10020,
+            "endMs": 10140
+          },
+          {
+            "w": "input",
+            "startMs": 10140,
+            "endMs": 10400
+          },
+          {
+            "w": "might",
+            "startMs": 10400,
+            "endMs": 10720
+          },
+          {
+            "w": "be",
+            "startMs": 10720,
+            "endMs": 10900
+          },
+          {
+            "w": "invalid,",
+            "startMs": 10900,
+            "endMs": 11020
+          },
+          {
+            "w": "a",
+            "startMs": 11740,
+            "endMs": 11840
+          },
+          {
+            "w": "real",
+            "startMs": 11840,
+            "endMs": 12040
+          },
+          {
+            "w": "form",
+            "startMs": 12040,
+            "endMs": 12520
+          },
+          {
+            "w": "should",
+            "startMs": 12520,
+            "endMs": 12780
+          },
+          {
+            "w": "check",
+            "startMs": 12780,
+            "endMs": 13000
+          },
+          {
+            "w": "the",
+            "startMs": 13000,
+            "endMs": 13220
+          },
+          {
+            "w": "result",
+            "startMs": 13220,
+            "endMs": 13500
+          },
+          {
+            "w": "before",
+            "startMs": 13500,
+            "endMs": 13800
+          },
+          {
+            "w": "using",
+            "startMs": 13800,
+            "endMs": 14260
+          },
+          {
+            "w": "it.",
+            "startMs": 14260,
+            "endMs": 14500
+          },
+          {
+            "w": "If",
+            "startMs": 15180,
+            "endMs": 15320
+          },
+          {
+            "w": "that",
+            "startMs": 15320,
+            "endMs": 15460
+          },
+          {
+            "w": "part",
+            "startMs": 15460,
+            "endMs": 15680
+          },
+          {
+            "w": "felt",
+            "startMs": 15680,
+            "endMs": 16020
+          },
+          {
+            "w": "quick,",
+            "startMs": 16020,
+            "endMs": 16320
+          },
+          {
+            "w": "pause",
+            "startMs": 16680,
+            "endMs": 16900
+          },
+          {
+            "w": "and",
+            "startMs": 17340,
+            "endMs": 17380
+          },
+          {
+            "w": "read",
+            "startMs": 17380,
+            "endMs": 17580
+          },
+          {
+            "w": "the",
+            "startMs": 17580,
+            "endMs": 17780
+          },
+          {
+            "w": "expression",
+            "startMs": 17780,
+            "endMs": 18160
+          },
+          {
+            "w": "again.",
+            "startMs": 18160,
+            "endMs": 18580
+          },
+          {
+            "w": "We",
+            "startMs": 19120,
+            "endMs": 19240
+          },
+          {
+            "w": "will",
+            "startMs": 19240,
+            "endMs": 19320
+          },
+          {
+            "w": "use",
+            "startMs": 19320,
+            "endMs": 19500
+          },
+          {
+            "w": "this",
+            "startMs": 19500,
+            "endMs": 19700
+          },
+          {
+            "w": "idea",
+            "startMs": 19700,
+            "endMs": 20100
+          },
+          {
+            "w": "in",
+            "startMs": 20100,
+            "endMs": 20420
+          },
+          {
+            "w": "the",
+            "startMs": 20420,
+            "endMs": 20520
+          },
+          {
+            "w": "challenge.",
+            "startMs": 20520,
+            "endMs": 20820
+          }
+        ]
+      }
+    },
+    {
+      "say": "Pause here and try it before looking at the finished code. Convert the text \"18\" to a number and store typeof the converted value in ageType. Read the prompt once more and decide what value you need to create.",
+      "actions": [
+        {
+          "prompt": "Convert the text \"18\" to a number and store typeof the converted value in ageType.",
+          "hint": "Think about the value and type required. Use the variables already in the file, then check the result.",
+          "solution": [
+            {
+              "path": "index.js",
+              "content": "const scoreText = \"42\";\nconst score = Number(scoreText);\nconsole.log(typeof scoreText, typeof score);\nconst priceText = \"99\";\nconst price = Number(priceText);\nconsole.log(typeof price);\nconst ageText = \"18\";\nconst age = Number(ageText);\nconst ageType = typeof age;\n"
+            }
+          ],
+          "tests": [
+            {
+              "description": "age is the number 18",
+              "assert": "age === 18"
+            },
+            {
+              "description": "ageType reports number",
+              "assert": "ageType === \"number\""
+            }
+          ],
+          "do": "challenge",
+          "at": "Pause"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-types/beat-5-3e054830.wav",
+        "durationMs": 13581,
+        "words": [
+          {
+            "w": "Pause",
+            "startMs": 0,
+            "endMs": 240
+          },
+          {
+            "w": "here",
+            "startMs": 240,
+            "endMs": 540
+          },
+          {
+            "w": "and",
+            "startMs": 540,
+            "endMs": 760
+          },
+          {
+            "w": "try",
+            "startMs": 760,
+            "endMs": 1000
+          },
+          {
+            "w": "it",
+            "startMs": 1000,
+            "endMs": 1240
+          },
+          {
+            "w": "before",
+            "startMs": 1240,
+            "endMs": 1400
+          },
+          {
+            "w": "looking",
+            "startMs": 1400,
+            "endMs": 1760
+          },
+          {
+            "w": "at",
+            "startMs": 1760,
+            "endMs": 1980
+          },
+          {
+            "w": "the",
+            "startMs": 1980,
+            "endMs": 2060
+          },
+          {
+            "w": "finished",
+            "startMs": 2060,
+            "endMs": 2340
+          },
+          {
+            "w": "code.",
+            "startMs": 2340,
+            "endMs": 2720
+          },
+          {
+            "w": "Convert",
+            "startMs": 3720,
+            "endMs": 3720
+          },
+          {
+            "w": "the",
+            "startMs": 3720,
+            "endMs": 3980
+          },
+          {
+            "w": "text",
+            "startMs": 3980,
+            "endMs": 4240
+          },
+          {
+            "w": "\"18\"",
+            "startMs": 4660,
+            "endMs": 5020
+          },
+          {
+            "w": "to",
+            "startMs": 5480,
+            "endMs": 5700
+          },
+          {
+            "w": "a",
+            "startMs": 5700,
+            "endMs": 5820
+          },
+          {
+            "w": "number",
+            "startMs": 5820,
+            "endMs": 6120
+          },
+          {
+            "w": "and",
+            "startMs": 6120,
+            "endMs": 6360
+          },
+          {
+            "w": "store",
+            "startMs": 6360,
+            "endMs": 6680
+          },
+          {
+            "w": "typeof",
+            "startMs": 6680,
+            "endMs": 7200
+          },
+          {
+            "w": "the",
+            "startMs": 7200,
+            "endMs": 7420
+          },
+          {
+            "w": "converted",
+            "startMs": 7420,
+            "endMs": 7640
+          },
+          {
+            "w": "value",
+            "startMs": 7640,
+            "endMs": 8220
+          },
+          {
+            "w": "in",
+            "startMs": 8220,
+            "endMs": 8460
+          },
+          {
+            "w": "ageType.",
+            "startMs": 8460,
+            "endMs": 9780
+          },
+          {
+            "w": "Read",
+            "startMs": 9780,
+            "endMs": 9960
+          },
+          {
+            "w": "the",
+            "startMs": 9960,
+            "endMs": 10120
+          },
+          {
+            "w": "prompt",
+            "startMs": 10120,
+            "endMs": 10300
+          },
+          {
+            "w": "once",
+            "startMs": 10300,
+            "endMs": 10620
+          },
+          {
+            "w": "more",
+            "startMs": 10620,
+            "endMs": 10900
+          },
+          {
+            "w": "and",
+            "startMs": 10900,
+            "endMs": 11420
+          },
+          {
+            "w": "decide",
+            "startMs": 11420,
+            "endMs": 11560
+          },
+          {
+            "w": "what",
+            "startMs": 11560,
+            "endMs": 12000
+          },
+          {
+            "w": "value",
+            "startMs": 12000,
+            "endMs": 12360
+          },
+          {
+            "w": "you",
+            "startMs": 12360,
+            "endMs": 12540
+          },
+          {
+            "w": "need",
+            "startMs": 12540,
+            "endMs": 12680
+          },
+          {
+            "w": "to",
+            "startMs": 12680,
+            "endMs": 12840
+          },
+          {
+            "w": "create.",
+            "startMs": 12840,
+            "endMs": 13100
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's review what changed. The challenge added the requested behavior, and the earlier example still works. Next we will use the remainder operator to check whether a number is even. If your result differed, compare the variable names and values line by line.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/practice-types/beat-6-771829f0.wav",
+        "durationMs": 16483,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 280
+          },
+          {
+            "w": "review",
+            "startMs": 280,
+            "endMs": 540
+          },
+          {
+            "w": "what",
+            "startMs": 540,
+            "endMs": 820
+          },
+          {
+            "w": "changed.",
+            "startMs": 820,
+            "endMs": 1120
+          },
+          {
+            "w": "The",
+            "startMs": 2020,
+            "endMs": 2020
+          },
+          {
+            "w": "challenge",
+            "startMs": 2020,
+            "endMs": 2340
+          },
+          {
+            "w": "added",
+            "startMs": 2340,
+            "endMs": 2840
+          },
+          {
+            "w": "the",
+            "startMs": 2840,
+            "endMs": 3040
+          },
+          {
+            "w": "requested",
+            "startMs": 3040,
+            "endMs": 3380
+          },
+          {
+            "w": "behavior,",
+            "startMs": 3380,
+            "endMs": 3840
+          },
+          {
+            "w": "and",
+            "startMs": 4320,
+            "endMs": 4640
+          },
+          {
+            "w": "the",
+            "startMs": 4640,
+            "endMs": 4740
+          },
+          {
+            "w": "earlier",
+            "startMs": 4740,
+            "endMs": 5080
+          },
+          {
+            "w": "example",
+            "startMs": 5080,
+            "endMs": 5560
+          },
+          {
+            "w": "still",
+            "startMs": 5560,
+            "endMs": 6020
+          },
+          {
+            "w": "works.",
+            "startMs": 6020,
+            "endMs": 6400
+          },
+          {
+            "w": "Next",
+            "startMs": 7200,
+            "endMs": 7400
+          },
+          {
+            "w": "we",
+            "startMs": 7660,
+            "endMs": 7800
+          },
+          {
+            "w": "will",
+            "startMs": 7800,
+            "endMs": 7920
+          },
+          {
+            "w": "use",
+            "startMs": 7920,
+            "endMs": 8140
+          },
+          {
+            "w": "the",
+            "startMs": 8140,
+            "endMs": 8300
+          },
+          {
+            "w": "remainder",
+            "startMs": 8300,
+            "endMs": 8640
+          },
+          {
+            "w": "operator",
+            "startMs": 8640,
+            "endMs": 9060
+          },
+          {
+            "w": "to",
+            "startMs": 9060,
+            "endMs": 9540
+          },
+          {
+            "w": "check",
+            "startMs": 9540,
+            "endMs": 9760
+          },
+          {
+            "w": "whether",
+            "startMs": 9760,
+            "endMs": 10080
+          },
+          {
+            "w": "a",
+            "startMs": 10080,
+            "endMs": 10240
+          },
+          {
+            "w": "number",
+            "startMs": 10240,
+            "endMs": 10480
+          },
+          {
+            "w": "is",
+            "startMs": 10480,
+            "endMs": 10700
+          },
+          {
+            "w": "even.",
+            "startMs": 10700,
+            "endMs": 10940
+          },
+          {
+            "w": "If",
+            "startMs": 11700,
+            "endMs": 11800
+          },
+          {
+            "w": "your",
+            "startMs": 11800,
+            "endMs": 11920
+          },
+          {
+            "w": "result",
+            "startMs": 11920,
+            "endMs": 12220
+          },
+          {
+            "w": "differed,",
+            "startMs": 12220,
+            "endMs": 12700
+          },
+          {
+            "w": "compare",
+            "startMs": 13260,
+            "endMs": 13380
+          },
+          {
+            "w": "the",
+            "startMs": 13380,
+            "endMs": 13640
+          },
+          {
+            "w": "variable",
+            "startMs": 13640,
+            "endMs": 14020
+          },
+          {
+            "w": "names",
+            "startMs": 14020,
+            "endMs": 14400
+          },
+          {
+            "w": "and",
+            "startMs": 14400,
+            "endMs": 14720
+          },
+          {
+            "w": "values",
+            "startMs": 14720,
+            "endMs": 15120
+          },
+          {
+            "w": "line",
+            "startMs": 15120,
+            "endMs": 15500
+          },
+          {
+            "w": "by",
+            "startMs": 15500,
+            "endMs": 15780
+          },
+          {
+            "w": "line.",
+            "startMs": 15780,
+            "endMs": 16100
+          }
+        ]
+      }
+    }
+  ]
+}

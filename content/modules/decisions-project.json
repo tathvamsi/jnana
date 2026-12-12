@@ -1,0 +1,16 @@
+{
+  "id": "decisions-project",
+  "title": "Project: a number guessing game",
+  "kind": "project",
+  "summary": "Make a game that picks a number and tells you if you are close.",
+  "projectDemoUrl": "https://jnana.example/demos/number-guessing-game",
+  "lessons": [
+    "js-if-else",
+    "js-switch",
+    "js-logical-shortcuts",
+    "js-for-loops",
+    "js-while-loops",
+    "js-loop-patterns",
+    "js-project-guessing-game"
+  ]
+}

@@ -1,0 +1,42 @@
+/* Layout and motion for the dashboard. Tokens only. */
+.cardBody { position: relative; }
+.stretch { color: inherit; font: inherit; font-size: inherit; font-weight: inherit; text-decoration: none; }
+.stretch::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius-container); }
+.stretch:focus-visible { outline: none; }
+.stretch:focus-visible::after { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.raised { position: relative; z-index: 1; }
+.clamp { overflow-wrap: anywhere; font-size: 1.125rem; font-weight: var(--font-weight-semibold); }
+.blurb { font-size: var(--text-body-size); line-height: 1.5; }
+.fact { color: var(--color-text-secondary); }
+.chip { display: inline-flex; align-items: center; gap: var(--spacing-1-5); max-width: 100%; padding: var(--spacing-1) var(--spacing-3); border: var(--border-width) solid var(--color-accent); border-radius: 999px; color: var(--color-text-accent); font-size: var(--text-supporting-size); font-weight: var(--font-weight-semibold); text-decoration: none; }
+.chip:hover { background: color-mix(in srgb, var(--color-accent) 14%, transparent); }
+.chip svg { flex: none; }
+.chipLesson { min-width: 0; overflow: hidden; color: var(--color-text-secondary); font-weight: var(--font-weight-normal); text-overflow: ellipsis; white-space: nowrap; }
+.chipLesson::before { content: "\00b7\00a0"; }
+
+/* Cards lift on hover and keyboard focus; the border warms to the accent. */
+.lift { border-radius: var(--radius-container); transition: transform 160ms var(--ease-move, ease), box-shadow 160ms var(--ease-move, ease); }
+.lift > * { transition: border-color 160ms var(--ease-move, ease); }
+.lift:hover, .lift:focus-within { transform: translateY(-2px); box-shadow: 0 10px 28px var(--color-shadow); }
+.lift:hover > *, .lift:focus-within > * { border-color: var(--color-border-accent-soft); }
+@media (prefers-reduced-motion: reduce) {
+  .lift, .lift > * { transition: none; }
+  .lift:hover, .lift:focus-within { transform: none; }
+}
+
+.page { width: 100%; max-width: 1000px; margin-inline: auto; }
+.title { margin: 0; font-size: 2.5rem; line-height: 1.15; font-weight: var(--font-weight-bold); letter-spacing: -0.02em; text-align: center; }
+.gradientWord { background: linear-gradient(90deg, var(--color-text-accent), var(--color-text-info)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.subtitle { max-width: 56ch; margin: 0; color: var(--color-text-secondary); font-size: var(--text-large-size, 1.125rem); font-weight: var(--font-weight-normal); text-align: center; text-wrap: balance; }
+.count { display: inline-grid; place-items: center; min-width: 1.5rem; padding: 0 var(--spacing-1-5); border-radius: 999px; background: var(--color-background-muted); color: var(--color-text-secondary); font-size: var(--text-supporting-size); font-weight: var(--font-weight-semibold); }
+.countActive { background: var(--color-accent); color: var(--color-on-accent); }
+.mobileOnly { display: contents; }
+@media (min-width: 900px) { .mobileOnly { display: none; } }
+
+/* "Continue where you left off". */
+.resume { display: grid; grid-template-columns: 220px 1fr; }
+.resumeThumb { display: grid; place-items: center; min-height: 160px; background: linear-gradient(135deg, color-mix(in srgb, var(--tech, var(--color-border-emphasized)) 38%, var(--color-background-card)) 0%, var(--color-background-card) 100%); border-inline-end: var(--border-width) solid var(--color-border); }
+@media (max-width: 640px) { .resume { grid-template-columns: 1fr; } .resumeThumb { min-height: 96px; border-inline-end: 0; border-bottom: var(--border-width) solid var(--color-border); } }
+.lessonTitle { margin: 0; font-size: 1.5rem; font-weight: var(--font-weight-semibold); line-height: 1.25; }
+.eyebrow { color: var(--color-text-accent); font-size: var(--text-supporting-size); font-weight: var(--font-weight-semibold); letter-spacing: 0.06em; text-transform: uppercase; }
+.recommended { margin: 0; font-size: 1.25rem; font-weight: var(--font-weight-semibold); }

@@ -1,0 +1,13 @@
+{
+  "id": "decisions-practice",
+  "title": "Practice: decisions and loops",
+  "kind": "practice",
+  "summary": "Drills on branching and repeating.",
+  "lessons": [
+    "practice-if",
+    "practice-switch",
+    "practice-for",
+    "practice-while",
+    "practice-fizzbuzz"
+  ]
+}

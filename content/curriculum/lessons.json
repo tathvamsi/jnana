@@ -1,0 +1,1119 @@
+[
+  {
+    "id": "js-hello-world",
+    "title": "Hello, JavaScript",
+    "durationSec": 150,
+    "concepts": [
+      "console.log",
+      "running a file"
+    ],
+    "hasChallenge": true,
+    "xp": 20,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-variables",
+    "title": "Variables with let and const",
+    "durationSec": 124,
+    "concepts": [
+      "let",
+      "const",
+      "naming values"
+    ],
+    "hasChallenge": true,
+    "xp": 20,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-data-types",
+    "title": "Data types",
+    "durationSec": 170,
+    "concepts": [
+      "string",
+      "number",
+      "boolean",
+      "null and undefined",
+      "typeof"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-operators",
+    "title": "Operators and expressions",
+    "durationSec": 180,
+    "concepts": [
+      "arithmetic",
+      "comparison with ===",
+      "&&, || and !"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-strings",
+    "title": "Working with strings",
+    "durationSec": 190,
+    "concepts": [
+      "template literals",
+      "length",
+      "slice",
+      "includes"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-numbers-math",
+    "title": "Numbers and Math",
+    "durationSec": 170,
+    "concepts": [
+      "Math.round",
+      "Math.random",
+      "parseFloat",
+      "0.1 + 0.2"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-project-tip-calculator",
+    "title": "Build the tip calculator",
+    "durationSec": 270,
+    "concepts": [
+      "variables",
+      "operators",
+      "Math.round",
+      "template literals"
+    ],
+    "hasChallenge": true,
+    "xp": 70,
+    "language": "javascript",
+    "isMiniProject": true
+  },
+  {
+    "id": "practice-variables",
+    "title": "Drill: swap two variables",
+    "durationSec": 130,
+    "concepts": [
+      "let",
+      "assignment"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-types",
+    "title": "Drill: what type is it?",
+    "durationSec": 130,
+    "concepts": [
+      "typeof",
+      "type conversion"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-operators",
+    "title": "Drill: even or odd",
+    "durationSec": 140,
+    "concepts": [
+      "%",
+      "==="
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-strings",
+    "title": "Drill: shout a sentence",
+    "durationSec": 140,
+    "concepts": [
+      "toUpperCase",
+      "template literals"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-math",
+    "title": "Drill: roll a dice",
+    "durationSec": 150,
+    "concepts": [
+      "Math.random",
+      "Math.floor"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-if-else",
+    "title": "If and else",
+    "durationSec": 170,
+    "concepts": [
+      "if",
+      "else if",
+      "truthy and falsy"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-switch",
+    "title": "Switch and the ternary operator",
+    "durationSec": 160,
+    "concepts": [
+      "switch",
+      "ternary"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-logical-shortcuts",
+    "title": "Short-circuiting and default values",
+    "durationSec": 200,
+    "concepts": [
+      "&&",
+      "||",
+      "??",
+      "?."
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-for-loops",
+    "title": "For loops",
+    "durationSec": 180,
+    "concepts": [
+      "for",
+      "break",
+      "continue"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-while-loops",
+    "title": "While and do-while loops",
+    "durationSec": 170,
+    "concepts": [
+      "while",
+      "do...while",
+      "endless loops"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-loop-patterns",
+    "title": "Loop patterns",
+    "durationSec": 210,
+    "concepts": [
+      "sum",
+      "count",
+      "maximum",
+      "building a string"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-project-guessing-game",
+    "title": "Build the guessing game",
+    "durationSec": 285,
+    "concepts": [
+      "Math.random",
+      "while",
+      "if",
+      "comparison"
+    ],
+    "hasChallenge": true,
+    "xp": 80,
+    "language": "javascript",
+    "isMiniProject": true
+  },
+  {
+    "id": "practice-if",
+    "title": "Drill: grade a score",
+    "durationSec": 140,
+    "concepts": [
+      "if",
+      "else if"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-switch",
+    "title": "Drill: day of the week",
+    "durationSec": 130,
+    "concepts": [
+      "switch"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-for",
+    "title": "Drill: count down",
+    "durationSec": 140,
+    "concepts": [
+      "for",
+      "decrement"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-while",
+    "title": "Drill: double until big",
+    "durationSec": 140,
+    "concepts": [
+      "while"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-fizzbuzz",
+    "title": "Drill: FizzBuzz",
+    "durationSec": 170,
+    "concepts": [
+      "loops",
+      "%",
+      "if"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "javascript-functions",
+    "title": "Functions",
+    "durationSec": 156,
+    "concepts": [
+      "declaration",
+      "parameters",
+      "return"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-function-defaults",
+    "title": "Default and rest parameters",
+    "durationSec": 190,
+    "concepts": [
+      "default values",
+      "rest",
+      "options object"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-arrow-functions",
+    "title": "Arrow functions",
+    "durationSec": 160,
+    "concepts": [
+      "arrow syntax",
+      "implicit return"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-scope",
+    "title": "Scope and hoisting",
+    "durationSec": 200,
+    "concepts": [
+      "block scope",
+      "function scope",
+      "shadowing"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-closures",
+    "title": "Closures",
+    "durationSec": 220,
+    "concepts": [
+      "remembered variables",
+      "private state"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-callbacks",
+    "title": "Callbacks and higher-order functions",
+    "durationSec": 210,
+    "concepts": [
+      "passing functions",
+      "returning functions"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-project-word-toolkit",
+    "title": "Build the word toolkit",
+    "durationSec": 280,
+    "concepts": [
+      "functions",
+      "strings",
+      "callbacks"
+    ],
+    "hasChallenge": true,
+    "xp": 80,
+    "language": "javascript",
+    "isMiniProject": true
+  },
+  {
+    "id": "practice-function-basic",
+    "title": "Drill: write a greeting function",
+    "durationSec": 130,
+    "concepts": [
+      "function",
+      "return"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-arrow",
+    "title": "Drill: rewrite as an arrow",
+    "durationSec": 130,
+    "concepts": [
+      "arrow functions"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-default",
+    "title": "Drill: a default value",
+    "durationSec": 130,
+    "concepts": [
+      "default parameters"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-closure",
+    "title": "Drill: a counter",
+    "durationSec": 160,
+    "concepts": [
+      "closures"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-callback",
+    "title": "Drill: run something twice",
+    "durationSec": 150,
+    "concepts": [
+      "callbacks"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-arrays",
+    "title": "Arrays",
+    "durationSec": 170,
+    "concepts": [
+      "indexing",
+      "push",
+      "pop",
+      "length"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-array-loops",
+    "title": "Looping over arrays",
+    "durationSec": 160,
+    "concepts": [
+      "for...of",
+      "forEach"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-array-map-filter",
+    "title": "Map and filter",
+    "durationSec": 210,
+    "concepts": [
+      "map",
+      "filter",
+      "not changing the original"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-array-reduce",
+    "title": "Reduce, find and sort",
+    "durationSec": 230,
+    "concepts": [
+      "reduce",
+      "find",
+      "some",
+      "every",
+      "sort"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-destructuring-spread",
+    "title": "Destructuring and spread",
+    "durationSec": 200,
+    "concepts": [
+      "destructuring",
+      "spread"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-objects",
+    "title": "Objects",
+    "durationSec": 170,
+    "concepts": [
+      "properties",
+      "dot and bracket access"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-object-methods",
+    "title": "Methods and this",
+    "durationSec": 210,
+    "concepts": [
+      "methods",
+      "this"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-object-tools",
+    "title": "Object.keys, values and entries",
+    "durationSec": 180,
+    "concepts": [
+      "Object.keys",
+      "Object.entries"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-json",
+    "title": "JSON",
+    "durationSec": 170,
+    "concepts": [
+      "JSON.stringify",
+      "JSON.parse"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-project-shopping-cart",
+    "title": "Build the shopping cart",
+    "durationSec": 290,
+    "concepts": [
+      "arrays",
+      "objects",
+      "reduce",
+      "map"
+    ],
+    "hasChallenge": true,
+    "xp": 80,
+    "language": "javascript",
+    "isMiniProject": true
+  },
+  {
+    "id": "practice-array-push",
+    "title": "Drill: add to a list",
+    "durationSec": 130,
+    "concepts": [
+      "push"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-map",
+    "title": "Drill: double every number",
+    "durationSec": 140,
+    "concepts": [
+      "map"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-filter",
+    "title": "Drill: keep the long words",
+    "durationSec": 140,
+    "concepts": [
+      "filter"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-reduce",
+    "title": "Drill: add them up",
+    "durationSec": 160,
+    "concepts": [
+      "reduce"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-object",
+    "title": "Drill: describe a person",
+    "durationSec": 130,
+    "concepts": [
+      "objects"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-entries",
+    "title": "Drill: list every key",
+    "durationSec": 150,
+    "concepts": [
+      "Object.entries"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-dom-select",
+    "title": "Selecting elements",
+    "durationSec": 160,
+    "concepts": [
+      "querySelector",
+      "textContent"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-dom-change",
+    "title": "Changing the page",
+    "durationSec": 190,
+    "concepts": [
+      "createElement",
+      "classList",
+      "style"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-events",
+    "title": "Events",
+    "durationSec": 190,
+    "concepts": [
+      "addEventListener",
+      "event object"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-forms",
+    "title": "Forms and input",
+    "durationSec": 200,
+    "concepts": [
+      "input value",
+      "submit",
+      "preventDefault"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-storage",
+    "title": "localStorage",
+    "durationSec": 170,
+    "concepts": [
+      "setItem",
+      "getItem",
+      "JSON"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-project-todo",
+    "title": "Build the to-do list",
+    "durationSec": 290,
+    "concepts": [
+      "events",
+      "arrays",
+      "DOM updates",
+      "localStorage"
+    ],
+    "hasChallenge": true,
+    "xp": 80,
+    "language": "html",
+    "isMiniProject": true
+  },
+  {
+    "id": "practice-dom-text",
+    "title": "Drill: change a heading",
+    "durationSec": 130,
+    "concepts": [
+      "textContent"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-dom-add",
+    "title": "Drill: add a list item",
+    "durationSec": 150,
+    "concepts": [
+      "createElement",
+      "append"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-click",
+    "title": "Drill: count clicks",
+    "durationSec": 150,
+    "concepts": [
+      "click",
+      "state"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-input",
+    "title": "Drill: mirror what I type",
+    "durationSec": 150,
+    "concepts": [
+      "input event"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-timers",
+    "title": "Timers and the event loop",
+    "durationSec": 210,
+    "concepts": [
+      "setTimeout",
+      "setInterval",
+      "event loop"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-promises",
+    "title": "Promises",
+    "durationSec": 220,
+    "concepts": [
+      "then",
+      "catch",
+      "finally"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-async-await",
+    "title": "Async and await",
+    "durationSec": 210,
+    "concepts": [
+      "async",
+      "await",
+      "try/catch"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-fetch",
+    "title": "Fetching data",
+    "durationSec": 230,
+    "concepts": [
+      "fetch",
+      "response.json",
+      "loading and errors"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-errors",
+    "title": "Errors and debugging",
+    "durationSec": 200,
+    "concepts": [
+      "try/catch/throw",
+      "reading errors"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-project-quote",
+    "title": "Build the quote of the day",
+    "durationSec": 285,
+    "concepts": [
+      "fetch",
+      "async/await",
+      "DOM updates"
+    ],
+    "hasChallenge": true,
+    "xp": 80,
+    "language": "javascript",
+    "isMiniProject": true
+  },
+  {
+    "id": "practice-timeout",
+    "title": "Drill: say hello later",
+    "durationSec": 130,
+    "concepts": [
+      "setTimeout"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-promise",
+    "title": "Drill: resolve a promise",
+    "durationSec": 150,
+    "concepts": [
+      "Promise"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-await",
+    "title": "Drill: await a value",
+    "durationSec": 150,
+    "concepts": [
+      "await"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-try-catch",
+    "title": "Drill: catch the failure",
+    "durationSec": 150,
+    "concepts": [
+      "try/catch"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "javascript",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-modules",
+    "title": "Modules",
+    "durationSec": 190,
+    "concepts": [
+      "export",
+      "import"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-classes",
+    "title": "Classes",
+    "durationSec": 220,
+    "concepts": [
+      "class",
+      "constructor",
+      "methods"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-inheritance",
+    "title": "Inheritance and prototypes",
+    "durationSec": 230,
+    "concepts": [
+      "extends",
+      "super",
+      "prototype chain"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-iterators-generators",
+    "title": "Iterators and generators",
+    "durationSec": 230,
+    "concepts": [
+      "Symbol.iterator",
+      "function*"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-map-set",
+    "title": "Map, Set and WeakMap",
+    "durationSec": 210,
+    "concepts": [
+      "Map",
+      "Set"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-immutability-pure",
+    "title": "Pure functions and immutability",
+    "durationSec": 200,
+    "concepts": [
+      "pure functions",
+      "copying"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-dates-regex",
+    "title": "Dates and a first look at regex",
+    "durationSec": 220,
+    "concepts": [
+      "Date",
+      "regular expressions"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "js-project-quiz",
+    "title": "Build the quiz game",
+    "durationSec": 295,
+    "concepts": [
+      "classes",
+      "modules",
+      "events",
+      "fetch"
+    ],
+    "hasChallenge": true,
+    "xp": 80,
+    "language": "html",
+    "isMiniProject": true
+  },
+  {
+    "id": "practice-class",
+    "title": "Drill: a Dog class",
+    "durationSec": 150,
+    "concepts": [
+      "class"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-extends",
+    "title": "Drill: extend a class",
+    "durationSec": 160,
+    "concepts": [
+      "extends"
+    ],
+    "hasChallenge": true,
+    "xp": 40,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-set",
+    "title": "Drill: remove duplicates",
+    "durationSec": 140,
+    "concepts": [
+      "Set"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  },
+  {
+    "id": "practice-spread",
+    "title": "Drill: copy without changing",
+    "durationSec": 150,
+    "concepts": [
+      "spread"
+    ],
+    "hasChallenge": true,
+    "xp": 30,
+    "language": "html",
+    "isMiniProject": false
+  }
+]

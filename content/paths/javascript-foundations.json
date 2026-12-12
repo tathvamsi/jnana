@@ -1,0 +1,19 @@
+{
+  "id": "javascript-foundations",
+  "title": "JavaScript Foundations",
+  "tagline": "From your first console.log to real, working programs.",
+  "targetRole": "Junior JavaScript developer",
+  "level": "beginner",
+  "estimatedHours": 8,
+  "courses": [
+    "learn-javascript"
+  ],
+  "outcomes": [
+    "Read and write everyday JavaScript",
+    "Build small interactive web pages",
+    "Use asynchronous code and fetch data"
+  ],
+  "prerequisites": [
+    "A computer and a browser"
+  ]
+}

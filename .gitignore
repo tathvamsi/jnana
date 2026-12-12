@@ -1,0 +1,14 @@
+/node_modules
+/.next/
+/out/
+/build
+/coverage
+/test-results/
+/playwright-report/
+/voices/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+/content/drafts/
+/public/audio/draft-*/

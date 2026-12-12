@@ -1,0 +1,2069 @@
+{
+  "id": "js-project-tip-calculator",
+  "title": "Build the tip calculator",
+  "topic": "build a tip calculator with variables, operators, Math.round and template literals",
+  "level": "beginner",
+  "language": "javascript",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "A tip calculator turns a bill and a chosen percentage into a clear amount to pay. We will build its calculation in small steps, giving each value a name so the code reads like a recipe. Then you will add a total that combines the bill and tip. Keep the code editor open as we go. You can pause at any point and try the same steps yourself.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "A",
+          "file": "index.js",
+          "text": "const bill = 850;\nconst tipPercent = 10;\nconst tipRate = tipPercent / 100;\nconst tipAmount = Math.round(bill * tipRate);\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-project-tip-calculator/beat-0-b8c18e4d.wav",
+        "durationMs": 21731,
+        "words": [
+          {
+            "w": "A",
+            "startMs": 0,
+            "endMs": 60
+          },
+          {
+            "w": "tip",
+            "startMs": 60,
+            "endMs": 240
+          },
+          {
+            "w": "calculator",
+            "startMs": 240,
+            "endMs": 600
+          },
+          {
+            "w": "turns",
+            "startMs": 600,
+            "endMs": 1360
+          },
+          {
+            "w": "a",
+            "startMs": 1360,
+            "endMs": 1440
+          },
+          {
+            "w": "bill",
+            "startMs": 1440,
+            "endMs": 1660
+          },
+          {
+            "w": "and",
+            "startMs": 1660,
+            "endMs": 1960
+          },
+          {
+            "w": "a",
+            "startMs": 1960,
+            "endMs": 2040
+          },
+          {
+            "w": "chosen",
+            "startMs": 2040,
+            "endMs": 2340
+          },
+          {
+            "w": "percentage",
+            "startMs": 2340,
+            "endMs": 2900
+          },
+          {
+            "w": "into",
+            "startMs": 2900,
+            "endMs": 3320
+          },
+          {
+            "w": "a",
+            "startMs": 3320,
+            "endMs": 3460
+          },
+          {
+            "w": "clear",
+            "startMs": 3460,
+            "endMs": 3720
+          },
+          {
+            "w": "amount",
+            "startMs": 3720,
+            "endMs": 4020
+          },
+          {
+            "w": "to",
+            "startMs": 4020,
+            "endMs": 4280
+          },
+          {
+            "w": "pay.",
+            "startMs": 4280,
+            "endMs": 4480
+          },
+          {
+            "w": "We",
+            "startMs": 5260,
+            "endMs": 5320
+          },
+          {
+            "w": "will",
+            "startMs": 5320,
+            "endMs": 5440
+          },
+          {
+            "w": "build",
+            "startMs": 5440,
+            "endMs": 5620
+          },
+          {
+            "w": "its",
+            "startMs": 5620,
+            "endMs": 5840
+          },
+          {
+            "w": "calculation",
+            "startMs": 5840,
+            "endMs": 6160
+          },
+          {
+            "w": "in",
+            "startMs": 6160,
+            "endMs": 6720
+          },
+          {
+            "w": "small",
+            "startMs": 6720,
+            "endMs": 6900
+          },
+          {
+            "w": "steps,",
+            "startMs": 6900,
+            "endMs": 7340
+          },
+          {
+            "w": "giving",
+            "startMs": 7800,
+            "endMs": 8000
+          },
+          {
+            "w": "each",
+            "startMs": 8000,
+            "endMs": 8300
+          },
+          {
+            "w": "value",
+            "startMs": 8300,
+            "endMs": 8620
+          },
+          {
+            "w": "a",
+            "startMs": 8620,
+            "endMs": 8880
+          },
+          {
+            "w": "name",
+            "startMs": 8880,
+            "endMs": 9100
+          },
+          {
+            "w": "so",
+            "startMs": 9100,
+            "endMs": 9480
+          },
+          {
+            "w": "the",
+            "startMs": 9480,
+            "endMs": 9600
+          },
+          {
+            "w": "code",
+            "startMs": 9600,
+            "endMs": 9820
+          },
+          {
+            "w": "reads",
+            "startMs": 9820,
+            "endMs": 10220
+          },
+          {
+            "w": "like",
+            "startMs": 10220,
+            "endMs": 10560
+          },
+          {
+            "w": "a",
+            "startMs": 10560,
+            "endMs": 10640
+          },
+          {
+            "w": "recipe.",
+            "startMs": 10640,
+            "endMs": 10960
+          },
+          {
+            "w": "Then",
+            "startMs": 11860,
+            "endMs": 12040
+          },
+          {
+            "w": "you",
+            "startMs": 12040,
+            "endMs": 12380
+          },
+          {
+            "w": "will",
+            "startMs": 12380,
+            "endMs": 12500
+          },
+          {
+            "w": "add",
+            "startMs": 12500,
+            "endMs": 12740
+          },
+          {
+            "w": "a",
+            "startMs": 12740,
+            "endMs": 12840
+          },
+          {
+            "w": "total",
+            "startMs": 12840,
+            "endMs": 13160
+          },
+          {
+            "w": "that",
+            "startMs": 13160,
+            "endMs": 13400
+          },
+          {
+            "w": "combines",
+            "startMs": 13400,
+            "endMs": 13700
+          },
+          {
+            "w": "the",
+            "startMs": 13700,
+            "endMs": 14100
+          },
+          {
+            "w": "bill",
+            "startMs": 14100,
+            "endMs": 14300
+          },
+          {
+            "w": "and",
+            "startMs": 14300,
+            "endMs": 14480
+          },
+          {
+            "w": "tip.",
+            "startMs": 14480,
+            "endMs": 14720
+          },
+          {
+            "w": "Keep",
+            "startMs": 15580,
+            "endMs": 15580
+          },
+          {
+            "w": "the",
+            "startMs": 15580,
+            "endMs": 15740
+          },
+          {
+            "w": "code",
+            "startMs": 15740,
+            "endMs": 15920
+          },
+          {
+            "w": "editor",
+            "startMs": 15920,
+            "endMs": 16300
+          },
+          {
+            "w": "open",
+            "startMs": 16300,
+            "endMs": 16640
+          },
+          {
+            "w": "as",
+            "startMs": 16640,
+            "endMs": 17160
+          },
+          {
+            "w": "we",
+            "startMs": 17160,
+            "endMs": 17320
+          },
+          {
+            "w": "go.",
+            "startMs": 17320,
+            "endMs": 17540
+          },
+          {
+            "w": "You",
+            "startMs": 18280,
+            "endMs": 18420
+          },
+          {
+            "w": "can",
+            "startMs": 18420,
+            "endMs": 18540
+          },
+          {
+            "w": "pause",
+            "startMs": 18540,
+            "endMs": 18780
+          },
+          {
+            "w": "at",
+            "startMs": 18780,
+            "endMs": 19100
+          },
+          {
+            "w": "any",
+            "startMs": 19100,
+            "endMs": 19220
+          },
+          {
+            "w": "point",
+            "startMs": 19220,
+            "endMs": 19500
+          },
+          {
+            "w": "and",
+            "startMs": 19500,
+            "endMs": 19860
+          },
+          {
+            "w": "try",
+            "startMs": 19860,
+            "endMs": 20060
+          },
+          {
+            "w": "the",
+            "startMs": 20060,
+            "endMs": 20260
+          },
+          {
+            "w": "same",
+            "startMs": 20260,
+            "endMs": 20500
+          },
+          {
+            "w": "steps",
+            "startMs": 20500,
+            "endMs": 20820
+          },
+          {
+            "w": "yourself.",
+            "startMs": 20820,
+            "endMs": 21080
+          }
+        ]
+      }
+    },
+    {
+      "say": "Start with the bill amount and a tip percentage. Divide the percentage by one hundred to get a rate, multiply it by the bill, and round the result. Keeping each step in a named variable makes the calculation easier to check. Take this one line at a time. Notice the punctuation as well as the words; both affect what JavaScript does.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "Start",
+          "file": "index.js",
+          "text": "const total = bill + tipAmount;\nconst receipt = `Bill: ${bill} | Tip: ${tipAmount} | Total: ${total}`;\nconsole.log(receipt);\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-project-tip-calculator/beat-1-389c3179.wav",
+        "durationMs": 21048,
+        "words": [
+          {
+            "w": "Start",
+            "startMs": 0,
+            "endMs": 240
+          },
+          {
+            "w": "with",
+            "startMs": 240,
+            "endMs": 400
+          },
+          {
+            "w": "the",
+            "startMs": 400,
+            "endMs": 520
+          },
+          {
+            "w": "bill",
+            "startMs": 520,
+            "endMs": 660
+          },
+          {
+            "w": "amount",
+            "startMs": 660,
+            "endMs": 960
+          },
+          {
+            "w": "and",
+            "startMs": 960,
+            "endMs": 1340
+          },
+          {
+            "w": "a",
+            "startMs": 1340,
+            "endMs": 1420
+          },
+          {
+            "w": "tip",
+            "startMs": 1420,
+            "endMs": 1560
+          },
+          {
+            "w": "percentage.",
+            "startMs": 1560,
+            "endMs": 1940
+          },
+          {
+            "w": "Divide",
+            "startMs": 2960,
+            "endMs": 3100
+          },
+          {
+            "w": "the",
+            "startMs": 3100,
+            "endMs": 3340
+          },
+          {
+            "w": "percentage",
+            "startMs": 3340,
+            "endMs": 3680
+          },
+          {
+            "w": "by",
+            "startMs": 3680,
+            "endMs": 4080
+          },
+          {
+            "w": "one",
+            "startMs": 4080,
+            "endMs": 4187
+          },
+          {
+            "w": "hundred",
+            "startMs": 4187,
+            "endMs": 4400
+          },
+          {
+            "w": "to",
+            "startMs": 4400,
+            "endMs": 4820
+          },
+          {
+            "w": "get",
+            "startMs": 4820,
+            "endMs": 4940
+          },
+          {
+            "w": "a",
+            "startMs": 4940,
+            "endMs": 5000
+          },
+          {
+            "w": "rate,",
+            "startMs": 5000,
+            "endMs": 5220
+          },
+          {
+            "w": "multiply",
+            "startMs": 5740,
+            "endMs": 5960
+          },
+          {
+            "w": "it",
+            "startMs": 5960,
+            "endMs": 6400
+          },
+          {
+            "w": "by",
+            "startMs": 6400,
+            "endMs": 6560
+          },
+          {
+            "w": "the",
+            "startMs": 6560,
+            "endMs": 6700
+          },
+          {
+            "w": "bill,",
+            "startMs": 6700,
+            "endMs": 6880
+          },
+          {
+            "w": "and",
+            "startMs": 7340,
+            "endMs": 7440
+          },
+          {
+            "w": "round",
+            "startMs": 7440,
+            "endMs": 7700
+          },
+          {
+            "w": "the",
+            "startMs": 7700,
+            "endMs": 7940
+          },
+          {
+            "w": "result.",
+            "startMs": 7940,
+            "endMs": 8220
+          },
+          {
+            "w": "Keeping",
+            "startMs": 9120,
+            "endMs": 9180
+          },
+          {
+            "w": "each",
+            "startMs": 9180,
+            "endMs": 9520
+          },
+          {
+            "w": "step",
+            "startMs": 9520,
+            "endMs": 9880
+          },
+          {
+            "w": "in",
+            "startMs": 9880,
+            "endMs": 10040
+          },
+          {
+            "w": "a",
+            "startMs": 10040,
+            "endMs": 10120
+          },
+          {
+            "w": "named",
+            "startMs": 10120,
+            "endMs": 10300
+          },
+          {
+            "w": "variable",
+            "startMs": 10300,
+            "endMs": 10800
+          },
+          {
+            "w": "makes",
+            "startMs": 10800,
+            "endMs": 11200
+          },
+          {
+            "w": "the",
+            "startMs": 11200,
+            "endMs": 11420
+          },
+          {
+            "w": "calculation",
+            "startMs": 11420,
+            "endMs": 11720
+          },
+          {
+            "w": "easier",
+            "startMs": 11720,
+            "endMs": 12460
+          },
+          {
+            "w": "to",
+            "startMs": 12460,
+            "endMs": 12880
+          },
+          {
+            "w": "check.",
+            "startMs": 12880,
+            "endMs": 13080
+          },
+          {
+            "w": "Take",
+            "startMs": 13860,
+            "endMs": 14020
+          },
+          {
+            "w": "this",
+            "startMs": 14020,
+            "endMs": 14260
+          },
+          {
+            "w": "one",
+            "startMs": 14260,
+            "endMs": 14460
+          },
+          {
+            "w": "line",
+            "startMs": 14460,
+            "endMs": 14720
+          },
+          {
+            "w": "at",
+            "startMs": 14720,
+            "endMs": 15040
+          },
+          {
+            "w": "a",
+            "startMs": 15040,
+            "endMs": 15080
+          },
+          {
+            "w": "time.",
+            "startMs": 15080,
+            "endMs": 15400
+          },
+          {
+            "w": "Notice",
+            "startMs": 16260,
+            "endMs": 16260
+          },
+          {
+            "w": "the",
+            "startMs": 16260,
+            "endMs": 16480
+          },
+          {
+            "w": "punctuation",
+            "startMs": 16480,
+            "endMs": 16940
+          },
+          {
+            "w": "as",
+            "startMs": 16940,
+            "endMs": 17460
+          },
+          {
+            "w": "well",
+            "startMs": 17460,
+            "endMs": 17620
+          },
+          {
+            "w": "as",
+            "startMs": 17620,
+            "endMs": 17820
+          },
+          {
+            "w": "the",
+            "startMs": 17820,
+            "endMs": 17940
+          },
+          {
+            "w": "words;",
+            "startMs": 17940,
+            "endMs": 18160
+          },
+          {
+            "w": "both",
+            "startMs": 18600,
+            "endMs": 18860
+          },
+          {
+            "w": "affect",
+            "startMs": 18860,
+            "endMs": 19240
+          },
+          {
+            "w": "what",
+            "startMs": 19240,
+            "endMs": 19580
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 19580,
+            "endMs": 19980
+          },
+          {
+            "w": "does.",
+            "startMs": 19980,
+            "endMs": 20600
+          }
+        ]
+      }
+    },
+    {
+      "say": "The percentage is user-friendly as 10, while the calculation needs 0.10. Dividing by 100 converts it. Math.round keeps this version simple and uses whole currency units. Later, we could adapt the design for paise and multiple diners. Before we run it, make a prediction. Even a wrong guess gives us something useful to compare with the result.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "The"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-project-tip-calculator/beat-2-b89d9ce7.wav",
+        "durationMs": 23565,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 60
+          },
+          {
+            "w": "percentage",
+            "startMs": 60,
+            "endMs": 380
+          },
+          {
+            "w": "is",
+            "startMs": 380,
+            "endMs": 760
+          },
+          {
+            "w": "user-friendly",
+            "startMs": 760,
+            "endMs": 1320
+          },
+          {
+            "w": "as",
+            "startMs": 1320,
+            "endMs": 1660
+          },
+          {
+            "w": "10,",
+            "startMs": 1660,
+            "endMs": 1900
+          },
+          {
+            "w": "while",
+            "startMs": 2360,
+            "endMs": 2500
+          },
+          {
+            "w": "the",
+            "startMs": 2500,
+            "endMs": 2600
+          },
+          {
+            "w": "calculation",
+            "startMs": 2600,
+            "endMs": 2920
+          },
+          {
+            "w": "needs",
+            "startMs": 2920,
+            "endMs": 3460
+          },
+          {
+            "w": "0.10.",
+            "startMs": 3460,
+            "endMs": 5540
+          },
+          {
+            "w": "Dividing",
+            "startMs": 5540,
+            "endMs": 5820
+          },
+          {
+            "w": "by",
+            "startMs": 5820,
+            "endMs": 6220
+          },
+          {
+            "w": "100",
+            "startMs": 6220,
+            "endMs": 6640
+          },
+          {
+            "w": "converts",
+            "startMs": 6640,
+            "endMs": 7160
+          },
+          {
+            "w": "it.",
+            "startMs": 7160,
+            "endMs": 7500
+          },
+          {
+            "w": "Math.round",
+            "startMs": 7500,
+            "endMs": 9100
+          },
+          {
+            "w": "keeps",
+            "startMs": 9100,
+            "endMs": 9420
+          },
+          {
+            "w": "this",
+            "startMs": 9420,
+            "endMs": 9720
+          },
+          {
+            "w": "version",
+            "startMs": 9720,
+            "endMs": 9960
+          },
+          {
+            "w": "simple",
+            "startMs": 9960,
+            "endMs": 10580
+          },
+          {
+            "w": "and",
+            "startMs": 10580,
+            "endMs": 10920
+          },
+          {
+            "w": "uses",
+            "startMs": 10920,
+            "endMs": 11140
+          },
+          {
+            "w": "whole",
+            "startMs": 11140,
+            "endMs": 11460
+          },
+          {
+            "w": "currency",
+            "startMs": 11460,
+            "endMs": 11800
+          },
+          {
+            "w": "units.",
+            "startMs": 11800,
+            "endMs": 12320
+          },
+          {
+            "w": "Later,",
+            "startMs": 13180,
+            "endMs": 13400
+          },
+          {
+            "w": "we",
+            "startMs": 13720,
+            "endMs": 13940
+          },
+          {
+            "w": "could",
+            "startMs": 13940,
+            "endMs": 14060
+          },
+          {
+            "w": "adapt",
+            "startMs": 14060,
+            "endMs": 14320
+          },
+          {
+            "w": "the",
+            "startMs": 14320,
+            "endMs": 14540
+          },
+          {
+            "w": "design",
+            "startMs": 14540,
+            "endMs": 14820
+          },
+          {
+            "w": "for",
+            "startMs": 14820,
+            "endMs": 15140
+          },
+          {
+            "w": "paise",
+            "startMs": 15140,
+            "endMs": 15440
+          },
+          {
+            "w": "and",
+            "startMs": 15440,
+            "endMs": 15880
+          },
+          {
+            "w": "multiple",
+            "startMs": 15880,
+            "endMs": 16120
+          },
+          {
+            "w": "diners.",
+            "startMs": 16120,
+            "endMs": 16780
+          },
+          {
+            "w": "Before",
+            "startMs": 17560,
+            "endMs": 17640
+          },
+          {
+            "w": "we",
+            "startMs": 17640,
+            "endMs": 17840
+          },
+          {
+            "w": "run",
+            "startMs": 17840,
+            "endMs": 18000
+          },
+          {
+            "w": "it,",
+            "startMs": 18000,
+            "endMs": 18200
+          },
+          {
+            "w": "make",
+            "startMs": 18400,
+            "endMs": 18540
+          },
+          {
+            "w": "a",
+            "startMs": 18540,
+            "endMs": 18660
+          },
+          {
+            "w": "prediction.",
+            "startMs": 18660,
+            "endMs": 18800
+          },
+          {
+            "w": "Even",
+            "startMs": 19980,
+            "endMs": 20000
+          },
+          {
+            "w": "a",
+            "startMs": 20000,
+            "endMs": 20120
+          },
+          {
+            "w": "wrong",
+            "startMs": 20120,
+            "endMs": 20340
+          },
+          {
+            "w": "guess",
+            "startMs": 20340,
+            "endMs": 20660
+          },
+          {
+            "w": "gives",
+            "startMs": 20660,
+            "endMs": 21020
+          },
+          {
+            "w": "us",
+            "startMs": 21020,
+            "endMs": 21180
+          },
+          {
+            "w": "something",
+            "startMs": 21180,
+            "endMs": 21500
+          },
+          {
+            "w": "useful",
+            "startMs": 21500,
+            "endMs": 21780
+          },
+          {
+            "w": "to",
+            "startMs": 21780,
+            "endMs": 22140
+          },
+          {
+            "w": "compare",
+            "startMs": 22140,
+            "endMs": 22400
+          },
+          {
+            "w": "with",
+            "startMs": 22400,
+            "endMs": 22720
+          },
+          {
+            "w": "the",
+            "startMs": 22720,
+            "endMs": 22860
+          },
+          {
+            "w": "result.",
+            "startMs": 22860,
+            "endMs": 23040
+          }
+        ]
+      }
+    },
+    {
+      "say": "A project is not only a calculation; it also needs a useful result. A template literal can show the bill, tip, and final amount together. This keeps the output readable and demonstrates how values can be inserted into text. Look at the output beside the code. We are checking one idea at a time, so it is easier to see what changed.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-project-tip-calculator/beat-3-b8217332.wav",
+        "durationMs": 21027,
+        "words": [
+          {
+            "w": "A",
+            "startMs": 0,
+            "endMs": 80
+          },
+          {
+            "w": "project",
+            "startMs": 80,
+            "endMs": 440
+          },
+          {
+            "w": "is",
+            "startMs": 440,
+            "endMs": 740
+          },
+          {
+            "w": "not",
+            "startMs": 740,
+            "endMs": 960
+          },
+          {
+            "w": "only",
+            "startMs": 960,
+            "endMs": 1180
+          },
+          {
+            "w": "a",
+            "startMs": 1180,
+            "endMs": 1340
+          },
+          {
+            "w": "calculation;",
+            "startMs": 1340,
+            "endMs": 1620
+          },
+          {
+            "w": "it",
+            "startMs": 2460,
+            "endMs": 2560
+          },
+          {
+            "w": "also",
+            "startMs": 2560,
+            "endMs": 2720
+          },
+          {
+            "w": "needs",
+            "startMs": 2720,
+            "endMs": 3140
+          },
+          {
+            "w": "a",
+            "startMs": 3140,
+            "endMs": 3300
+          },
+          {
+            "w": "useful",
+            "startMs": 3300,
+            "endMs": 3560
+          },
+          {
+            "w": "result.",
+            "startMs": 3560,
+            "endMs": 4080
+          },
+          {
+            "w": "A",
+            "startMs": 4880,
+            "endMs": 4920
+          },
+          {
+            "w": "template",
+            "startMs": 4920,
+            "endMs": 5220
+          },
+          {
+            "w": "literal",
+            "startMs": 5220,
+            "endMs": 5600
+          },
+          {
+            "w": "can",
+            "startMs": 5600,
+            "endMs": 5900
+          },
+          {
+            "w": "show",
+            "startMs": 5900,
+            "endMs": 6160
+          },
+          {
+            "w": "the",
+            "startMs": 6160,
+            "endMs": 6340
+          },
+          {
+            "w": "bill,",
+            "startMs": 6340,
+            "endMs": 6600
+          },
+          {
+            "w": "tip,",
+            "startMs": 7020,
+            "endMs": 7180
+          },
+          {
+            "w": "and",
+            "startMs": 7520,
+            "endMs": 7580
+          },
+          {
+            "w": "final",
+            "startMs": 7580,
+            "endMs": 7880
+          },
+          {
+            "w": "amount",
+            "startMs": 7880,
+            "endMs": 8240
+          },
+          {
+            "w": "together.",
+            "startMs": 8240,
+            "endMs": 8600
+          },
+          {
+            "w": "This",
+            "startMs": 9420,
+            "endMs": 9540
+          },
+          {
+            "w": "keeps",
+            "startMs": 9540,
+            "endMs": 9740
+          },
+          {
+            "w": "the",
+            "startMs": 9740,
+            "endMs": 9980
+          },
+          {
+            "w": "output",
+            "startMs": 9980,
+            "endMs": 10220
+          },
+          {
+            "w": "readable",
+            "startMs": 10220,
+            "endMs": 10640
+          },
+          {
+            "w": "and",
+            "startMs": 10640,
+            "endMs": 11160
+          },
+          {
+            "w": "demonstrates",
+            "startMs": 11160,
+            "endMs": 11580
+          },
+          {
+            "w": "how",
+            "startMs": 11580,
+            "endMs": 12020
+          },
+          {
+            "w": "values",
+            "startMs": 12020,
+            "endMs": 12440
+          },
+          {
+            "w": "can",
+            "startMs": 12440,
+            "endMs": 12720
+          },
+          {
+            "w": "be",
+            "startMs": 12720,
+            "endMs": 12840
+          },
+          {
+            "w": "inserted",
+            "startMs": 12840,
+            "endMs": 13140
+          },
+          {
+            "w": "into",
+            "startMs": 13140,
+            "endMs": 13460
+          },
+          {
+            "w": "text.",
+            "startMs": 13460,
+            "endMs": 13760
+          },
+          {
+            "w": "Look",
+            "startMs": 14700,
+            "endMs": 14740
+          },
+          {
+            "w": "at",
+            "startMs": 14740,
+            "endMs": 14840
+          },
+          {
+            "w": "the",
+            "startMs": 14840,
+            "endMs": 14920
+          },
+          {
+            "w": "output",
+            "startMs": 14920,
+            "endMs": 15200
+          },
+          {
+            "w": "beside",
+            "startMs": 15200,
+            "endMs": 15560
+          },
+          {
+            "w": "the",
+            "startMs": 15560,
+            "endMs": 15820
+          },
+          {
+            "w": "code.",
+            "startMs": 15820,
+            "endMs": 16040
+          },
+          {
+            "w": "We",
+            "startMs": 16680,
+            "endMs": 16800
+          },
+          {
+            "w": "are",
+            "startMs": 16800,
+            "endMs": 16860
+          },
+          {
+            "w": "checking",
+            "startMs": 16860,
+            "endMs": 17080
+          },
+          {
+            "w": "one",
+            "startMs": 17080,
+            "endMs": 17420
+          },
+          {
+            "w": "idea",
+            "startMs": 17420,
+            "endMs": 17740
+          },
+          {
+            "w": "at",
+            "startMs": 17740,
+            "endMs": 18040
+          },
+          {
+            "w": "a",
+            "startMs": 18040,
+            "endMs": 18060
+          },
+          {
+            "w": "time,",
+            "startMs": 18060,
+            "endMs": 18420
+          },
+          {
+            "w": "so",
+            "startMs": 18760,
+            "endMs": 18940
+          },
+          {
+            "w": "it",
+            "startMs": 18940,
+            "endMs": 19080
+          },
+          {
+            "w": "is",
+            "startMs": 19080,
+            "endMs": 19180
+          },
+          {
+            "w": "easier",
+            "startMs": 19180,
+            "endMs": 19500
+          },
+          {
+            "w": "to",
+            "startMs": 19500,
+            "endMs": 19880
+          },
+          {
+            "w": "see",
+            "startMs": 19880,
+            "endMs": 20020
+          },
+          {
+            "w": "what",
+            "startMs": 20020,
+            "endMs": 20200
+          },
+          {
+            "w": "changed.",
+            "startMs": 20200,
+            "endMs": 20460
+          }
+        ]
+      }
+    },
+    {
+      "say": "With a bill of 850 and a ten percent tip, the tip is 85 and the total is 935. Named values let us change the inputs once and recompute the result. The template literal then reflects those calculated values automatically. If that part felt quick, pause and read the expression again. We will use this idea in the challenge.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "With"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-project-tip-calculator/beat-4-daf9a1c1.wav",
+        "durationMs": 22712,
+        "words": [
+          {
+            "w": "With",
+            "startMs": 0,
+            "endMs": 120
+          },
+          {
+            "w": "a",
+            "startMs": 120,
+            "endMs": 140
+          },
+          {
+            "w": "bill",
+            "startMs": 140,
+            "endMs": 400
+          },
+          {
+            "w": "of",
+            "startMs": 400,
+            "endMs": 540
+          },
+          {
+            "w": "850",
+            "startMs": 540,
+            "endMs": 820
+          },
+          {
+            "w": "and",
+            "startMs": 820,
+            "endMs": 1700
+          },
+          {
+            "w": "a",
+            "startMs": 1700,
+            "endMs": 1780
+          },
+          {
+            "w": "ten",
+            "startMs": 1780,
+            "endMs": 1960
+          },
+          {
+            "w": "percent",
+            "startMs": 1960,
+            "endMs": 2320
+          },
+          {
+            "w": "tip,",
+            "startMs": 2320,
+            "endMs": 2620
+          },
+          {
+            "w": "the",
+            "startMs": 3100,
+            "endMs": 3180
+          },
+          {
+            "w": "tip",
+            "startMs": 3180,
+            "endMs": 3340
+          },
+          {
+            "w": "is",
+            "startMs": 3340,
+            "endMs": 3540
+          },
+          {
+            "w": "85",
+            "startMs": 3540,
+            "endMs": 3900
+          },
+          {
+            "w": "and",
+            "startMs": 3900,
+            "endMs": 4740
+          },
+          {
+            "w": "the",
+            "startMs": 4740,
+            "endMs": 4840
+          },
+          {
+            "w": "total",
+            "startMs": 4840,
+            "endMs": 5060
+          },
+          {
+            "w": "is",
+            "startMs": 5060,
+            "endMs": 5360
+          },
+          {
+            "w": "935.",
+            "startMs": 5360,
+            "endMs": 5960
+          },
+          {
+            "w": "Named",
+            "startMs": 7340,
+            "endMs": 7500
+          },
+          {
+            "w": "values",
+            "startMs": 7500,
+            "endMs": 7940
+          },
+          {
+            "w": "let",
+            "startMs": 7940,
+            "endMs": 8300
+          },
+          {
+            "w": "us",
+            "startMs": 8300,
+            "endMs": 8420
+          },
+          {
+            "w": "change",
+            "startMs": 8420,
+            "endMs": 8680
+          },
+          {
+            "w": "the",
+            "startMs": 8680,
+            "endMs": 8920
+          },
+          {
+            "w": "inputs",
+            "startMs": 8920,
+            "endMs": 9140
+          },
+          {
+            "w": "once",
+            "startMs": 9140,
+            "endMs": 9520
+          },
+          {
+            "w": "and",
+            "startMs": 9520,
+            "endMs": 9860
+          },
+          {
+            "w": "recompute",
+            "startMs": 9860,
+            "endMs": 10420
+          },
+          {
+            "w": "the",
+            "startMs": 10420,
+            "endMs": 10560
+          },
+          {
+            "w": "result.",
+            "startMs": 10560,
+            "endMs": 10840
+          },
+          {
+            "w": "The",
+            "startMs": 11780,
+            "endMs": 11820
+          },
+          {
+            "w": "template",
+            "startMs": 11820,
+            "endMs": 12100
+          },
+          {
+            "w": "literal",
+            "startMs": 12100,
+            "endMs": 12500
+          },
+          {
+            "w": "then",
+            "startMs": 12500,
+            "endMs": 12820
+          },
+          {
+            "w": "reflects",
+            "startMs": 12820,
+            "endMs": 13260
+          },
+          {
+            "w": "those",
+            "startMs": 13260,
+            "endMs": 13640
+          },
+          {
+            "w": "calculated",
+            "startMs": 13640,
+            "endMs": 14060
+          },
+          {
+            "w": "values",
+            "startMs": 14060,
+            "endMs": 14940
+          },
+          {
+            "w": "automatically.",
+            "startMs": 14940,
+            "endMs": 15280
+          },
+          {
+            "w": "If",
+            "startMs": 16500,
+            "endMs": 16540
+          },
+          {
+            "w": "that",
+            "startMs": 16540,
+            "endMs": 16700
+          },
+          {
+            "w": "part",
+            "startMs": 16700,
+            "endMs": 16900
+          },
+          {
+            "w": "felt",
+            "startMs": 16900,
+            "endMs": 17220
+          },
+          {
+            "w": "quick,",
+            "startMs": 17220,
+            "endMs": 17540
+          },
+          {
+            "w": "pause",
+            "startMs": 18040,
+            "endMs": 18300
+          },
+          {
+            "w": "and",
+            "startMs": 18300,
+            "endMs": 18700
+          },
+          {
+            "w": "read",
+            "startMs": 18700,
+            "endMs": 18900
+          },
+          {
+            "w": "the",
+            "startMs": 18900,
+            "endMs": 19120
+          },
+          {
+            "w": "expression",
+            "startMs": 19120,
+            "endMs": 19500
+          },
+          {
+            "w": "again.",
+            "startMs": 19500,
+            "endMs": 19860
+          },
+          {
+            "w": "We",
+            "startMs": 20400,
+            "endMs": 20540
+          },
+          {
+            "w": "will",
+            "startMs": 20540,
+            "endMs": 20660
+          },
+          {
+            "w": "use",
+            "startMs": 20660,
+            "endMs": 20860
+          },
+          {
+            "w": "this",
+            "startMs": 20860,
+            "endMs": 21080
+          },
+          {
+            "w": "idea",
+            "startMs": 21080,
+            "endMs": 21460
+          },
+          {
+            "w": "in",
+            "startMs": 21460,
+            "endMs": 21800
+          },
+          {
+            "w": "the",
+            "startMs": 21800,
+            "endMs": 21900
+          },
+          {
+            "w": "challenge.",
+            "startMs": 21900,
+            "endMs": 22160
+          }
+        ]
+      }
+    },
+    {
+      "say": "Pause here and try it before looking at the finished code. Add a diners variable set to 2 and calculate perPerson as total divided by diners. Read the prompt once more and decide what value you need to create.",
+      "actions": [
+        {
+          "prompt": "Add a diners variable set to 2 and calculate perPerson as total divided by diners.",
+          "hint": "Think about the value and type required. Use the variables already in the file, then check the result.",
+          "solution": [
+            {
+              "path": "index.js",
+              "content": "const bill = 850;\nconst tipPercent = 10;\nconst tipRate = tipPercent / 100;\nconst tipAmount = Math.round(bill * tipRate);\nconst total = bill + tipAmount;\nconst receipt = `Bill: ${bill} | Tip: ${tipAmount} | Total: ${total}`;\nconsole.log(receipt);\nconst diners = 2;\nconst perPerson = total / diners;\n"
+            }
+          ],
+          "tests": [
+            {
+              "description": "total includes the tip",
+              "assert": "total === 935"
+            },
+            {
+              "description": "two people pay 467.5 each",
+              "assert": "perPerson === 467.5"
+            }
+          ],
+          "do": "challenge",
+          "at": "Pause"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-project-tip-calculator/beat-5-43a19cc2.wav",
+        "durationMs": 13859,
+        "words": [
+          {
+            "w": "Pause",
+            "startMs": 0,
+            "endMs": 240
+          },
+          {
+            "w": "here",
+            "startMs": 240,
+            "endMs": 540
+          },
+          {
+            "w": "and",
+            "startMs": 540,
+            "endMs": 800
+          },
+          {
+            "w": "try",
+            "startMs": 800,
+            "endMs": 1060
+          },
+          {
+            "w": "it",
+            "startMs": 1060,
+            "endMs": 1300
+          },
+          {
+            "w": "before",
+            "startMs": 1300,
+            "endMs": 1460
+          },
+          {
+            "w": "looking",
+            "startMs": 1460,
+            "endMs": 1840
+          },
+          {
+            "w": "at",
+            "startMs": 1840,
+            "endMs": 2060
+          },
+          {
+            "w": "the",
+            "startMs": 2060,
+            "endMs": 2140
+          },
+          {
+            "w": "finished",
+            "startMs": 2140,
+            "endMs": 2420
+          },
+          {
+            "w": "code.",
+            "startMs": 2420,
+            "endMs": 2760
+          },
+          {
+            "w": "Add",
+            "startMs": 3660,
+            "endMs": 3740
+          },
+          {
+            "w": "a",
+            "startMs": 3740,
+            "endMs": 3860
+          },
+          {
+            "w": "diners",
+            "startMs": 3860,
+            "endMs": 4360
+          },
+          {
+            "w": "variable",
+            "startMs": 4360,
+            "endMs": 4660
+          },
+          {
+            "w": "set",
+            "startMs": 4660,
+            "endMs": 5040
+          },
+          {
+            "w": "to",
+            "startMs": 5040,
+            "endMs": 5220
+          },
+          {
+            "w": "2",
+            "startMs": 5220,
+            "endMs": 5460
+          },
+          {
+            "w": "and",
+            "startMs": 5460,
+            "endMs": 5920
+          },
+          {
+            "w": "calculate",
+            "startMs": 5920,
+            "endMs": 6260
+          },
+          {
+            "w": "perPerson",
+            "startMs": 6260,
+            "endMs": 7140
+          },
+          {
+            "w": "as",
+            "startMs": 7140,
+            "endMs": 7480
+          },
+          {
+            "w": "total",
+            "startMs": 7480,
+            "endMs": 7740
+          },
+          {
+            "w": "divided",
+            "startMs": 7740,
+            "endMs": 8180
+          },
+          {
+            "w": "by",
+            "startMs": 8180,
+            "endMs": 8600
+          },
+          {
+            "w": "diners.",
+            "startMs": 8600,
+            "endMs": 9040
+          },
+          {
+            "w": "Read",
+            "startMs": 9800,
+            "endMs": 10020
+          },
+          {
+            "w": "the",
+            "startMs": 10020,
+            "endMs": 10240
+          },
+          {
+            "w": "prompt",
+            "startMs": 10240,
+            "endMs": 10440
+          },
+          {
+            "w": "once",
+            "startMs": 10440,
+            "endMs": 10780
+          },
+          {
+            "w": "more",
+            "startMs": 10780,
+            "endMs": 11060
+          },
+          {
+            "w": "and",
+            "startMs": 11060,
+            "endMs": 11580
+          },
+          {
+            "w": "decide",
+            "startMs": 11580,
+            "endMs": 11740
+          },
+          {
+            "w": "what",
+            "startMs": 11740,
+            "endMs": 12220
+          },
+          {
+            "w": "value",
+            "startMs": 12220,
+            "endMs": 12580
+          },
+          {
+            "w": "you",
+            "startMs": 12580,
+            "endMs": 12760
+          },
+          {
+            "w": "need",
+            "startMs": 12760,
+            "endMs": 12940
+          },
+          {
+            "w": "to",
+            "startMs": 12940,
+            "endMs": 13100
+          },
+          {
+            "w": "create.",
+            "startMs": 13100,
+            "endMs": 13360
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's review what changed. The challenge added the requested behavior, and the earlier example still works. Next we will practise changing values safely by swapping two variables. If your result differed, compare the variable names and values line by line.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-project-tip-calculator/beat-6-8df361f4.wav",
+        "durationMs": 16696,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 280
+          },
+          {
+            "w": "review",
+            "startMs": 280,
+            "endMs": 540
+          },
+          {
+            "w": "what",
+            "startMs": 540,
+            "endMs": 820
+          },
+          {
+            "w": "changed.",
+            "startMs": 820,
+            "endMs": 1120
+          },
+          {
+            "w": "The",
+            "startMs": 1980,
+            "endMs": 2000
+          },
+          {
+            "w": "challenge",
+            "startMs": 2000,
+            "endMs": 2300
+          },
+          {
+            "w": "added",
+            "startMs": 2300,
+            "endMs": 2800
+          },
+          {
+            "w": "the",
+            "startMs": 2800,
+            "endMs": 3020
+          },
+          {
+            "w": "requested",
+            "startMs": 3020,
+            "endMs": 3340
+          },
+          {
+            "w": "behavior,",
+            "startMs": 3340,
+            "endMs": 3760
+          },
+          {
+            "w": "and",
+            "startMs": 4240,
+            "endMs": 4560
+          },
+          {
+            "w": "the",
+            "startMs": 4560,
+            "endMs": 4660
+          },
+          {
+            "w": "earlier",
+            "startMs": 4660,
+            "endMs": 4980
+          },
+          {
+            "w": "example",
+            "startMs": 4980,
+            "endMs": 5460
+          },
+          {
+            "w": "still",
+            "startMs": 5460,
+            "endMs": 5920
+          },
+          {
+            "w": "works.",
+            "startMs": 5920,
+            "endMs": 6280
+          },
+          {
+            "w": "Next",
+            "startMs": 7140,
+            "endMs": 7320
+          },
+          {
+            "w": "we",
+            "startMs": 7540,
+            "endMs": 7720
+          },
+          {
+            "w": "will",
+            "startMs": 7720,
+            "endMs": 7840
+          },
+          {
+            "w": "practise",
+            "startMs": 7840,
+            "endMs": 8160
+          },
+          {
+            "w": "changing",
+            "startMs": 8160,
+            "endMs": 8560
+          },
+          {
+            "w": "values",
+            "startMs": 8560,
+            "endMs": 9120
+          },
+          {
+            "w": "safely",
+            "startMs": 9120,
+            "endMs": 9520
+          },
+          {
+            "w": "by",
+            "startMs": 9520,
+            "endMs": 10080
+          },
+          {
+            "w": "swapping",
+            "startMs": 10080,
+            "endMs": 10400
+          },
+          {
+            "w": "two",
+            "startMs": 10400,
+            "endMs": 10720
+          },
+          {
+            "w": "variables.",
+            "startMs": 10720,
+            "endMs": 11080
+          },
+          {
+            "w": "If",
+            "startMs": 12040,
+            "endMs": 12140
+          },
+          {
+            "w": "your",
+            "startMs": 12140,
+            "endMs": 12260
+          },
+          {
+            "w": "result",
+            "startMs": 12260,
+            "endMs": 12560
+          },
+          {
+            "w": "differed,",
+            "startMs": 12560,
+            "endMs": 13000
+          },
+          {
+            "w": "compare",
+            "startMs": 13580,
+            "endMs": 13700
+          },
+          {
+            "w": "the",
+            "startMs": 13700,
+            "endMs": 14000
+          },
+          {
+            "w": "variable",
+            "startMs": 14000,
+            "endMs": 14340
+          },
+          {
+            "w": "names",
+            "startMs": 14340,
+            "endMs": 14720
+          },
+          {
+            "w": "and",
+            "startMs": 14720,
+            "endMs": 15020
+          },
+          {
+            "w": "values",
+            "startMs": 15020,
+            "endMs": 15420
+          },
+          {
+            "w": "line",
+            "startMs": 15420,
+            "endMs": 15740
+          },
+          {
+            "w": "by",
+            "startMs": 15740,
+            "endMs": 15960
+          },
+          {
+            "w": "line.",
+            "startMs": 15960,
+            "endMs": 16300
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "modern-practice",
+  "title": "Practice: modern JavaScript",
+  "kind": "practice",
+  "summary": "Drills on classes, collections and clean code.",
+  "lessons": [
+    "practice-class",
+    "practice-extends",
+    "practice-set",
+    "practice-spread"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "learn-javascript",
+  "title": "Learn JavaScript",
+  "tech": "JavaScript",
+  "level": "beginner",
+  "estimatedHours": 8,
+  "whoItsFor": "Anyone who has never programmed, or who has used another language and wants JavaScript properly.",
+  "whatYoullBuild": [
+    "A tip calculator",
+    "A number guessing game",
+    "A word toolkit",
+    "A shopping cart",
+    "A to-do list that remembers",
+    "A quote of the day",
+    "A quiz game"
+  ],
+  "learningObjectives": [
+    "Write and run JavaScript with confidence",
+    "Use variables, functions, arrays and objects",
+    "Change a web page and react to clicks and forms",
+    "Fetch data and handle waiting and errors",
+    "Organise code with modules and classes"
+  ],
+  "prerequisites": [],
+  "modules": [
+    "basics-project",
+    "basics-practice",
+    "decisions-project",
+    "decisions-practice",
+    "functions-project",
+    "functions-practice",
+    "data-project",
+    "data-practice",
+    "browser-project",
+    "browser-practice",
+    "async-project",
+    "async-practice",
+    "modern-project",
+    "modern-practice"
+  ],
+  "tags": [
+    "new"
+  ],
+  "lastReviewed": "2026-12-11",
+  "techVersion": "ECMAScript 2025"
+}

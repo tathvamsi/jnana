@@ -1,0 +1,15 @@
+{
+  "id": "browser-project",
+  "title": "Project: a to-do list",
+  "kind": "project",
+  "summary": "Make a to-do list that remembers your tasks.",
+  "projectDemoUrl": "https://jnana.example/demos/todo-list",
+  "lessons": [
+    "js-dom-select",
+    "js-dom-change",
+    "js-events",
+    "js-forms",
+    "js-storage",
+    "js-project-todo"
+  ]
+}

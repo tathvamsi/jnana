@@ -1,0 +1,12 @@
+{
+  "id": "browser-practice",
+  "title": "Practice: the browser",
+  "kind": "practice",
+  "summary": "Drills on the page, events and forms.",
+  "lessons": [
+    "practice-dom-text",
+    "practice-dom-add",
+    "practice-click",
+    "practice-input"
+  ]
+}

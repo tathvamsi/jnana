@@ -1,0 +1,2014 @@
+{
+  "id": "js-data-types",
+  "title": "Data types",
+  "topic": "strings, numbers, booleans, null, undefined and typeof",
+  "level": "beginner",
+  "language": "javascript",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "Values have different kinds, and JavaScript treats those kinds differently. Text, numbers, and true-or-false values are common primitives. We will inspect values with typeof, then see why null needs a little care when we interpret its result. Keep the code editor open as we go. You can pause at any point and try the same steps yourself.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "Values",
+          "file": "index.js",
+          "text": "const snack = \"idli\";\nconst count = 3;\nconst isReady = true;\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-data-types/beat-0-2c56a5c1.wav",
+        "durationMs": 21283,
+        "words": [
+          {
+            "w": "Values",
+            "startMs": 0,
+            "endMs": 340
+          },
+          {
+            "w": "have",
+            "startMs": 340,
+            "endMs": 620
+          },
+          {
+            "w": "different",
+            "startMs": 620,
+            "endMs": 920
+          },
+          {
+            "w": "kinds,",
+            "startMs": 920,
+            "endMs": 1220
+          },
+          {
+            "w": "and",
+            "startMs": 1880,
+            "endMs": 1900
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 1900,
+            "endMs": 2260
+          },
+          {
+            "w": "treats",
+            "startMs": 2260,
+            "endMs": 2900
+          },
+          {
+            "w": "those",
+            "startMs": 2900,
+            "endMs": 3260
+          },
+          {
+            "w": "kinds",
+            "startMs": 3260,
+            "endMs": 3540
+          },
+          {
+            "w": "differently.",
+            "startMs": 3540,
+            "endMs": 4060
+          },
+          {
+            "w": "Text,",
+            "startMs": 5000,
+            "endMs": 5220
+          },
+          {
+            "w": "numbers,",
+            "startMs": 5520,
+            "endMs": 5740
+          },
+          {
+            "w": "and",
+            "startMs": 6120,
+            "endMs": 6180
+          },
+          {
+            "w": "true-or-false",
+            "startMs": 6180,
+            "endMs": 6820
+          },
+          {
+            "w": "values",
+            "startMs": 6820,
+            "endMs": 7260
+          },
+          {
+            "w": "are",
+            "startMs": 7260,
+            "endMs": 7500
+          },
+          {
+            "w": "common",
+            "startMs": 7500,
+            "endMs": 7860
+          },
+          {
+            "w": "primitives.",
+            "startMs": 7860,
+            "endMs": 8320
+          },
+          {
+            "w": "We",
+            "startMs": 9000,
+            "endMs": 9120
+          },
+          {
+            "w": "will",
+            "startMs": 9120,
+            "endMs": 9220
+          },
+          {
+            "w": "inspect",
+            "startMs": 9220,
+            "endMs": 9500
+          },
+          {
+            "w": "values",
+            "startMs": 9500,
+            "endMs": 10000
+          },
+          {
+            "w": "with",
+            "startMs": 10000,
+            "endMs": 10220
+          },
+          {
+            "w": "typeof,",
+            "startMs": 10220,
+            "endMs": 11060
+          },
+          {
+            "w": "then",
+            "startMs": 11060,
+            "endMs": 11300
+          },
+          {
+            "w": "see",
+            "startMs": 11300,
+            "endMs": 11520
+          },
+          {
+            "w": "why",
+            "startMs": 11520,
+            "endMs": 11840
+          },
+          {
+            "w": "null",
+            "startMs": 11840,
+            "endMs": 12020
+          },
+          {
+            "w": "needs",
+            "startMs": 12020,
+            "endMs": 12320
+          },
+          {
+            "w": "a",
+            "startMs": 12320,
+            "endMs": 12500
+          },
+          {
+            "w": "little",
+            "startMs": 12500,
+            "endMs": 12600
+          },
+          {
+            "w": "care",
+            "startMs": 12600,
+            "endMs": 12900
+          },
+          {
+            "w": "when",
+            "startMs": 12900,
+            "endMs": 13200
+          },
+          {
+            "w": "we",
+            "startMs": 13200,
+            "endMs": 13320
+          },
+          {
+            "w": "interpret",
+            "startMs": 13320,
+            "endMs": 13680
+          },
+          {
+            "w": "its",
+            "startMs": 13680,
+            "endMs": 13960
+          },
+          {
+            "w": "result.",
+            "startMs": 13960,
+            "endMs": 14300
+          },
+          {
+            "w": "Keep",
+            "startMs": 15240,
+            "endMs": 15240
+          },
+          {
+            "w": "the",
+            "startMs": 15240,
+            "endMs": 15400
+          },
+          {
+            "w": "code",
+            "startMs": 15400,
+            "endMs": 15580
+          },
+          {
+            "w": "editor",
+            "startMs": 15580,
+            "endMs": 15940
+          },
+          {
+            "w": "open",
+            "startMs": 15940,
+            "endMs": 16280
+          },
+          {
+            "w": "as",
+            "startMs": 16280,
+            "endMs": 16760
+          },
+          {
+            "w": "we",
+            "startMs": 16760,
+            "endMs": 16920
+          },
+          {
+            "w": "go.",
+            "startMs": 16920,
+            "endMs": 17140
+          },
+          {
+            "w": "You",
+            "startMs": 17820,
+            "endMs": 17980
+          },
+          {
+            "w": "can",
+            "startMs": 17980,
+            "endMs": 18100
+          },
+          {
+            "w": "pause",
+            "startMs": 18100,
+            "endMs": 18340
+          },
+          {
+            "w": "at",
+            "startMs": 18340,
+            "endMs": 18640
+          },
+          {
+            "w": "any",
+            "startMs": 18640,
+            "endMs": 18780
+          },
+          {
+            "w": "point",
+            "startMs": 18780,
+            "endMs": 19060
+          },
+          {
+            "w": "and",
+            "startMs": 19060,
+            "endMs": 19440
+          },
+          {
+            "w": "try",
+            "startMs": 19440,
+            "endMs": 19640
+          },
+          {
+            "w": "the",
+            "startMs": 19640,
+            "endMs": 19840
+          },
+          {
+            "w": "same",
+            "startMs": 19840,
+            "endMs": 20080
+          },
+          {
+            "w": "steps",
+            "startMs": 20080,
+            "endMs": 20380
+          },
+          {
+            "w": "yourself.",
+            "startMs": 20380,
+            "endMs": 20660
+          }
+        ]
+      }
+    },
+    {
+      "say": "A string holds text, a number holds a numeric value, and a boolean is either true or false. null represents an intentional absence. undefined usually means a value has not been assigned. typeof asks JavaScript to describe the kind of a value. Take this one line at a time. Notice the punctuation as well as the words; both affect what JavaScript does.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "A",
+          "file": "index.js",
+          "text": "console.log(typeof snack);\nconsole.log(typeof count);\nconsole.log(typeof isReady);\n"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-data-types/beat-1-fadde1df.wav",
+        "durationMs": 23757,
+        "words": [
+          {
+            "w": "A",
+            "startMs": 0,
+            "endMs": 80
+          },
+          {
+            "w": "string",
+            "startMs": 80,
+            "endMs": 300
+          },
+          {
+            "w": "holds",
+            "startMs": 300,
+            "endMs": 680
+          },
+          {
+            "w": "text,",
+            "startMs": 680,
+            "endMs": 1000
+          },
+          {
+            "w": "a",
+            "startMs": 1600,
+            "endMs": 1620
+          },
+          {
+            "w": "number",
+            "startMs": 1620,
+            "endMs": 1800
+          },
+          {
+            "w": "holds",
+            "startMs": 1800,
+            "endMs": 2160
+          },
+          {
+            "w": "a",
+            "startMs": 2160,
+            "endMs": 2320
+          },
+          {
+            "w": "numeric",
+            "startMs": 2320,
+            "endMs": 2460
+          },
+          {
+            "w": "value,",
+            "startMs": 2460,
+            "endMs": 2940
+          },
+          {
+            "w": "and",
+            "startMs": 3640,
+            "endMs": 3700
+          },
+          {
+            "w": "a",
+            "startMs": 3700,
+            "endMs": 3760
+          },
+          {
+            "w": "boolean",
+            "startMs": 3760,
+            "endMs": 4000
+          },
+          {
+            "w": "is",
+            "startMs": 4000,
+            "endMs": 4400
+          },
+          {
+            "w": "either",
+            "startMs": 4400,
+            "endMs": 4640
+          },
+          {
+            "w": "true",
+            "startMs": 4640,
+            "endMs": 4960
+          },
+          {
+            "w": "or",
+            "startMs": 4960,
+            "endMs": 5420
+          },
+          {
+            "w": "false.",
+            "startMs": 5420,
+            "endMs": 5800
+          },
+          {
+            "w": "null",
+            "startMs": 6780,
+            "endMs": 6800
+          },
+          {
+            "w": "represents",
+            "startMs": 6800,
+            "endMs": 7200
+          },
+          {
+            "w": "an",
+            "startMs": 7200,
+            "endMs": 7580
+          },
+          {
+            "w": "intentional",
+            "startMs": 7580,
+            "endMs": 8040
+          },
+          {
+            "w": "absence.",
+            "startMs": 8040,
+            "endMs": 8460
+          },
+          {
+            "w": "undefined",
+            "startMs": 9380,
+            "endMs": 9680
+          },
+          {
+            "w": "usually",
+            "startMs": 9680,
+            "endMs": 10160
+          },
+          {
+            "w": "means",
+            "startMs": 10160,
+            "endMs": 10540
+          },
+          {
+            "w": "a",
+            "startMs": 10540,
+            "endMs": 10700
+          },
+          {
+            "w": "value",
+            "startMs": 10700,
+            "endMs": 11020
+          },
+          {
+            "w": "has",
+            "startMs": 11020,
+            "endMs": 11260
+          },
+          {
+            "w": "not",
+            "startMs": 11260,
+            "endMs": 11460
+          },
+          {
+            "w": "been",
+            "startMs": 11460,
+            "endMs": 11600
+          },
+          {
+            "w": "assigned.",
+            "startMs": 11600,
+            "endMs": 11820
+          },
+          {
+            "w": "typeof",
+            "startMs": 11820,
+            "endMs": 13200
+          },
+          {
+            "w": "asks",
+            "startMs": 13200,
+            "endMs": 13680
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 13680,
+            "endMs": 14040
+          },
+          {
+            "w": "to",
+            "startMs": 14040,
+            "endMs": 14720
+          },
+          {
+            "w": "describe",
+            "startMs": 14720,
+            "endMs": 14980
+          },
+          {
+            "w": "the",
+            "startMs": 14980,
+            "endMs": 15340
+          },
+          {
+            "w": "kind",
+            "startMs": 15340,
+            "endMs": 15540
+          },
+          {
+            "w": "of",
+            "startMs": 15540,
+            "endMs": 15660
+          },
+          {
+            "w": "a",
+            "startMs": 15660,
+            "endMs": 15720
+          },
+          {
+            "w": "value.",
+            "startMs": 15720,
+            "endMs": 15980
+          },
+          {
+            "w": "Take",
+            "startMs": 16820,
+            "endMs": 16820
+          },
+          {
+            "w": "this",
+            "startMs": 16820,
+            "endMs": 17080
+          },
+          {
+            "w": "one",
+            "startMs": 17080,
+            "endMs": 17260
+          },
+          {
+            "w": "line",
+            "startMs": 17260,
+            "endMs": 17480
+          },
+          {
+            "w": "at",
+            "startMs": 17480,
+            "endMs": 17760
+          },
+          {
+            "w": "a",
+            "startMs": 17760,
+            "endMs": 17820
+          },
+          {
+            "w": "time.",
+            "startMs": 17820,
+            "endMs": 18160
+          },
+          {
+            "w": "Notice",
+            "startMs": 19020,
+            "endMs": 19020
+          },
+          {
+            "w": "the",
+            "startMs": 19020,
+            "endMs": 19240
+          },
+          {
+            "w": "punctuation",
+            "startMs": 19240,
+            "endMs": 19700
+          },
+          {
+            "w": "as",
+            "startMs": 19700,
+            "endMs": 20200
+          },
+          {
+            "w": "well",
+            "startMs": 20200,
+            "endMs": 20380
+          },
+          {
+            "w": "as",
+            "startMs": 20380,
+            "endMs": 20580
+          },
+          {
+            "w": "the",
+            "startMs": 20580,
+            "endMs": 20700
+          },
+          {
+            "w": "words;",
+            "startMs": 20700,
+            "endMs": 20900
+          },
+          {
+            "w": "both",
+            "startMs": 21320,
+            "endMs": 21640
+          },
+          {
+            "w": "affect",
+            "startMs": 21640,
+            "endMs": 22000
+          },
+          {
+            "w": "what",
+            "startMs": 22000,
+            "endMs": 22340
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 22340,
+            "endMs": 22700
+          },
+          {
+            "w": "does.",
+            "startMs": 22700,
+            "endMs": 23340
+          }
+        ]
+      }
+    },
+    {
+      "say": "The quotes make idli a string. The value 3 is a number, and true is a boolean. These distinctions matter: adding two numbers calculates a sum, while combining strings joins text. Clear names help readers infer what each value represents. Before we run it, make a prediction. Even a wrong guess gives us something useful to compare with the result.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "The"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-data-types/beat-2-1598ceff.wav",
+        "durationMs": 21667,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 80
+          },
+          {
+            "w": "quotes",
+            "startMs": 80,
+            "endMs": 260
+          },
+          {
+            "w": "make",
+            "startMs": 260,
+            "endMs": 580
+          },
+          {
+            "w": "idli",
+            "startMs": 580,
+            "endMs": 960
+          },
+          {
+            "w": "a",
+            "startMs": 960,
+            "endMs": 1060
+          },
+          {
+            "w": "string.",
+            "startMs": 1060,
+            "endMs": 1320
+          },
+          {
+            "w": "The",
+            "startMs": 2040,
+            "endMs": 2080
+          },
+          {
+            "w": "value",
+            "startMs": 2080,
+            "endMs": 2360
+          },
+          {
+            "w": "3",
+            "startMs": 2360,
+            "endMs": 2660
+          },
+          {
+            "w": "is",
+            "startMs": 2660,
+            "endMs": 2920
+          },
+          {
+            "w": "a",
+            "startMs": 2920,
+            "endMs": 3000
+          },
+          {
+            "w": "number,",
+            "startMs": 3000,
+            "endMs": 3300
+          },
+          {
+            "w": "and",
+            "startMs": 3620,
+            "endMs": 3660
+          },
+          {
+            "w": "true",
+            "startMs": 3660,
+            "endMs": 3920
+          },
+          {
+            "w": "is",
+            "startMs": 3920,
+            "endMs": 4200
+          },
+          {
+            "w": "a",
+            "startMs": 4200,
+            "endMs": 4280
+          },
+          {
+            "w": "boolean.",
+            "startMs": 4280,
+            "endMs": 4480
+          },
+          {
+            "w": "These",
+            "startMs": 5340,
+            "endMs": 5460
+          },
+          {
+            "w": "distinctions",
+            "startMs": 5460,
+            "endMs": 5840
+          },
+          {
+            "w": "matter:",
+            "startMs": 5840,
+            "endMs": 6440
+          },
+          {
+            "w": "adding",
+            "startMs": 7180,
+            "endMs": 7180
+          },
+          {
+            "w": "two",
+            "startMs": 7180,
+            "endMs": 7380
+          },
+          {
+            "w": "numbers",
+            "startMs": 7380,
+            "endMs": 7720
+          },
+          {
+            "w": "calculates",
+            "startMs": 7720,
+            "endMs": 8160
+          },
+          {
+            "w": "a",
+            "startMs": 8160,
+            "endMs": 8500
+          },
+          {
+            "w": "sum,",
+            "startMs": 8500,
+            "endMs": 8720
+          },
+          {
+            "w": "while",
+            "startMs": 9120,
+            "endMs": 9260
+          },
+          {
+            "w": "combining",
+            "startMs": 9260,
+            "endMs": 9600
+          },
+          {
+            "w": "strings",
+            "startMs": 9600,
+            "endMs": 10060
+          },
+          {
+            "w": "joins",
+            "startMs": 10060,
+            "endMs": 10620
+          },
+          {
+            "w": "text.",
+            "startMs": 10620,
+            "endMs": 11000
+          },
+          {
+            "w": "Clear",
+            "startMs": 11820,
+            "endMs": 12040
+          },
+          {
+            "w": "names",
+            "startMs": 12040,
+            "endMs": 12340
+          },
+          {
+            "w": "help",
+            "startMs": 12340,
+            "endMs": 12700
+          },
+          {
+            "w": "readers",
+            "startMs": 12700,
+            "endMs": 12980
+          },
+          {
+            "w": "infer",
+            "startMs": 12980,
+            "endMs": 13420
+          },
+          {
+            "w": "what",
+            "startMs": 13420,
+            "endMs": 13860
+          },
+          {
+            "w": "each",
+            "startMs": 13860,
+            "endMs": 14020
+          },
+          {
+            "w": "value",
+            "startMs": 14020,
+            "endMs": 14380
+          },
+          {
+            "w": "represents.",
+            "startMs": 14380,
+            "endMs": 14860
+          },
+          {
+            "w": "Before",
+            "startMs": 15900,
+            "endMs": 15900
+          },
+          {
+            "w": "we",
+            "startMs": 15900,
+            "endMs": 16060
+          },
+          {
+            "w": "run",
+            "startMs": 16060,
+            "endMs": 16240
+          },
+          {
+            "w": "it,",
+            "startMs": 16240,
+            "endMs": 16440
+          },
+          {
+            "w": "make",
+            "startMs": 16600,
+            "endMs": 16760
+          },
+          {
+            "w": "a",
+            "startMs": 16760,
+            "endMs": 16880
+          },
+          {
+            "w": "prediction.",
+            "startMs": 16880,
+            "endMs": 17040
+          },
+          {
+            "w": "Even",
+            "startMs": 18000,
+            "endMs": 18160
+          },
+          {
+            "w": "a",
+            "startMs": 18160,
+            "endMs": 18300
+          },
+          {
+            "w": "wrong",
+            "startMs": 18300,
+            "endMs": 18500
+          },
+          {
+            "w": "guess",
+            "startMs": 18500,
+            "endMs": 18820
+          },
+          {
+            "w": "gives",
+            "startMs": 18820,
+            "endMs": 19180
+          },
+          {
+            "w": "us",
+            "startMs": 19180,
+            "endMs": 19320
+          },
+          {
+            "w": "something",
+            "startMs": 19320,
+            "endMs": 19620
+          },
+          {
+            "w": "useful",
+            "startMs": 19620,
+            "endMs": 19900
+          },
+          {
+            "w": "to",
+            "startMs": 19900,
+            "endMs": 20260
+          },
+          {
+            "w": "compare",
+            "startMs": 20260,
+            "endMs": 20480
+          },
+          {
+            "w": "with",
+            "startMs": 20480,
+            "endMs": 20820
+          },
+          {
+            "w": "the",
+            "startMs": 20820,
+            "endMs": 20960
+          },
+          {
+            "w": "result.",
+            "startMs": 20960,
+            "endMs": 21160
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's inspect the values instead of guessing. typeof returns a string describing the value's type. It is useful when exploring unfamiliar data, but production code should usually rely on clear logic rather than printing types everywhere. Look at the output beside the code. We are checking one idea at a time, so it is easier to see what changed.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-data-types/beat-3-ddcc07ac.wav",
+        "durationMs": 21624,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 260
+          },
+          {
+            "w": "inspect",
+            "startMs": 260,
+            "endMs": 520
+          },
+          {
+            "w": "the",
+            "startMs": 520,
+            "endMs": 740
+          },
+          {
+            "w": "values",
+            "startMs": 740,
+            "endMs": 1080
+          },
+          {
+            "w": "instead",
+            "startMs": 1080,
+            "endMs": 1500
+          },
+          {
+            "w": "of",
+            "startMs": 1500,
+            "endMs": 1680
+          },
+          {
+            "w": "guessing.",
+            "startMs": 1680,
+            "endMs": 1840
+          },
+          {
+            "w": "typeof",
+            "startMs": 1840,
+            "endMs": 3140
+          },
+          {
+            "w": "returns",
+            "startMs": 3140,
+            "endMs": 3500
+          },
+          {
+            "w": "a",
+            "startMs": 3500,
+            "endMs": 3840
+          },
+          {
+            "w": "string",
+            "startMs": 3840,
+            "endMs": 4160
+          },
+          {
+            "w": "describing",
+            "startMs": 4160,
+            "endMs": 4620
+          },
+          {
+            "w": "the",
+            "startMs": 4620,
+            "endMs": 4980
+          },
+          {
+            "w": "value's",
+            "startMs": 4980,
+            "endMs": 5320
+          },
+          {
+            "w": "type.",
+            "startMs": 5320,
+            "endMs": 5600
+          },
+          {
+            "w": "It",
+            "startMs": 6360,
+            "endMs": 6440
+          },
+          {
+            "w": "is",
+            "startMs": 6440,
+            "endMs": 6540
+          },
+          {
+            "w": "useful",
+            "startMs": 6540,
+            "endMs": 6820
+          },
+          {
+            "w": "when",
+            "startMs": 6820,
+            "endMs": 7160
+          },
+          {
+            "w": "exploring",
+            "startMs": 7160,
+            "endMs": 7520
+          },
+          {
+            "w": "unfamiliar",
+            "startMs": 7520,
+            "endMs": 8180
+          },
+          {
+            "w": "data,",
+            "startMs": 8180,
+            "endMs": 8700
+          },
+          {
+            "w": "but",
+            "startMs": 9280,
+            "endMs": 9380
+          },
+          {
+            "w": "production",
+            "startMs": 9380,
+            "endMs": 9680
+          },
+          {
+            "w": "code",
+            "startMs": 9680,
+            "endMs": 10160
+          },
+          {
+            "w": "should",
+            "startMs": 10160,
+            "endMs": 10500
+          },
+          {
+            "w": "usually",
+            "startMs": 10500,
+            "endMs": 10920
+          },
+          {
+            "w": "rely",
+            "startMs": 10920,
+            "endMs": 11320
+          },
+          {
+            "w": "on",
+            "startMs": 11320,
+            "endMs": 11640
+          },
+          {
+            "w": "clear",
+            "startMs": 11640,
+            "endMs": 11920
+          },
+          {
+            "w": "logic",
+            "startMs": 11920,
+            "endMs": 12400
+          },
+          {
+            "w": "rather",
+            "startMs": 12400,
+            "endMs": 12840
+          },
+          {
+            "w": "than",
+            "startMs": 12840,
+            "endMs": 13160
+          },
+          {
+            "w": "printing",
+            "startMs": 13160,
+            "endMs": 13380
+          },
+          {
+            "w": "types",
+            "startMs": 13380,
+            "endMs": 13780
+          },
+          {
+            "w": "everywhere.",
+            "startMs": 13780,
+            "endMs": 14180
+          },
+          {
+            "w": "Look",
+            "startMs": 15300,
+            "endMs": 15320
+          },
+          {
+            "w": "at",
+            "startMs": 15320,
+            "endMs": 15420
+          },
+          {
+            "w": "the",
+            "startMs": 15420,
+            "endMs": 15500
+          },
+          {
+            "w": "output",
+            "startMs": 15500,
+            "endMs": 15780
+          },
+          {
+            "w": "beside",
+            "startMs": 15780,
+            "endMs": 16140
+          },
+          {
+            "w": "the",
+            "startMs": 16140,
+            "endMs": 16400
+          },
+          {
+            "w": "code.",
+            "startMs": 16400,
+            "endMs": 16640
+          },
+          {
+            "w": "We",
+            "startMs": 17220,
+            "endMs": 17380
+          },
+          {
+            "w": "are",
+            "startMs": 17380,
+            "endMs": 17440
+          },
+          {
+            "w": "checking",
+            "startMs": 17440,
+            "endMs": 17680
+          },
+          {
+            "w": "one",
+            "startMs": 17680,
+            "endMs": 18000
+          },
+          {
+            "w": "idea",
+            "startMs": 18000,
+            "endMs": 18300
+          },
+          {
+            "w": "at",
+            "startMs": 18300,
+            "endMs": 18620
+          },
+          {
+            "w": "a",
+            "startMs": 18620,
+            "endMs": 18640
+          },
+          {
+            "w": "time,",
+            "startMs": 18640,
+            "endMs": 19000
+          },
+          {
+            "w": "so",
+            "startMs": 19300,
+            "endMs": 19500
+          },
+          {
+            "w": "it",
+            "startMs": 19500,
+            "endMs": 19720
+          },
+          {
+            "w": "is",
+            "startMs": 19720,
+            "endMs": 19820
+          },
+          {
+            "w": "easier",
+            "startMs": 19820,
+            "endMs": 20240
+          },
+          {
+            "w": "to",
+            "startMs": 20240,
+            "endMs": 20480
+          },
+          {
+            "w": "see",
+            "startMs": 20480,
+            "endMs": 20620
+          },
+          {
+            "w": "what",
+            "startMs": 20620,
+            "endMs": 20800
+          },
+          {
+            "w": "changed.",
+            "startMs": 20800,
+            "endMs": 21080
+          }
+        ]
+      }
+    },
+    {
+      "say": "The console reports string, number, and boolean. One famous JavaScript quirk is that typeof null returns object for historical reasons. Keep the value's meaning separate from that old implementation detail: null still means an intentional empty value. If that part felt quick, pause and read the expression again. We will use this idea in the challenge.",
+      "actions": [
+        {
+          "do": "run",
+          "at": "The"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-data-types/beat-4-ff6e8601.wav",
+        "durationMs": 22925,
+        "words": [
+          {
+            "w": "The",
+            "startMs": 0,
+            "endMs": 60
+          },
+          {
+            "w": "console",
+            "startMs": 60,
+            "endMs": 300
+          },
+          {
+            "w": "reports",
+            "startMs": 300,
+            "endMs": 820
+          },
+          {
+            "w": "string,",
+            "startMs": 820,
+            "endMs": 1280
+          },
+          {
+            "w": "number,",
+            "startMs": 1660,
+            "endMs": 1900
+          },
+          {
+            "w": "and",
+            "startMs": 2260,
+            "endMs": 2340
+          },
+          {
+            "w": "boolean.",
+            "startMs": 2340,
+            "endMs": 2500
+          },
+          {
+            "w": "One",
+            "startMs": 3460,
+            "endMs": 3580
+          },
+          {
+            "w": "famous",
+            "startMs": 3580,
+            "endMs": 4080
+          },
+          {
+            "w": "JavaScript",
+            "startMs": 4080,
+            "endMs": 4500
+          },
+          {
+            "w": "quirk",
+            "startMs": 4500,
+            "endMs": 5260
+          },
+          {
+            "w": "is",
+            "startMs": 5260,
+            "endMs": 5520
+          },
+          {
+            "w": "that",
+            "startMs": 5520,
+            "endMs": 5680
+          },
+          {
+            "w": "typeof",
+            "startMs": 5680,
+            "endMs": 6160
+          },
+          {
+            "w": "null",
+            "startMs": 6160,
+            "endMs": 6380
+          },
+          {
+            "w": "returns",
+            "startMs": 6380,
+            "endMs": 6980
+          },
+          {
+            "w": "object",
+            "startMs": 6980,
+            "endMs": 7280
+          },
+          {
+            "w": "for",
+            "startMs": 7280,
+            "endMs": 7720
+          },
+          {
+            "w": "historical",
+            "startMs": 7720,
+            "endMs": 7940
+          },
+          {
+            "w": "reasons.",
+            "startMs": 7940,
+            "endMs": 8660
+          },
+          {
+            "w": "Keep",
+            "startMs": 9620,
+            "endMs": 9640
+          },
+          {
+            "w": "the",
+            "startMs": 9640,
+            "endMs": 9780
+          },
+          {
+            "w": "value's",
+            "startMs": 9780,
+            "endMs": 10100
+          },
+          {
+            "w": "meaning",
+            "startMs": 10100,
+            "endMs": 10400
+          },
+          {
+            "w": "separate",
+            "startMs": 10400,
+            "endMs": 10880
+          },
+          {
+            "w": "from",
+            "startMs": 10880,
+            "endMs": 11120
+          },
+          {
+            "w": "that",
+            "startMs": 11120,
+            "endMs": 11280
+          },
+          {
+            "w": "old",
+            "startMs": 11280,
+            "endMs": 11520
+          },
+          {
+            "w": "implementation",
+            "startMs": 11520,
+            "endMs": 11960
+          },
+          {
+            "w": "detail:",
+            "startMs": 12420,
+            "endMs": 12720
+          },
+          {
+            "w": "null",
+            "startMs": 13640,
+            "endMs": 13660
+          },
+          {
+            "w": "still",
+            "startMs": 13660,
+            "endMs": 14060
+          },
+          {
+            "w": "means",
+            "startMs": 14060,
+            "endMs": 14380
+          },
+          {
+            "w": "an",
+            "startMs": 14380,
+            "endMs": 14640
+          },
+          {
+            "w": "intentional",
+            "startMs": 14640,
+            "endMs": 15100
+          },
+          {
+            "w": "empty",
+            "startMs": 15100,
+            "endMs": 15500
+          },
+          {
+            "w": "value.",
+            "startMs": 15500,
+            "endMs": 15900
+          },
+          {
+            "w": "If",
+            "startMs": 16680,
+            "endMs": 16780
+          },
+          {
+            "w": "that",
+            "startMs": 16780,
+            "endMs": 16940
+          },
+          {
+            "w": "part",
+            "startMs": 16940,
+            "endMs": 17140
+          },
+          {
+            "w": "felt",
+            "startMs": 17140,
+            "endMs": 17460
+          },
+          {
+            "w": "quick,",
+            "startMs": 17460,
+            "endMs": 17800
+          },
+          {
+            "w": "pause",
+            "startMs": 18260,
+            "endMs": 18520
+          },
+          {
+            "w": "and",
+            "startMs": 18860,
+            "endMs": 18920
+          },
+          {
+            "w": "read",
+            "startMs": 18920,
+            "endMs": 19140
+          },
+          {
+            "w": "the",
+            "startMs": 19140,
+            "endMs": 19340
+          },
+          {
+            "w": "expression",
+            "startMs": 19340,
+            "endMs": 19700
+          },
+          {
+            "w": "again.",
+            "startMs": 19700,
+            "endMs": 20120
+          },
+          {
+            "w": "We",
+            "startMs": 20620,
+            "endMs": 20840
+          },
+          {
+            "w": "will",
+            "startMs": 20840,
+            "endMs": 20920
+          },
+          {
+            "w": "use",
+            "startMs": 20920,
+            "endMs": 21100
+          },
+          {
+            "w": "this",
+            "startMs": 21100,
+            "endMs": 21300
+          },
+          {
+            "w": "idea",
+            "startMs": 21300,
+            "endMs": 21700
+          },
+          {
+            "w": "in",
+            "startMs": 21700,
+            "endMs": 22020
+          },
+          {
+            "w": "the",
+            "startMs": 22020,
+            "endMs": 22120
+          },
+          {
+            "w": "challenge.",
+            "startMs": 22120,
+            "endMs": 22380
+          }
+        ]
+      }
+    },
+    {
+      "say": "Pause here and try it before looking at the finished code. Create a boolean named hasLaptop with the value true, then make a testable typeof result named laptopType. Read the prompt once more and decide what value you need to create.",
+      "actions": [
+        {
+          "prompt": "Create a boolean named hasLaptop with the value true, then make a testable typeof result named laptopType.",
+          "hint": "Think about the value and type required. Use the variables already in the file, then check the result.",
+          "solution": [
+            {
+              "path": "index.js",
+              "content": "const snack = \"idli\";\nconst count = 3;\nconst isReady = true;\nconsole.log(typeof snack);\nconsole.log(typeof count);\nconsole.log(typeof isReady);\nconst hasLaptop = true;\nconst laptopType = typeof hasLaptop;\n"
+            }
+          ],
+          "tests": [
+            {
+              "description": "hasLaptop is true",
+              "assert": "hasLaptop === true"
+            },
+            {
+              "description": "laptopType is boolean",
+              "assert": "laptopType === \"boolean\""
+            }
+          ],
+          "do": "challenge",
+          "at": "Pause"
+        }
+      ],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-data-types/beat-5-1c874398.wav",
+        "durationMs": 14968,
+        "words": [
+          {
+            "w": "Pause",
+            "startMs": 0,
+            "endMs": 240
+          },
+          {
+            "w": "here",
+            "startMs": 240,
+            "endMs": 540
+          },
+          {
+            "w": "and",
+            "startMs": 540,
+            "endMs": 840
+          },
+          {
+            "w": "try",
+            "startMs": 840,
+            "endMs": 1060
+          },
+          {
+            "w": "it",
+            "startMs": 1060,
+            "endMs": 1320
+          },
+          {
+            "w": "before",
+            "startMs": 1320,
+            "endMs": 1480
+          },
+          {
+            "w": "looking",
+            "startMs": 1480,
+            "endMs": 1920
+          },
+          {
+            "w": "at",
+            "startMs": 1920,
+            "endMs": 2140
+          },
+          {
+            "w": "the",
+            "startMs": 2140,
+            "endMs": 2220
+          },
+          {
+            "w": "finished",
+            "startMs": 2220,
+            "endMs": 2500
+          },
+          {
+            "w": "code.",
+            "startMs": 2500,
+            "endMs": 2820
+          },
+          {
+            "w": "Create",
+            "startMs": 3900,
+            "endMs": 3900
+          },
+          {
+            "w": "a",
+            "startMs": 3900,
+            "endMs": 4020
+          },
+          {
+            "w": "boolean",
+            "startMs": 4020,
+            "endMs": 4220
+          },
+          {
+            "w": "named",
+            "startMs": 4220,
+            "endMs": 4660
+          },
+          {
+            "w": "hasLaptop",
+            "startMs": 4660,
+            "endMs": 5240
+          },
+          {
+            "w": "with",
+            "startMs": 5240,
+            "endMs": 5660
+          },
+          {
+            "w": "the",
+            "startMs": 5660,
+            "endMs": 5760
+          },
+          {
+            "w": "value",
+            "startMs": 5760,
+            "endMs": 6060
+          },
+          {
+            "w": "true,",
+            "startMs": 6060,
+            "endMs": 6320
+          },
+          {
+            "w": "then",
+            "startMs": 6880,
+            "endMs": 7020
+          },
+          {
+            "w": "make",
+            "startMs": 7020,
+            "endMs": 7240
+          },
+          {
+            "w": "a",
+            "startMs": 7240,
+            "endMs": 7360
+          },
+          {
+            "w": "testable",
+            "startMs": 7360,
+            "endMs": 7800
+          },
+          {
+            "w": "typeof",
+            "startMs": 7800,
+            "endMs": 8340
+          },
+          {
+            "w": "result",
+            "startMs": 8340,
+            "endMs": 8740
+          },
+          {
+            "w": "named",
+            "startMs": 8740,
+            "endMs": 9180
+          },
+          {
+            "w": "laptopType.",
+            "startMs": 9180,
+            "endMs": 11040
+          },
+          {
+            "w": "Read",
+            "startMs": 11040,
+            "endMs": 11140
+          },
+          {
+            "w": "the",
+            "startMs": 11140,
+            "endMs": 11360
+          },
+          {
+            "w": "prompt",
+            "startMs": 11360,
+            "endMs": 11580
+          },
+          {
+            "w": "once",
+            "startMs": 11580,
+            "endMs": 11900
+          },
+          {
+            "w": "more",
+            "startMs": 11900,
+            "endMs": 12260
+          },
+          {
+            "w": "and",
+            "startMs": 12260,
+            "endMs": 12740
+          },
+          {
+            "w": "decide",
+            "startMs": 12740,
+            "endMs": 12920
+          },
+          {
+            "w": "what",
+            "startMs": 12920,
+            "endMs": 13380
+          },
+          {
+            "w": "value",
+            "startMs": 13380,
+            "endMs": 13720
+          },
+          {
+            "w": "you",
+            "startMs": 13720,
+            "endMs": 13940
+          },
+          {
+            "w": "need",
+            "startMs": 13940,
+            "endMs": 14100
+          },
+          {
+            "w": "to",
+            "startMs": 14100,
+            "endMs": 14240
+          },
+          {
+            "w": "create.",
+            "startMs": 14240,
+            "endMs": 14500
+          }
+        ]
+      }
+    },
+    {
+      "say": "Let's review what changed. The challenge added the requested behavior, and the earlier example still works. Next we will combine values with arithmetic, comparisons, and logical operators. If your result differed, compare the variable names and values line by line.",
+      "actions": [],
+      "pauseAfterMs": 300,
+      "audio": {
+        "src": "audio/js-data-types/beat-6-0d4455f9.wav",
+        "durationMs": 17507,
+        "words": [
+          {
+            "w": "Let's",
+            "startMs": 0,
+            "endMs": 280
+          },
+          {
+            "w": "review",
+            "startMs": 280,
+            "endMs": 540
+          },
+          {
+            "w": "what",
+            "startMs": 540,
+            "endMs": 820
+          },
+          {
+            "w": "changed.",
+            "startMs": 820,
+            "endMs": 1140
+          },
+          {
+            "w": "The",
+            "startMs": 2040,
+            "endMs": 2040
+          },
+          {
+            "w": "challenge",
+            "startMs": 2040,
+            "endMs": 2360
+          },
+          {
+            "w": "added",
+            "startMs": 2360,
+            "endMs": 2820
+          },
+          {
+            "w": "the",
+            "startMs": 2820,
+            "endMs": 3020
+          },
+          {
+            "w": "requested",
+            "startMs": 3020,
+            "endMs": 3340
+          },
+          {
+            "w": "behavior,",
+            "startMs": 3340,
+            "endMs": 3780
+          },
+          {
+            "w": "and",
+            "startMs": 4260,
+            "endMs": 4580
+          },
+          {
+            "w": "the",
+            "startMs": 4580,
+            "endMs": 4660
+          },
+          {
+            "w": "earlier",
+            "startMs": 4660,
+            "endMs": 4960
+          },
+          {
+            "w": "example",
+            "startMs": 4960,
+            "endMs": 5440
+          },
+          {
+            "w": "still",
+            "startMs": 5440,
+            "endMs": 5860
+          },
+          {
+            "w": "works.",
+            "startMs": 5860,
+            "endMs": 6220
+          },
+          {
+            "w": "Next",
+            "startMs": 7040,
+            "endMs": 7300
+          },
+          {
+            "w": "we",
+            "startMs": 7460,
+            "endMs": 7720
+          },
+          {
+            "w": "will",
+            "startMs": 7720,
+            "endMs": 7820
+          },
+          {
+            "w": "combine",
+            "startMs": 7820,
+            "endMs": 8080
+          },
+          {
+            "w": "values",
+            "startMs": 8080,
+            "endMs": 8680
+          },
+          {
+            "w": "with",
+            "startMs": 8680,
+            "endMs": 8960
+          },
+          {
+            "w": "arithmetic,",
+            "startMs": 8960,
+            "endMs": 9140
+          },
+          {
+            "w": "comparisons,",
+            "startMs": 9960,
+            "endMs": 10320
+          },
+          {
+            "w": "and",
+            "startMs": 10940,
+            "endMs": 10980
+          },
+          {
+            "w": "logical",
+            "startMs": 10980,
+            "endMs": 11240
+          },
+          {
+            "w": "operators.",
+            "startMs": 11240,
+            "endMs": 11760
+          },
+          {
+            "w": "If",
+            "startMs": 12920,
+            "endMs": 12960
+          },
+          {
+            "w": "your",
+            "startMs": 12960,
+            "endMs": 13060
+          },
+          {
+            "w": "result",
+            "startMs": 13060,
+            "endMs": 13360
+          },
+          {
+            "w": "differed,",
+            "startMs": 13360,
+            "endMs": 13800
+          },
+          {
+            "w": "compare",
+            "startMs": 14340,
+            "endMs": 14500
+          },
+          {
+            "w": "the",
+            "startMs": 14500,
+            "endMs": 14800
+          },
+          {
+            "w": "variable",
+            "startMs": 14800,
+            "endMs": 15140
+          },
+          {
+            "w": "names",
+            "startMs": 15140,
+            "endMs": 15540
+          },
+          {
+            "w": "and",
+            "startMs": 15540,
+            "endMs": 15820
+          },
+          {
+            "w": "values",
+            "startMs": 15820,
+            "endMs": 16220
+          },
+          {
+            "w": "line",
+            "startMs": 16220,
+            "endMs": 16540
+          },
+          {
+            "w": "by",
+            "startMs": 16540,
+            "endMs": 16800
+          },
+          {
+            "w": "line.",
+            "startMs": 16800,
+            "endMs": 17120
+          }
+        ]
+      }
+    }
+  ]
+}
