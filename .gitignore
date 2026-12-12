@@ -12,3 +12,4 @@
 next-env.d.ts
 /content/drafts/
 /public/audio/draft-*/
+.vercel
