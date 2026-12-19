@@ -1,0 +1,23 @@
+{
+  "id": "learn-cpp-references-classes",
+  "title": "Practice: references and classes",
+  "kind": "practice",
+  "summary": "Understand references and encapsulate data behind small class interfaces.",
+  "lessons": [
+    "learn-cpp-references-classes-1",
+    "learn-cpp-references-classes-2",
+    "learn-cpp-references-classes-3"
+  ],
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Understand references and encapsulate data behind small class interfaces.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "references and classes",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics."
+}

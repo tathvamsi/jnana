@@ -6,17 +6,17 @@ import { VStack } from "@astryxdesign/core/VStack";
 import { InfoCard, InfoGrid, PageFrame } from "@/components/learning/page-frame";
 import { SHORTCUTS } from "@/lib/player/keys";
 
-export const metadata = { title: "Docs · Jnana" };
+export const metadata = { title: "Docs · CodeScrim" };
 
 export default function DocsPage() {
   return (
-    <PageFrame eyebrow="DOCS" title="How Jnana works" lead="A short guide to scrims, challenges and where your progress lives.">
+    <PageFrame eyebrow="DOCS" title="How CodeScrim works" lead="A short guide to scrims, challenges and where your progress lives.">
       <InfoGrid>
         <InfoCard title="What is a scrim?">A lesson that replays a real coding session: narration plus every keystroke, in a real editor. Pause at any moment and the editor becomes yours.</InfoCard>
         <InfoCard title="Pause, edit, resume">Edit and run the code while paused. When you press play again, the teacher&apos;s code is restored. Your version is saved and can be shown again from the file sidebar.</InfoCard>
         <InfoCard title="Challenges">A challenge pauses the lesson. Use Check my code to run the tests, and Show hint if you want a nudge. Passing earns XP once.</InfoCard>
         <InfoCard title="Where progress lives">In this browser only. Finished lessons, XP, streak and your own code never leave your device.</InfoCard>
-        <InfoCard id="new-scrim" title="Making a new scrim">Scrims are made in the Studio, an AI-assisted authoring app that runs next to Jnana. Describe the lesson, review the draft, and publish it. It is a tool for the people running Jnana, not part of the learner site.</InfoCard>
+        <InfoCard id="new-scrim" title="Making a new scrim">Scrims are made in the Studio, an AI-assisted authoring app that runs next to CodeScrim. Describe the lesson, review the draft, and publish it. It is a tool for the people running CodeScrim, not part of the learner site.</InfoCard>
         <InfoCard title="Who writes the lessons?">Lessons are written by AI from a reviewed plan, voiced by open-source text to speech, and checked by running every challenge before they are published.</InfoCard>
       </InfoGrid>
       <VStack gap={4} id="keys">

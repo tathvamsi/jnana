@@ -2,7 +2,7 @@ import { PageFrame } from "@/components/learning/page-frame";
 import { CourseBrowser } from "@/components/learning/catalog-browser";
 import { loadCatalog } from "@/lib/learn/catalog";
 
-export const metadata = { title: "Courses · Jnana" };
+export const metadata = { title: "Courses · CodeScrim" };
 
 export default function CoursesPage() {
   const { cards, plans } = loadCatalog();

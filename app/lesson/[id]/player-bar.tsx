@@ -10,12 +10,12 @@ export function formatTime(ms: number) {
   return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 }
 
-/** A small lamp, used to mark a challenge on the track. */
-function Lamp({ lit }: { lit: boolean }) {
+/** A distinct challenge marker; completed challenges switch to the success token. */
+function ChallengeMark({ lit }: { lit: boolean }) {
   return (
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-      <path d="M12 2c2.4 2.7 3.6 4.7 3.6 6.8a3.6 3.6 0 0 1-7.2 0C8.4 6.7 9.6 4.7 12 2Z" className={lit ? "pl-flame lit" : "pl-flame"} />
-      <path d="M3 13h18c0 4.4-3.6 8-9 8s-9-3.6-9-8Z" className="pl-bowl" />
+      <path d="M12 2.8 21 12l-9 9.2L3 12Z" className={lit ? "pl-challenge-mark lit" : "pl-challenge-mark"} />
+      {lit && <path d="m8.5 12 2.2 2.2 4.8-4.8" className="pl-challenge-check" />}
     </svg>
   );
 }
@@ -83,7 +83,7 @@ export function PlayerBar(props: Props) {
               style={{ left: `${(c.atMs / durationMs) * 100}%` }}
               onClick={() => props.onSeek(c.atMs)}
             >
-              <Lamp lit={c.done} />
+              <ChallengeMark lit={c.done} />
             </button>
           ))}
         </div>

@@ -1,0 +1,24 @@
+{
+  "id": "learn-cpp-stockroom-inventory",
+  "title": "Project: Stockroom inventory",
+  "kind": "project",
+  "summary": "Track products with standard strings and vectors, then calculate stock summaries.",
+  "lessons": [
+    "learn-cpp-stockroom-inventory-1",
+    "learn-cpp-stockroom-inventory-2",
+    "learn-cpp-stockroom-inventory-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-cpp-stockroom-inventory",
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Track products with standard strings and vectors, then calculate stock summaries.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "Stockroom inventory",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics."
+}

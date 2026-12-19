@@ -1,0 +1,43 @@
+{
+  "id": "learn-python",
+  "title": "Learn Python: Practical Programming",
+  "tech": "Python",
+  "level": "beginner",
+  "estimatedHours": 120,
+  "whoItsFor": "New programmers who want to learn Python by building useful command-line tools and small data projects.",
+  "whatYoullBuild": [
+    "A command-line expense tracker",
+    "A CSV insights report",
+    "A personal task automation tool",
+    "Documented API backed by a relational database",
+    "Containerised service with CI, schema, docs, runbook, and demo data"
+  ],
+  "learningObjectives": [
+    "Write and run Python programs",
+    "Use conditions, loops, functions, and collections",
+    "Read and write files safely",
+    "Structure a small program and test important cases",
+    "Progress through beginner, intermediate, advanced, and job-ready stages",
+    "Build portfolio artifacts and explain decisions with tests and evidence"
+  ],
+  "prerequisites": [],
+  "modules": [
+    "learn-python-expense-tracker",
+    "learn-python-decisions-repetition",
+    "learn-python-csv-insights",
+    "learn-python-strings-files-errors",
+    "learn-python-task-automation",
+    "learn-python-testing-python-style",
+    "learn-python-python-fastapi-service",
+    "learn-python-python-async-security",
+    "learn-python-python-deployed-backend",
+    "learn-python-python-interview-portfolio"
+  ],
+  "tags": [
+    "new"
+  ],
+  "lastReviewed": "2026-12-19",
+  "techVersion": "Python 3 curriculum",
+  "progression": "Zero to advanced · job-ready",
+  "jobReadyMilestone": "Deliver a tested Python API with persistence, validation, safe configuration, CI, and repeatable deployment."
+}

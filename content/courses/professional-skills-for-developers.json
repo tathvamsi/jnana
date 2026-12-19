@@ -1,0 +1,43 @@
+{
+  "id": "professional-skills-for-developers",
+  "title": "Professional Skills for Developers",
+  "tech": "Professional skills",
+  "level": "beginner",
+  "estimatedHours": 80,
+  "whoItsFor": "People learning software development who want the everyday collaboration and communication habits that help teams ship reliable work.",
+  "whatYoullBuild": [
+    "A reviewed GitHub pull request",
+    "A concise project case study",
+    "A debugging and code-review checklist",
+    "Small release with PR history, CI evidence, release notes, and handoff",
+    "Working project, case study, demo, and release record"
+  ],
+  "learningObjectives": [
+    "Use Git and pull requests to collaborate safely",
+    "Write useful technical updates and documentation",
+    "Debug and review code methodically",
+    "Explain projects and experience clearly in interviews",
+    "Progress through beginner, intermediate, advanced, and job-ready stages",
+    "Build portfolio artifacts and explain decisions with tests and evidence"
+  ],
+  "prerequisites": [],
+  "modules": [
+    "professional-skills-for-developers-reviewed-change",
+    "professional-skills-for-developers-git-collaboration",
+    "professional-skills-for-developers-project-case-study",
+    "professional-skills-for-developers-technical-communication",
+    "professional-skills-for-developers-debug-review",
+    "professional-skills-for-developers-interviews-growth",
+    "professional-skills-for-developers-team-quality-release",
+    "professional-skills-for-developers-incident-security-response",
+    "professional-skills-for-developers-delivery-portfolio-capstone",
+    "professional-skills-for-developers-job-search-interviews"
+  ],
+  "tags": [
+    "new"
+  ],
+  "lastReviewed": "2026-12-19",
+  "techVersion": "Practical workplace curriculum",
+  "progression": "Zero to advanced · job-ready",
+  "jobReadyMilestone": "Demonstrate a complete delivery cycle: clarify a user problem, make and review a change, test and document it, and present credible evidence."
+}

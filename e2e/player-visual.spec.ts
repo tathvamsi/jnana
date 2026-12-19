@@ -21,9 +21,9 @@ async function open(page: Page, theme: "dark" | "light", { splash = false } = {}
   await page.addInitScript((t) => {
     // Also runs in the sandboxed preview frame, which has no storage.
     if (window !== window.top) return;
-    localStorage.setItem("jnana-theme", t);
+    localStorage.setItem("codescrim-theme", t);
     // A fixed profile, so that the top bar never changes between runs.
-    localStorage.setItem("jnana:profile", JSON.stringify({ xp: 240, streak: 7, lastDay: new Date().toLocaleDateString("en-CA"), awarded: [] }));
+    localStorage.setItem("codescrim:profile", JSON.stringify({ xp: 240, streak: 7, lastDay: new Date().toLocaleDateString("en-CA"), awarded: [] }));
   }, theme);
   await page.goto("/lesson/js-variables");
   await expect(page.getByRole("textbox", { name: /Code editor/ })).toBeVisible();

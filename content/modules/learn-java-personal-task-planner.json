@@ -1,0 +1,24 @@
+{
+  "id": "learn-java-personal-task-planner",
+  "title": "Project: Personal task planner",
+  "kind": "project",
+  "summary": "Build a small task planner with reusable classes, filtering, and saved data.",
+  "lessons": [
+    "learn-java-personal-task-planner-1",
+    "learn-java-personal-task-planner-2",
+    "learn-java-personal-task-planner-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-java-personal-task-planner",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Build a small task planner with reusable classes, filtering, and saved data.",
+    "Apply packages, classes, responsibility to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Personal task planner",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals."
+}

@@ -31,7 +31,7 @@ export function loadLesson(id: string, shelf: Shelf = "lessons"): LessonScript |
     const unaligned = lesson.beats.filter((b) => b.audio && !b.audio.words?.length).length;
     if (unaligned > 0) {
       console.warn(
-        `[jnana] lesson "${id}": ${unaligned} beat(s) have no word timings, so captions show whole sentences. ` +
+        `[codescrim] lesson "${id}": ${unaligned} beat(s) have no word timings, so captions show whole sentences. ` +
           `Run: npx tsx scripts/voice-lesson.ts ${id}`,
       );
     }

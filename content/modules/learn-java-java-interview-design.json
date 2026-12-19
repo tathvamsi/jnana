@@ -1,0 +1,23 @@
+{
+  "id": "learn-java-java-interview-design",
+  "title": "Practice: Java interviews and system design",
+  "kind": "practice",
+  "summary": "Reason about Java behavior, service boundaries, consistency, testing, and operational trade-offs.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Reason about Java behavior, service boundaries, consistency, testing, and operational trade-offs.",
+    "Apply equals, hashCode, Map to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "System-design outline and mock interview portfolio",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals.",
+  "lessons": [
+    "learn-java-java-interview-design-1",
+    "learn-java-java-interview-design-2",
+    "learn-java-java-interview-design-3"
+  ]
+}

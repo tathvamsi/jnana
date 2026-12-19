@@ -1,0 +1,43 @@
+{
+  "id": "learn-cpp",
+  "title": "Learn C++: Modern Foundations",
+  "tech": "C++",
+  "level": "beginner",
+  "estimatedHours": 150,
+  "whoItsFor": "Learners who want a practical start in C++ and its standard library; prior programming experience is optional.",
+  "whatYoullBuild": [
+    "A unit converter",
+    "A stockroom inventory",
+    "A command-line task planner",
+    "Generic cache library with tests and usage examples",
+    "CMake application with installable targets, CI, tests, and portfolio demo"
+  ],
+  "learningObjectives": [
+    "Write and compile modern C++ programs",
+    "Use functions, references, and standard containers",
+    "Design small types with classes",
+    "Handle errors and manage resources with standard tools",
+    "Progress through beginner, intermediate, advanced, and job-ready stages",
+    "Build portfolio artifacts and explain decisions with tests and evidence"
+  ],
+  "prerequisites": [],
+  "modules": [
+    "learn-cpp-unit-converter",
+    "learn-cpp-conditions-functions",
+    "learn-cpp-stockroom-inventory",
+    "learn-cpp-references-classes",
+    "learn-cpp-task-planner",
+    "learn-cpp-standard-library-testing",
+    "learn-cpp-cpp-generic-cache",
+    "learn-cpp-cpp-concurrency-performance",
+    "learn-cpp-cpp-packaged-app",
+    "learn-cpp-cpp-interview-review"
+  ],
+  "tags": [
+    "new"
+  ],
+  "lastReviewed": "2026-12-19",
+  "techVersion": "Modern C++ curriculum",
+  "progression": "Zero to advanced · job-ready",
+  "jobReadyMilestone": "Deliver a modern C++ application with RAII, a stable interface, CMake, automated tests, and measured design trade-offs."
+}

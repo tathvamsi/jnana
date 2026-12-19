@@ -1,0 +1,23 @@
+{
+  "id": "learn-python-testing-python-style",
+  "title": "Practice: testing and Python style",
+  "kind": "practice",
+  "summary": "Use tests, type hints, and standard formatting habits to make scripts easier to maintain.",
+  "lessons": [
+    "learn-python-testing-python-style-1",
+    "learn-python-testing-python-style-2",
+    "learn-python-testing-python-style-3"
+  ],
+  "stage": "advanced",
+  "learningObjectives": [
+    "Use tests, type hints, and standard formatting habits to make scripts easier to maintain.",
+    "Apply unit tests, assert, fixtures to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "testing and Python style",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk."
+}

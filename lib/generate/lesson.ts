@@ -9,6 +9,7 @@ export const MIN_MS = 2 * 60_000;
 export const MAX_MS = 5 * 60_000;
 /** The challenge comes this far into the lesson or later; a wrap-up follows it. */
 export const CHALLENGE_AFTER = 0.75;
+const RUNNABLE_LANGUAGES = new Set(["javascript", "html", "css"]);
 
 export interface Request {
   topic: string;
@@ -68,9 +69,15 @@ export function checkReply(reply: string, request: Request): Checked {
   const challenges = lesson.beats.flatMap((b, i) => b.actions.filter((a) => a.do === "challenge").map(() => i));
   const { durationMs, events } = compile(lesson);
   const challengeAt = events.find((e) => e.type === "challenge-start")?.atMs;
-  if (challenges.length !== 1 || challengeAt === undefined) {
-    errors.push("beats: there must be exactly one challenge");
-  } else {
+  if (RUNNABLE_LANGUAGES.has(request.language) && (challenges.length !== 1 || challengeAt === undefined)) {
+    errors.push("beats: executable lessons must include exactly one auto-checked challenge");
+  } else if (!RUNNABLE_LANGUAGES.has(request.language) && challenges.length > 0) {
+    errors.push("beats: narrated code walkthroughs must not include an auto-checked challenge");
+  }
+  if (!RUNNABLE_LANGUAGES.has(request.language) && events.some((event) => event.type === "run")) {
+    errors.push("beats: narrated code walkthroughs must not include run actions");
+  }
+  if (RUNNABLE_LANGUAGES.has(request.language) && challenges.length === 1 && challengeAt !== undefined) {
     if (challenges[0] === lesson.beats.length - 1) {
       errors.push("beats: after the challenge, add a beat that says what was learned and what comes next");
     }
@@ -103,7 +110,9 @@ export async function generateLesson(
   let message =
     opening ??
     `Write a lesson.\nTopic: ${request.topic}\nLevel: ${request.level}\n` +
-      `Programming language: ${request.language}`;
+      `Programming language: ${request.language}\n${RUNNABLE_LANGUAGES.has(request.language)
+        ? "Include an auto-checked challenge and runnable demo."
+        : "Write a narrated source-code walkthrough. Do not add run or challenge actions; finish with a spoken pause-and-try task."}`;
 
   for (let attempt = 0; ; attempt++) {
     let checked = checkReply(await session(message), request);

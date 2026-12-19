@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 import { Card } from "@astryxdesign/core/Card";
-import { Center } from "@astryxdesign/core/Center";
 import { Heading } from "@astryxdesign/core/Heading";
 import { Link } from "@astryxdesign/core/Link";
 import { Grid } from "@astryxdesign/core/Grid";
@@ -9,18 +8,16 @@ import { Badge } from "@astryxdesign/core/Badge";
 import { VStack } from "@astryxdesign/core/VStack";
 
 /** The title block and width every learner page shares. */
-export function PageFrame({ eyebrow, title, lead, children, width = 1080 }: { eyebrow?: string; title: string; lead?: string; children: ReactNode; width?: number }) {
+export function PageFrame({ eyebrow, title, lead, children, width = 1200 }: { eyebrow?: string; title: string; lead?: string; children: ReactNode; width?: number }) {
   return (
-    <Center>
-      <VStack gap={8} maxWidth={width} width="100%" paddingBlock={4}>
-        <VStack gap={2}>
-          {eyebrow && <Text type="label" color="accent">{eyebrow}</Text>}
-          <Heading level={1} type="display-3">{title}</Heading>
-          {lead && <Text type="large" color="secondary" textWrap="pretty">{lead}</Text>}
-        </VStack>
-        {children}
+    <VStack gap={6} maxWidth={width} width="100%" paddingBlock={4} align="start">
+      <VStack gap={2}>
+        {eyebrow && <Text type="label" color="accent">{eyebrow.toLowerCase()}</Text>}
+        <Heading level={1} type="display-3">{title}</Heading>
+        {lead && <Text type="large" color="secondary" textWrap="pretty">{lead}</Text>}
       </VStack>
-    </Center>
+      {children}
+    </VStack>
   );
 }
 
@@ -41,7 +38,7 @@ export function InfoCard({ badge, tone = "neutral", title, children, href, cta, 
 }
 
 export function InfoGrid({ children }: { children: ReactNode }) {
-  return <Grid columns={{ minWidth: 300 }} gap={4}>{children}</Grid>;
+  return <Grid columns={{ minWidth: 260 }} gap={4}>{children}</Grid>;
 }
 
 export function Prose({ children }: { children: ReactNode }) {

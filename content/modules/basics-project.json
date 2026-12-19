@@ -3,7 +3,7 @@
   "title": "Project: a tip calculator",
   "kind": "project",
   "summary": "Meet JavaScript by building a small tip calculator, one idea at a time.",
-  "projectDemoUrl": "https://jnana.example/demos/tip-calculator",
+  "projectDemoUrl": "https://codescrim.example/demos/tip-calculator",
   "lessons": [
     "js-hello-world",
     "js-variables",

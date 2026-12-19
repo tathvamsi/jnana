@@ -1,0 +1,24 @@
+{
+  "id": "professional-skills-for-developers-team-quality-release",
+  "title": "Project: Team quality and delivery pipeline",
+  "kind": "project",
+  "summary": "Coordinate delivery with review gates, automated checks, secure handling, and an explicit release handoff.",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Coordinate delivery with review gates, automated checks, secure handling, and an explicit release handoff.",
+    "Apply user need, acceptance criteria, non-goal to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Small release with PR history, CI evidence, release notes, and handoff",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data.",
+  "lessons": [
+    "professional-skills-for-developers-team-quality-release-1",
+    "professional-skills-for-developers-team-quality-release-2",
+    "professional-skills-for-developers-team-quality-release-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/professional-skills-for-developers-team-quality-release"
+}

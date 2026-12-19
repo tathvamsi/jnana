@@ -1,0 +1,92 @@
+{
+  "title": "Build the guessing game",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "You've played a guessing game. Someone picks a number, and you guess until you're right. By the end, you'll build that game in JavaScript. The computer picks a secret number, and you guess until you win. We'll use loops and if statements.",
+      "show": "Open the preview pane. No code is typed yet.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Let's start the clumsy way. I will hard code a secret number and let you guess just once. If you miss, the game is over. That's not much of a game.",
+      "show": "Type this code into index.js:\nconst secret = 7;\nconst guess = 5;\nif (guess === secret) {\n  console.log(\"You got it!\");\n} else {\n  console.log(\"Try again later.\");\n}\nRun it.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "We need the game to keep going while the guess is wrong. That's what a while loop is for. I'll build it in small steps so nothing breaks.",
+      "show": "Replace the code with:\nconst secret = 7;\nlet guess = 1;\nwhile (guess !== secret) {\n  console.log(\"Guessing \" + guess);\n  guess = guess + 1;\n}\nconsole.log(\"Found it: \" + guess);\nRun it.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Now let's make the secret random instead of always seven. Math dot random picks a number, and we turn it into a whole number from one to ten. Every time you run it, the secret can change. Guess what this prints?",
+      "show": "Change the first line to:\nconst secret = Math.floor(Math.random() * 10) + 1;\nRun it.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Right now we only know when we win. Let's tell the player if the guess is too high or too low. That makes it feel like a real game.",
+      "show": "Inside the loop, before guess changes, add:\nif (guess < secret) {\n  console.log(\"Too low.\");\n} else if (guess > secret) {\n  console.log(\"Too high.\");\n}\nRun it.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "A common mistake is forgetting to change guess inside the loop. Then the computer guesses the same wrong number forever. Here is the broken version. I won't run it, because it never stops. I forgot to add one to guess. Let me fix that now.",
+      "show": "Remove the increment line inside the loop so the code would freeze. Do not run it. Then add this line back inside the loop:\nguess = guess + 1;\nRun it.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Now I'll put that line back inside the loop. Watch what happens when we run it.",
+      "show": "Run it.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Let's run the whole thing one more time to make sure it all works.",
+      "show": "Run it.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Your turn. Rebuild the guessing game from those comments. Use secret, guess, while, if, and console dot log. You can do it. pause here",
+      "show": "Clear index.js. Type these comments:\n// Build a number guessing game.\n// 1. Make a secret whole number between 1 and 10.\n// 2. Start a guess at 1.\n// 3. While the guess is not the secret, log the guess.\n// 4. If the guess is too low, say so.\n// 5. If the guess is too high, say so.\n// 6. Add one to the guess each time.\n// 7. When the loop ends, log that the guess was found.",
+      "pauseAfterMs": 1200
+    },
+    {
+      "say": "Here is how I would do it. You built a guessing game with Math dot random, a while loop, if statements, and comparisons. Next lesson is Drill: grade a score. You will practice turning a number into a letter grade.",
+      "show": "Type the solution:\nconst secret = Math.floor(Math.random() * 10) + 1;\nlet guess = 1;\nwhile (guess !== secret) {\n  console.log(\"Guessing \" + guess);\n  if (guess < secret) {\n    console.log(\"Too low.\");\n  } else if (guess > secret) {\n    console.log(\"Too high.\");\n  }\n  guess = guess + 1;\n}\nconsole.log(\"Found it: \" + guess);\nRun it.",
+      "pauseAfterMs": 900
+    }
+  ],
+  "concepts": [
+    "Math.random",
+    "while",
+    "if",
+    "comparison"
+  ],
+  "challengeBeat": 8,
+  "challenge": {
+    "prompt": "Rebuild the guessing game. Use a variable named secret for a whole number from 1 to 10. Use a variable named guess starting at 1. Loop while guess is not equal to secret. Inside the loop, log the guess, then log Too low. if the guess is too low, or Too high. if it is too high. Add one to guess each time. After the loop, log Found it: followed by the guess.",
+    "hint": "Make sure to add one to guess inside the loop, or it will run forever.",
+    "solution": [
+      {
+        "path": "index.js",
+        "content": "const secret = Math.floor(Math.random() * 10) + 1;\nlet guess = 1;\nwhile (guess !== secret) {\n  console.log(\"Guessing \" + guess);\n  if (guess < secret) {\n    console.log(\"Too low.\");\n  } else if (guess > secret) {\n    console.log(\"Too high.\");\n  }\n  guess = guess + 1;\n}\nconsole.log(\"Found it: \" + guess);"
+      }
+    ],
+    "tests": [
+      {
+        "description": "secret is a whole number from 1 to 10",
+        "assert": "typeof secret === 'number' && secret >= 1 && secret <= 10"
+      },
+      {
+        "description": "guess ends up equal to secret",
+        "assert": "guess === secret"
+      },
+      {
+        "description": "logs the winning message",
+        "assert": "logs.includes('Found it: ' + secret)"
+      }
+    ]
+  }
+}

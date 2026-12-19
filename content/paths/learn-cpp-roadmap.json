@@ -1,0 +1,19 @@
+{
+  "id": "learn-cpp-roadmap",
+  "title": "C++: Modern Foundations Roadmap",
+  "tagline": "A zero-to-job-ready roadmap through foundations, advanced projects, and professional practice.",
+  "targetRole": "C++ programming foundations",
+  "level": "beginner",
+  "estimatedHours": 150,
+  "courses": [
+    "learn-cpp"
+  ],
+  "outcomes": [
+    "Build small C++ console apps",
+    "Use strings and standard containers",
+    "Organise code into clear classes and functions",
+    "Deliver a modern C++ application with RAII, a stable interface, CMake, automated tests, and measured design trade-offs.",
+    "Build and present portfolio evidence across beginner, intermediate, and advanced work."
+  ],
+  "prerequisites": []
+}

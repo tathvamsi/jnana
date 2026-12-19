@@ -1,0 +1,23 @@
+{
+  "id": "learn-c-c-algorithms-memory",
+  "title": "Practice: Algorithms and memory tools",
+  "kind": "practice",
+  "summary": "Strengthen algorithm reasoning and debug runtime behavior with compiler, debugger, and sanitizer evidence.",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Strengthen algorithm reasoning and debug runtime behavior with compiler, debugger, and sanitizer evidence.",
+    "Apply Big O, amortized cost, locality to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Debugging lab and algorithm comparison",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit.",
+  "lessons": [
+    "learn-c-c-algorithms-memory-1",
+    "learn-c-c-algorithms-memory-2",
+    "learn-c-c-algorithms-memory-3"
+  ]
+}

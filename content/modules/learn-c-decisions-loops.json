@@ -1,0 +1,23 @@
+{
+  "id": "learn-c-decisions-loops",
+  "title": "Practice: decisions and loops",
+  "kind": "practice",
+  "summary": "Build confidence with conditions, loops, and predictable control flow through short coding challenges.",
+  "lessons": [
+    "learn-c-decisions-loops-1",
+    "learn-c-decisions-loops-2",
+    "learn-c-decisions-loops-3"
+  ],
+  "stage": "beginner",
+  "learningObjectives": [
+    "Build confidence with conditions, loops, and predictable control flow through short coding challenges.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "decisions and loops",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit."
+}

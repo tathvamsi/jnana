@@ -3,6 +3,7 @@
  * Runs scripts/align-words.py (faster-whisper, the engine under WhisperX) on this computer.
  */
 import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
 import path from "node:path";
 
 export interface AlignedWord {
@@ -17,7 +18,16 @@ export type Aligner = (wavFile: string, text: string) => Promise<AlignedWord[]>;
 export const MIN_MATCHED = 0.8;
 
 export function whisperAligner(env: Record<string, string | undefined>, root: string): Aligner {
-  const folder = path.resolve(root, env.KOKORO_DIR || path.join(env.HOME || "", ".local/share/jnana-kokoro"));
+  // "jnana-kokoro" is the pre-rename cache folder, used while it is the one that exists.
+  const share = path.join(env.HOME || "", ".local/share");
+  const legacy = path.join(share, "jnana-kokoro");
+  const folder = path.resolve(
+    root,
+    env.KOKORO_DIR ||
+      (existsSync(path.join(share, "codescrim-kokoro")) || !existsSync(legacy)
+        ? path.join(share, "codescrim-kokoro")
+        : legacy),
+  );
   const python = env.ALIGN_PYTHON || env.KOKORO_PYTHON || path.join(folder, ".venv/bin/python");
   const model = env.ALIGN_MODEL || "base.en";
   const script = path.join(root, "scripts", "align-words.py");

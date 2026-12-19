@@ -14,7 +14,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/lesson/[id]">): Promise<Metadata> {
   const lesson = loadLesson((await params).id);
-  return { title: lesson ? `${lesson.title} · Jnana` : "Jnana" };
+  return { title: lesson ? `${lesson.title} · CodeScrim` : "CodeScrim" };
 }
 
 export default function LessonPage({ params }: PageProps<"/lesson/[id]">) {

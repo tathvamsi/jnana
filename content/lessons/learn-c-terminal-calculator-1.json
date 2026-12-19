@@ -1,0 +1,199 @@
+{
+  "id": "learn-c-terminal-calculator-1",
+  "title": "Your first C program",
+  "topic": "Your first C program",
+  "concepts": [
+    "compiler",
+    "source files",
+    "main function"
+  ],
+  "level": "beginner",
+  "language": "c",
+  "files": [
+    {
+      "path": "main.c",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "You have probably used a calculator on your phone or computer. What if you could build your own calculator that runs right in the terminal?",
+      "actions": [],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-0-c1ef0355.wav",
+        "durationMs": 8077
+      }
+    },
+    {
+      "say": "By the end of this lesson, you will write a tiny C program, save it in a source file, and turn it into a program your computer can run. A source file is just a text file that holds code.",
+      "actions": [],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-1-0d742a23.wav",
+        "durationMs": 11427
+      }
+    },
+    {
+      "say": "Here is the idea. You write code in a source file. A compiler reads that file and translates it into instructions your computer understands. The compiler is the program that does that translation.",
+      "actions": [],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-2-ab8a666d.wav",
+        "durationMs": 12877
+      }
+    },
+    {
+      "say": "Every C program starts running inside a function called main. Think of it as the front door. When you run the program, execution begins at main and follows the lines from top to bottom.",
+      "actions": [],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-3-4136897c.wav",
+        "durationMs": 12003
+      }
+    },
+    {
+      "say": "So the compiler turns your source file into a program, and main tells the program where to begin.",
+      "actions": [],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-4-232644ec.wav",
+        "durationMs": 5517
+      }
+    },
+    {
+      "say": "First, we tell the compiler we want to use standard input and output. This line brings in the standard io header, which gives us tools to print text.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "First",
+          "file": "main.c",
+          "text": "#include <stdio.h>\n\n"
+        }
+      ],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-5-9a7aa1db.wav",
+        "durationMs": 9635
+      }
+    },
+    {
+      "say": "Next, we open the main function. This is where the program starts. The int before main means this function will hand back a whole number when it finishes.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "Next",
+          "file": "main.c",
+          "text": "int main(void) {\n"
+        }
+      ],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-6-0c81764b.wav",
+        "durationMs": 9485
+      }
+    },
+    {
+      "say": "Now we print a greeting. The printf function sends text to the terminal. The backslash n at the end moves to a new line.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "Now",
+          "file": "main.c",
+          "text": "    printf(\"Hello from your first C program\\n\");\n"
+        }
+      ],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-7-363811c9.wav",
+        "durationMs": 7565
+      }
+    },
+    {
+      "say": "Finally, we return zero. That tells the computer the program finished successfully.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "Finally",
+          "file": "main.c",
+          "text": "    return 0;\n"
+        }
+      ],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-8-14f82109.wav",
+        "durationMs": 5197
+      }
+    },
+    {
+      "say": "And we close the main function with a curly brace.",
+      "actions": [
+        {
+          "do": "type",
+          "at": "And",
+          "file": "main.c",
+          "text": "}\n"
+        }
+      ],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-9-91ad224b.wav",
+        "durationMs": 2829
+      }
+    },
+    {
+      "say": "Let's trace what happens. The compiler reads main dot c. It sees the include, finds main, runs the printf line, then hits return zero. On your screen, you would see Hello from your first C program, followed by a new line.",
+      "actions": [],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-10-b6917935.wav",
+        "durationMs": 14605
+      }
+    },
+    {
+      "say": "What if we forget the return line? In C, main can end without an explicit return, and the compiler assumes zero. But it is good practice to be explicit, especially as we add error handling later.",
+      "actions": [],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-11-17e8117b.wav",
+        "durationMs": 13197
+      }
+    },
+    {
+      "say": "A common mistake is forgetting the semicolon after printf. The compiler would stop and point to that line. C does not guess what you meant, so every detail must be exact.",
+      "actions": [],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-12-3e3adbd4.wav",
+        "durationMs": 10765
+      }
+    },
+    {
+      "say": "Now it is your turn. Pause the lesson and open main dot c. Change the greeting to your own name, save the file, and try compiling it in your terminal. See what happens if you remove a semicolon on purpose, then put it back.",
+      "actions": [],
+      "pauseAfterMs": 1200,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-13-da6598b5.wav",
+        "durationMs": 14520
+      }
+    },
+    {
+      "say": "You now know three things. A source file holds your C code. The compiler turns that file into a runnable program. And every program begins inside the main function.",
+      "actions": [],
+      "pauseAfterMs": 1000,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-14-887dae79.wav",
+        "durationMs": 10893
+      }
+    },
+    {
+      "say": "Next lesson is Values and formatted input. It will show you how to store numbers and read text from the person running your calculator.",
+      "actions": [],
+      "pauseAfterMs": 800,
+      "audio": {
+        "src": "audio/learn-c-terminal-calculator-1/beat-15-16ce5b8e.wav",
+        "durationMs": 8483
+      }
+    }
+  ]
+}

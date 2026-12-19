@@ -110,7 +110,7 @@ export function library(plans: Plan[], journey: Journey): Record<LibraryTab, Pla
 }
 
 type Backend = Pick<Storage, "getItem" | "setItem">;
-export const journeyKey = "jnana:journey";
+export const journeyKey = "codescrim:journey";
 
 /** A store React can subscribe to. `load` returns the same object until something changes. */
 export function createJourneyStore(storage: () => Backend) {

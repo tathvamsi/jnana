@@ -1,20 +1,43 @@
 /** The curriculum as the Studio and the course page use it: lessons in order, with briefs. */
-import type { Curriculum, Module } from "./schema";
+import type { Curriculum, CurriculumLanguage, LessonMeta, Module } from "./schema";
+import type { LessonScript } from "../lesson/script";
 
 export interface PlannedLesson {
   id: string;
   title: string;
   level: "beginner" | "intermediate" | "advanced";
-  language: "javascript" | "html" | "css";
+  language: CurriculumLanguage;
   summary: string;
   durationSec: number;
+  teachingPlan?: LessonMeta["teachingPlan"];
+  videoPlan?: LessonMeta["videoPlan"];
+}
+
+/** Languages that can be shown in the scrim editor. Non-web languages use narrated, non-executable walkthroughs. */
+const SCRIM_LANGUAGES: ReadonlySet<string> = new Set(["javascript", "html", "css", "c", "cpp", "java", "python"]);
+export function isScrimLanguage(language: CurriculumLanguage): language is LessonScript["language"] {
+  return SCRIM_LANGUAGES.has(language);
 }
 
 export interface Plan {
   id: string;
   title: string;
   description: string;
-  modules: { id: string; title: string; kind: Module["kind"]; summary?: string; lessons: PlannedLesson[] }[];
+  progression?: string;
+  jobReadyMilestone?: string;
+  modules: {
+    id: string;
+    title: string;
+    kind: Module["kind"];
+    summary: string;
+    stage?: Module["stage"];
+    learningObjectives?: Module["learningObjectives"];
+    prerequisites?: Module["prerequisites"];
+    portfolioArtifact?: Module["portfolioArtifact"];
+    assessment?: Module["assessment"];
+    commonMistake?: Module["commonMistake"];
+    lessons: PlannedLesson[];
+  }[];
 }
 
 export function planOf(data: Curriculum, courseId: string): Plan | null {
@@ -25,6 +48,8 @@ export function planOf(data: Curriculum, courseId: string): Plan | null {
     id: course.id,
     title: course.title,
     description: course.whoItsFor,
+    progression: course.progression,
+    jobReadyMilestone: course.jobReadyMilestone,
     modules: course.modules.flatMap((id) => {
       const found = data.modules.find((m) => m.id === id);
       if (!found) return [];
@@ -34,10 +59,16 @@ export function planOf(data: Curriculum, courseId: string): Plan | null {
           title: found.title,
           kind: found.kind,
           summary: found.summary,
+          stage: found.stage,
+          learningObjectives: found.learningObjectives,
+          prerequisites: found.prerequisites,
+          portfolioArtifact: found.portfolioArtifact,
+          assessment: found.assessment,
+          commonMistake: found.commonMistake,
           lessons: found.lessons.flatMap((lessonId) => {
             const l = lessons.get(lessonId);
             return l
-              ? [{ id: l.id, title: l.title, level: course.level, language: l.language, summary: `Teaches: ${l.concepts.join(", ")}.`, durationSec: l.durationSec }]
+              ? [{ id: l.id, title: l.title, level: l.level ?? course.level, language: l.language, summary: `Teaches: ${l.concepts.join(", ")}.`, durationSec: l.durationSec, teachingPlan: l.teachingPlan, videoPlan: l.videoPlan }]
               : [];
           }),
         },
@@ -70,20 +101,34 @@ export function briefFor(plan: Plan, lessonId: string) {
   const next = all[index + 1];
   const before = all.slice(0, index).map((l) => l.title);
   const finishes = section.kind === "project" && position === section.lessons.length - 1;
+  const executable = ["javascript", "html", "css"].includes(lesson.language);
+  const videoPrompt = lesson.videoPlan?.length
+    ? `Lesson-specific video creation prompt (${lesson.durationSec}s): Follow this storyboard in order: ${lesson.videoPlan.map((beat) => `${beat.startSec}-${beat.endSec}s ${beat.section}: show ${beat.visual}; narration should ${beat.narrationGoal}; learner action: ${beat.learnerAction}`).join(" | ")}${executable ? "" : " Use a matching source file and treat learner actions as pause-and-try moments; do not add run actions or auto-checked challenges."}`
+    : `Lesson-specific video creation prompt (${lesson.durationSec}s): Open with a concrete question about ${lesson.title}. Explain ${lesson.teachingPlan?.objective ?? lesson.summary} in short, spoken teaching beats. Demonstrate ${lesson.teachingPlan?.workedExample ?? lesson.summary} in the editor, pausing so the learner can predict the result. Guide the learner through ${lesson.teachingPlan?.guidedPractice ?? "one small code change"}. ${executable ? `Include a challenge based on ${lesson.teachingPlan?.successCriteria.join("; ") ?? lesson.summary}.` : "End with a pause-and-try task based on the lesson objectives; do not include a run action or auto-checked challenge."} Close by recapping the idea and checking for ${lesson.teachingPlan?.commonMistake ?? "the most likely misunderstanding"}. Keep narration conversational and make every spoken instruction match a visible editor or preview change.`;
 
   const lines = [
     `This is lesson ${index + 1} of ${all.length} in the course "${plan.title}", in the module "${section.title}".`,
     KIND_NOTE[section.kind],
+    `Module plan (${section.title}): ${section.summary}`,
+    section.learningObjectives?.length ? `Module outcomes: ${section.learningObjectives.join("; ")}` : "",
+    section.prerequisites?.length ? `Prerequisites: ${section.prerequisites.join("; ")}` : "",
+    section.portfolioArtifact ? `Portfolio artifact: ${section.portfolioArtifact}` : "",
+    section.assessment ? `Assessment: ${section.assessment}` : "",
+    section.commonMistake ? `Avoid this common mistake: ${section.commonMistake}` : "",
     finishes
       ? `It is the last lesson of the module: the learner finishes the working mini-project "${section.title.replace(/^Project: /, "")}" here, using what the module taught.`
       : "",
     lesson.summary,
+    lesson.teachingPlan
+      ? `Teaching objective: ${lesson.teachingPlan.objective}\nPrior knowledge: ${lesson.teachingPlan.priorKnowledge.join("; ")}\nWorked example: ${lesson.teachingPlan.workedExample}\nGuided practice: ${lesson.teachingPlan.guidedPractice}\nCommon mistake: ${lesson.teachingPlan.commonMistake}\nSuccess criteria: ${lesson.teachingPlan.successCriteria.join("; ")}`
+      : "",
+    videoPrompt,
     before.length
       ? `Learners have already seen: ${before.slice(-6).join(", ")}. Use only what they know, and do not re-teach it.`
       : "This is the first lesson. Learners know nothing yet.",
     next
-      ? `After the challenge, close by recalling what they learned, then say the next lesson is "${next.title}" and what it will let them do.`
-      : "This is the last lesson. After the challenge, recall what they learned and say what they can build now.",
+      ? `${executable ? "After the challenge" : "After the pause-and-try task"}, close by recalling what they learned, then say the next lesson is "${next.title}" and what it will let them do.`
+      : `This is the last lesson. After ${executable ? "the challenge" : "the pause-and-try task"}, recall what they learned and say what they can build now.`,
   ].filter(Boolean);
   return { topic: lesson.title, level: lesson.level, language: lesson.language, brief: lines.join("\n") };
 }

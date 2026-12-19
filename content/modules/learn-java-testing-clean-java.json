@@ -1,0 +1,23 @@
+{
+  "id": "learn-java-testing-clean-java",
+  "title": "Practice: testing and clean Java",
+  "kind": "practice",
+  "summary": "Use unit-test thinking, readable naming, and error messages to improve a small program.",
+  "lessons": [
+    "learn-java-testing-clean-java-1",
+    "learn-java-testing-clean-java-2",
+    "learn-java-testing-clean-java-3"
+  ],
+  "stage": "advanced",
+  "learningObjectives": [
+    "Use unit-test thinking, readable naming, and error messages to improve a small program.",
+    "Apply arrange act assert, unit tests, assertions to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "testing and clean Java",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals."
+}

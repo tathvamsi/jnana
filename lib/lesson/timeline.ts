@@ -45,6 +45,8 @@ export type TimelineEvent = { atMs: number } & (
 
 export interface Timeline {
   lessonId: string;
+  /** Source language; non-web code walkthroughs cannot be run in the browser. */
+  language?: import("./script").LessonScript["language"];
   durationMs: number;
   /** The files at time 0. The first one is open. */
   files: LessonFile[];

@@ -19,6 +19,8 @@ export default async function CourseDetailPage({ params }: PageProps<"/course/[i
           title: course.title,
           tech: course.tech,
           level: course.level,
+          progression: course.progression,
+          jobReadyMilestone: course.jobReadyMilestone,
           hours: course.estimatedHours,
           whoItsFor: course.whoItsFor,
           build: course.whatYoullBuild,

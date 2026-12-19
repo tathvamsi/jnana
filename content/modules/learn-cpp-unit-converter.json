@@ -1,0 +1,24 @@
+{
+  "id": "learn-cpp-unit-converter",
+  "title": "Project: Unit converter",
+  "kind": "project",
+  "summary": "Start with a small console app that converts common measurements and reports clean results.",
+  "lessons": [
+    "learn-cpp-unit-converter-1",
+    "learn-cpp-unit-converter-2",
+    "learn-cpp-unit-converter-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-cpp-unit-converter",
+  "stage": "beginner",
+  "learningObjectives": [
+    "Start with a small console app that converts common measurements and reports clean results.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "Unit converter",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics."
+}

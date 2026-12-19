@@ -1,0 +1,23 @@
+{
+  "id": "learn-java-control-flow-methods",
+  "title": "Practice: control flow and methods",
+  "kind": "practice",
+  "summary": "Practice branches, loops, and decomposing small problems into methods.",
+  "lessons": [
+    "learn-java-control-flow-methods-1",
+    "learn-java-control-flow-methods-2",
+    "learn-java-control-flow-methods-3"
+  ],
+  "stage": "beginner",
+  "learningObjectives": [
+    "Practice branches, loops, and decomposing small problems into methods.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "control flow and methods",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals."
+}

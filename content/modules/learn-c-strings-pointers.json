@@ -1,0 +1,23 @@
+{
+  "id": "learn-c-strings-pointers",
+  "title": "Practice: strings and pointers",
+  "kind": "practice",
+  "summary": "Learn how C represents character data and how pointers refer to values, with small memory-safe drills.",
+  "lessons": [
+    "learn-c-strings-pointers-1",
+    "learn-c-strings-pointers-2",
+    "learn-c-strings-pointers-3"
+  ],
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Learn how C represents character data and how pointers refer to values, with small memory-safe drills.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "strings and pointers",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit."
+}

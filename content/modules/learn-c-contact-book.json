@@ -1,0 +1,24 @@
+{
+  "id": "learn-c-contact-book",
+  "title": "Project: Contact book",
+  "kind": "project",
+  "summary": "Model contacts with structs and save a small contact list to a text file.",
+  "lessons": [
+    "learn-c-contact-book-1",
+    "learn-c-contact-book-2",
+    "learn-c-contact-book-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-c-contact-book",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Model contacts with structs and save a small contact list to a text file.",
+    "Apply struct, fields, typedef to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Contact book",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit."
+}

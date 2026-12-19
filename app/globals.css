@@ -1,7 +1,7 @@
-/* Astryx, then the Nila theme. Nothing else: components style themselves from theme tokens. */
+/* Astryx primitives, then the Signal theme. Components read shared semantic tokens. */
 @import "@astryxdesign/core/reset.css";
 @import "@astryxdesign/core/astryx.css";
-@import "../themes/nila.css";
+@import "../themes/signal.css";
 
 body {
   background: var(--color-background-body);

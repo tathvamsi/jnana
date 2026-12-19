@@ -1,0 +1,43 @@
+{
+  "id": "learn-c",
+  "title": "Learn C: Foundations to Systems",
+  "tech": "C",
+  "level": "beginner",
+  "estimatedHours": 120,
+  "whoItsFor": "New programmers who want to understand how programs work close to the machine, with no prior C experience.",
+  "whatYoullBuild": [
+    "A command-line calculator",
+    "A student gradebook",
+    "A file-backed contact book",
+    "Tested data-structure library",
+    "CLI log analyzer with tests, CI, sample data, and release notes"
+  ],
+  "learningObjectives": [
+    "Compile and run small C programs",
+    "Use control flow, functions, arrays, and strings",
+    "Understand pointers, structs, and file I/O",
+    "Debug memory and input problems safely",
+    "Progress through beginner, intermediate, advanced, and job-ready stages",
+    "Build portfolio artifacts and explain decisions with tests and evidence"
+  ],
+  "prerequisites": [],
+  "modules": [
+    "learn-c-terminal-calculator",
+    "learn-c-decisions-loops",
+    "learn-c-student-gradebook",
+    "learn-c-strings-pointers",
+    "learn-c-contact-book",
+    "learn-c-debugging-build-habits",
+    "learn-c-c-data-structures",
+    "learn-c-c-algorithms-memory",
+    "learn-c-c-log-analyzer",
+    "learn-c-c-interview-portfolio"
+  ],
+  "tags": [
+    "new"
+  ],
+  "lastReviewed": "2026-12-19",
+  "techVersion": "Core C curriculum",
+  "progression": "Zero to advanced · job-ready",
+  "jobReadyMilestone": "Deliver a documented C utility with safe memory handling, automated tests, reproducible builds, and a clear portfolio walkthrough."
+}

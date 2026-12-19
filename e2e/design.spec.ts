@@ -2,14 +2,14 @@ import { expect, test } from "@playwright/test";
 
 test.use({ viewport: { width: 1280, height: 900 } });
 
-test("the Nila showcase uses the Nila theme: dark by default, mint accent", async ({ page }) => {
+test("the Signal showcase uses the Signal theme: dark by default, citron accent", async ({ page }) => {
   await page.goto("/design");
-  await expect(page.getByRole("heading", { level: 1, name: "Nila" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "Signal" })).toBeVisible();
   const read = (name: string) => page.evaluate((n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim(), name);
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
-  expect((await read("--color-accent")).toLowerCase()).toBe("#34d399");
-  expect((await read("--color-background-body")).toLowerCase()).toBe("#0b0d10");
-  expect(await page.getByRole("heading", { level: 1 }).evaluate((el) => getComputedStyle(el).fontFamily)).toContain("Geist");
+  expect((await read("--color-accent")).toLowerCase()).toBe("#d7f36a");
+  expect((await read("--color-background-body")).toLowerCase()).toBe("#101820");
+  expect(await page.getByRole("heading", { level: 1 }).evaluate((el) => getComputedStyle(el).fontFamily)).toContain("Manrope");
 });
 
 test("the switcher offers light, dark and system, and remembers the choice", async ({ page }) => {
@@ -17,14 +17,14 @@ test("the switcher offers light, dark and system, and remembers the choice", asy
   const group = page.getByRole("radiogroup", { name: "Colour theme" });
   await group.getByRole("radio", { name: "Light" }).check({ force: true });
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
-  expect(await page.evaluate(() => localStorage.getItem("jnana-theme"))).toBe("light");
-  await expect.poll(() => page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--color-background-body").trim().toLowerCase())).toBe("#f7f8fa");
+  expect(await page.evaluate(() => localStorage.getItem("codescrim-theme"))).toBe("light");
+  await expect.poll(() => page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--color-background-body").trim().toLowerCase())).toBe("#f3f7f9");
   await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 
   await page.emulateMedia({ colorScheme: "dark" });
   await group.getByRole("radio", { name: "System" }).check({ force: true });
-  expect(await page.evaluate(() => localStorage.getItem("jnana-theme"))).toBe("system");
+  expect(await page.evaluate(() => localStorage.getItem("codescrim-theme"))).toBe("system");
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
 });
 
@@ -44,7 +44,7 @@ test("buttons, tabs, dialog, toast and menu all work", async ({ page }) => {
 
 for (const theme of ["dark", "light"] as const) {
   test(`showcase screenshot, ${theme}`, async ({ page }) => {
-    await page.addInitScript((t) => localStorage.setItem("jnana-theme", t), theme);
+    await page.addInitScript((t) => localStorage.setItem("codescrim-theme", t), theme);
     await page.goto("/design");
     await page.evaluate(() => document.fonts.ready);
     await expect(page).toHaveScreenshot(`design-${theme}.png`, { fullPage: true, animations: "disabled", maxDiffPixelRatio: 0.01 });

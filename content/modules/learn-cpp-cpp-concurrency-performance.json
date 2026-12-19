@@ -1,0 +1,23 @@
+{
+  "id": "learn-cpp-cpp-concurrency-performance",
+  "title": "Practice: C++ concurrency and performance",
+  "kind": "practice",
+  "summary": "Measure realistic workloads, reason about synchronization, and test thread-safe behavior.",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Measure realistic workloads, reason about synchronization, and test thread-safe behavior.",
+    "Apply thread, mutex, future to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Benchmark note and concurrency review checklist",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics.",
+  "lessons": [
+    "learn-cpp-cpp-concurrency-performance-1",
+    "learn-cpp-cpp-concurrency-performance-2",
+    "learn-cpp-cpp-concurrency-performance-3"
+  ]
+}

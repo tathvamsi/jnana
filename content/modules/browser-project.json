@@ -3,7 +3,7 @@
   "title": "Project: a to-do list",
   "kind": "project",
   "summary": "Make a to-do list that remembers your tasks.",
-  "projectDemoUrl": "https://jnana.example/demos/todo-list",
+  "projectDemoUrl": "https://codescrim.example/demos/todo-list",
   "lessons": [
     "js-dom-select",
     "js-dom-change",

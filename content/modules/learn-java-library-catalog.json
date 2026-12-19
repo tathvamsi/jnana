@@ -1,0 +1,24 @@
+{
+  "id": "learn-java-library-catalog",
+  "title": "Project: Library catalog",
+  "kind": "project",
+  "summary": "Represent books and members, then search and update a small in-memory catalog.",
+  "lessons": [
+    "learn-java-library-catalog-1",
+    "learn-java-library-catalog-2",
+    "learn-java-library-catalog-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-java-library-catalog",
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Represent books and members, then search and update a small in-memory catalog.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "Library catalog",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals."
+}

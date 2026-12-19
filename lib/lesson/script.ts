@@ -94,7 +94,8 @@ export const beatSchema = z.strictObject({
   say: prose,
   actions: z.array(actionSchema).default([]),
   /** Silence after the beat, before the next one. */
-  pauseAfterMs: z.int().min(0).max(8000).default(500),
+  // Accept older lesson files; compile() clamps their transition silence.
+  pauseAfterMs: z.int().min(0).max(8000).default(180),
   audio: beatAudioSchema.optional(),
 });
 
@@ -107,7 +108,7 @@ export const lessonScriptSchema = z
     concepts: z.array(prose).optional(),
     level: z.enum(["beginner", "intermediate", "advanced"]),
     /** Programming language of the lesson. */
-    language: z.enum(["javascript", "html", "css"]),
+    language: z.enum(["javascript", "html", "css", "c", "cpp", "java", "python"]),
     /** Every file the lesson uses. The first one is open at the start. */
     files: z.array(fileSchema).min(1),
     beats: z.array(beatSchema).min(1),

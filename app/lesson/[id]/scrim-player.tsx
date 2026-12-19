@@ -10,10 +10,10 @@ import {
   useSyncExternalStore,
 } from "react";
 import Link from "next/link";
-import { JnanaLogo } from "@/components/brand/jnana-logo";
+import { CodeScrimLogo } from "@/components/brand/codescrim-logo";
 import { Badge } from "@astryxdesign/core/Badge";
 import { useToast } from "@astryxdesign/core/Toast";
-import { XPBadge } from "@/components/jnana/xp-badge";
+import { XPBadge } from "@/components/codescrim/xp-badge";
 import { ThemeButton } from "@/components/theme-switcher";
 import type { LessonContext } from "@/lib/curriculum/plan";
 import type { Files } from "@/lib/lesson/edits";
@@ -50,7 +50,7 @@ const copies = createCopyStore(() => window.localStorage);
 const progress = createProgressStore(() => window.localStorage);
 const motion = createStore(
   () => window.localStorage,
-  () => "jnana:reduce-motion",
+  () => "codescrim:reduce-motion",
   (value): value is boolean => typeof value === "boolean",
 );
 
@@ -67,6 +67,7 @@ interface Props {
 
 export function ScrimPlayer({ title, starterFiles, timeline, context = null }: Props) {
   const { lessonId, durationMs, events } = timeline;
+  const runnable = timeline.language === undefined || ["javascript", "html", "css"].includes(timeline.language);
   const challenges = useMemo(() => events.filter((e) => e.type === "challenge-start"), [events]);
   const [clock] = useState(
     () => new PlaybackClock(durationMs, timeline.audio, challenges.map((c) => c.atMs)),
@@ -273,7 +274,8 @@ export function ScrimPlayer({ title, starterFiles, timeline, context = null }: P
     if (event.key === "Enter" && ctrlOrMeta) {
       if (playing) return;
       take();
-      return run();
+      if (runnable) return run();
+      return;
     }
     if (isSaveKey({ key: event.key, ctrlOrMeta, alt: event.altKey, shift: event.shiftKey })) {
       take();
@@ -327,9 +329,9 @@ export function ScrimPlayer({ title, starterFiles, timeline, context = null }: P
       <audio ref={audioRef} preload="auto" muted={muted} />
 
       <header className="pl-top">
-        <Link className="pl-logo" href="/" aria-label="Back to Jnana home">
-          <span className="pl-logo-full" aria-hidden="true"><JnanaLogo /></span>
-          <span className="pl-logo-compact" aria-hidden="true"><JnanaLogo compact /></span>
+        <Link className="pl-logo" href="/" aria-label="Back to CodeScrim home">
+          <span className="pl-logo-full" aria-hidden="true"><CodeScrimLogo /></span>
+          <span className="pl-logo-compact" aria-hidden="true"><CodeScrimLogo compact /></span>
         </Link>
         <nav className="pl-crumbs" aria-label="Breadcrumb">
           <ol>
@@ -481,9 +483,11 @@ export function ScrimPlayer({ title, starterFiles, timeline, context = null }: P
             )}
           </div>
           <OutputDock
+            lessonId={lessonId}
             document={myRun?.document ?? teacherRun}
             runKey={myRun ? `mine-${myRun.id}` : `teacher-${lastRunMs ?? "none"}`}
             hasPreview={hasPreview(files.keys())}
+            runnable={runnable}
             playing={playing}
             onRun={run}
             cue={cue}
@@ -507,7 +511,7 @@ export function ScrimPlayer({ title, starterFiles, timeline, context = null }: P
 
         {!splashGone && timeMs === 0 && !playing && (
           <Splash
-            course={context?.course.title ?? "Jnana"}
+            course={context?.course.title ?? "CodeScrim"}
             title={title}
             index={context?.index}
             total={context?.total}

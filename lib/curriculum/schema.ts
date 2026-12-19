@@ -11,6 +11,8 @@ export const TYPICAL_LESSON_SEC = { min: 2 * 60, max: 4 * 60 } as const;
 
 export const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "use lowercase letters, numbers and hyphens");
 export const level = z.enum(["beginner", "intermediate", "advanced"]);
+export const curriculumLanguage = z.enum(["javascript", "html", "css", "c", "cpp", "java", "python", "professional"]);
+export type CurriculumLanguage = z.infer<typeof curriculumLanguage>;
 
 /** A real calendar date, YYYY-MM-DD. */
 const isoDate = z
@@ -31,7 +33,25 @@ export const lessonMetaSchema = z.object({
   hasChallenge: z.boolean(),
   xp: z.number().int().nonnegative(),
   /** What the scrim is written in. */
-  language: z.enum(["javascript", "html", "css"]).default("javascript"),
+  language: curriculumLanguage.default("javascript"),
+  /** Difficulty of this lesson within a course that may span several levels. */
+  level: level.optional(),
+  teachingPlan: z.object({
+    objective: z.string().min(1),
+    priorKnowledge: z.array(z.string().min(1)),
+    workedExample: z.string().min(1),
+    guidedPractice: z.string().min(1),
+    commonMistake: z.string().min(1),
+    successCriteria: z.array(z.string().min(1)).min(1),
+  }).optional(),
+  videoPlan: z.array(z.object({
+    startSec: z.number().int().nonnegative(),
+    endSec: z.number().int().positive(),
+    section: z.enum(["hook", "concept", "code-along", "inspect", "challenge", "recap"]),
+    visual: z.string().min(1),
+    narrationGoal: z.string().min(1),
+    learnerAction: z.string().min(1),
+  })).min(5).optional(),
   /** True for the lesson that finishes a project module's mini-project. */
   isMiniProject: z.boolean().default(false),
 });
@@ -42,6 +62,12 @@ export const moduleSchema = z
     title: z.string().min(1),
     kind: z.enum(["project", "practice"]),
     summary: z.string().min(1),
+    stage: z.enum(["beginner", "intermediate", "advanced", "job-ready"]).optional(),
+    learningObjectives: z.array(z.string().min(1)).min(1).optional(),
+    prerequisites: z.array(z.string().min(1)).optional(),
+    portfolioArtifact: z.string().min(1).optional(),
+    assessment: z.string().min(1).optional(),
+    commonMistake: z.string().min(1).optional(),
     projectDemoUrl: z.url().optional(),
     /** Lesson ids, in the order they are taught. */
     lessons: z.array(slug).min(1),
@@ -61,6 +87,8 @@ export const courseSchema = z.object({
   /** The language or technology taught. */
   tech: z.string().min(1),
   level,
+  progression: z.string().min(1).optional(),
+  jobReadyMilestone: z.string().min(1).optional(),
   estimatedHours: z.number().positive(),
   whoItsFor: z.string().min(1),
   whatYoullBuild: z.array(z.string().min(1)).min(1),

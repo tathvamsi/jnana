@@ -1,0 +1,97 @@
+{
+  "title": "For loops",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "You're building the guessing game. The computer needs to try numbers one after another. You could write the same line over and over, but there's a better way. It's much neater. By the end, you'll make the computer repeat itself with a loop.",
+      "show": "No code yet.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Here's the clumsy way. We write one console dot log for each guess. One, two, three... it gets old fast.",
+      "show": "Type these three lines:\nconsole.log(1);\nconsole.log(2);\nconsole.log(3);\nDo not run yet.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "A for loop starts at one. It keeps going while under six. It counts up by one each time. Guess what this prints.",
+      "show": "Replace the code with this loop:\nfor (let i = 1; i <= 5; i++) {\n  console.log(i);\n}\nDo not run yet.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "Let's see. One, two, three, four, five. Just what we expected. The loop did the work for us.",
+      "show": "Run the code.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Now let's stop early. We only want numbers up to three. When we hit three, we break out. Guess what prints now.",
+      "show": "Replace the loop body with this:\nfor (let i = 1; i <= 5; i++) {\n  if (i === 3) {\n    break;\n  }\n  console.log(i);\n}\nDo not run yet.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "Run it. One, two, three, then it stops. Break works exactly as we wanted.",
+      "show": "Run the code.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Now let's skip numbers. If i is four, continue skips printing it. Guess what prints now.",
+      "show": "Replace the loop body with this:\nfor (let i = 1; i <= 5; i++) {\n  if (i === 4) {\n    continue;\n  }\n  console.log(i);\n}\nDo not run yet.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "Run it. One, two, three, five. Four is gone. Continue did its job.",
+      "show": "Run the code.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "A common mistake is putting break before the log line. Then three never prints at all. Let's fix it by logging first, then breaking.",
+      "show": "Reorder the lines so console dot log comes before the break:\nfor (let i = 1; i <= 5; i++) {\n  console.log(i);\n  if (i === 3) {\n    break;\n  }\n}\nRun the code.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Your turn. Write a for loop. Use a variable named turn. Count from 1 to 5. If turn is 2, continue. Console dot log turn. Break when turn is 3. Clear the file and type these comments first. pause here",
+      "show": "Clear the file. Type these comments:\n// Write a for loop.\n// Use a variable named turn.\n// Count from 1 to 5.\n// If turn is 2, continue.\n// Console dot log turn.\n// Break when turn is 3.\nPause here.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Here's how I'd do it.",
+      "show": "Replace the comments with this solution:\nfor (let turn = 1; turn <= 5; turn++) {\n  if (turn === 2) {\n    continue;\n  }\n  console.log(turn);\n  if (turn === 3) {\n    break;\n  }\n}",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "You learned for loops, break, and continue. The computer can repeat work and stop or skip when it needs to. Next lesson is While and do-while loops. That lets you repeat until something changes.",
+      "show": "No code change.",
+      "pauseAfterMs": 600
+    }
+  ],
+  "concepts": [
+    "for loops",
+    "break",
+    "continue"
+  ],
+  "challengeBeat": 9,
+  "challenge": {
+    "prompt": "Write a for loop. Use a variable named turn. Count from 1 to 5. If turn is 2, continue. Console dot log turn. Break when turn is 3.",
+    "hint": "Put the continue check before the console dot log, and the break check after it.",
+    "solution": [
+      {
+        "path": "index.js",
+        "content": "for (let turn = 1; turn <= 5; turn++) {\n  if (turn === 2) {\n    continue;\n  }\n  console.log(turn);\n  if (turn === 3) {\n    break;\n  }\n}"
+      }
+    ],
+    "tests": [
+      {
+        "description": "prints one and three only",
+        "assert": "logs.join(',') === '1,3'"
+      },
+      {
+        "description": "has exactly two logs",
+        "assert": "logs.length === 2"
+      }
+    ]
+  }
+}

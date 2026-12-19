@@ -17,7 +17,7 @@ export function UserMenu() {
       alignment="end"
       menuWidth={220}
       renderTrigger={(props) => (
-        <button type="button" {...props} className={styles.avatarButton} aria-label="Account menu">
+        <button type="button" {...props} className={styles.avatarButton} aria-label="Account menu" title="Account menu">
           <Avatar name="Guest learner" size="sm" tooltip={false} />
         </button>
       )}

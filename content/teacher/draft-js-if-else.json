@@ -1,0 +1,142 @@
+{
+  "title": "If and else",
+  "files": [
+    {
+      "path": "index.js",
+      "content": "// your code here"
+    }
+  ],
+  "beats": [
+    {
+      "say": "Imagine you are building a guessing game. The computer picks a number. You type a guess. The game needs to say if your guess is too high, too low, or exactly right. Right now it just prints the same message every time. Let's fix that.",
+      "show": "Open the preview. No code yet.",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "Here is the clumsy way. Three separate ifs.",
+      "show": "Replace index.js with this code, then run it:\nlet secret = 7;\nlet guess = 5;\n\nif (guess > secret) {\n  console.log('Too high');\n}\nif (guess < secret) {\n  console.log('Too low');\n}\nif (guess === secret) {\n  console.log('You got it');\n}",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "It works, but the computer checks every condition even after it finds a match. Wordy.",
+      "show": "Point at the three ifs. No code change.",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "Let's start with just one if and one else.",
+      "show": "Replace index.js with this version, then run it:\nlet secret = 7;\nlet guess = 5;\n\nif (guess > secret) {\n  console.log('Too high');\n} else {\n  console.log('Not too high');\n}",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Now add an else if for the low guess.",
+      "show": "Insert an else if between the if and the else, then run it:\nlet secret = 7;\nlet guess = 5;\n\nif (guess > secret) {\n  console.log('Too high');\n} else if (guess < secret) {\n  console.log('Too low');\n} else {\n  console.log('Not too high');\n}",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Change the final message so it says you got it.",
+      "show": "Change the else log to console.log('You got it'), then run it.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Guess what this prints with guess set to five.",
+      "show": "Run it.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "There it is. Too low. Now change guess to seven. What do you expect?",
+      "show": "Change let guess = 5; to let guess = 7;. Then run it.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Only the else ran. Exactly one message. Now set guess to nine. Guess the output.",
+      "show": "Change let guess = 7; to let guess = 9;. Then run it.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Too high. The first branch won.",
+      "show": "No code change.",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "JavaScript also has truthy and falsy values. A number is truthy unless it is zero.",
+      "show": "Add this block after the others, then run it:\nif (guess) {\n  console.log('truthy');\n}",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Zero is falsy, so this block is skipped.",
+      "show": "Add this block below it, then run it:\nif (0) {\n  console.log('this will not print');\n}",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "A common mistake is putting a condition on else. Else has no condition. Another mistake is using one equals sign inside an if. That assigns instead of compares. Use triple equals.",
+      "show": "Point at the else line. No code change.",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "Now change secret to three. What happens with guess five?",
+      "show": "Change let secret = 7; to let secret = 3;. Then run it.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Change guess to three. What happens?",
+      "show": "Change let guess = 9; to let guess = 3;. Then run it.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Let's remove those extra truthy lines so we are back to the guessing game.",
+      "show": "Delete the two added if blocks. Then run it.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Here is the clean version one more time.",
+      "show": "No code change.",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "Your turn. Write a program that checks a score. If score is greater than ten, log Win. Else if score is exactly ten, log Tie. Otherwise log Lose. Use the name score. Pause here.",
+      "show": "Clear index.js. Type these comments:\n// set score to any number\n// if score is greater than ten, log Win\n// else if score is exactly ten, log Tie\n// otherwise, log Lose",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Here is how I would do it. I set score to twelve. Then if score is greater than ten, log Win. Else if score is exactly ten, log Tie. Else log Lose.",
+      "show": "Type this code, then run it:\nlet score = 12;\n\nif (score > 10) {\n  console.log('Win');\n} else if (score === 10) {\n  console.log('Tie');\n} else {\n  console.log('Lose');\n}",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "You learned if, else if, and how truthy and falsy values decide which block runs. Next lesson is Switch and the ternary operator, which lets you pick between values in even shorter code.",
+      "show": "Nothing to type.",
+      "pauseAfterMs": 500
+    }
+  ],
+  "concepts": [
+    "if",
+    "else if",
+    "truthy",
+    "falsy"
+  ],
+  "challengeBeat": 17,
+  "challenge": {
+    "prompt": "Write a program that checks a score. Use a variable named score set to any number. If score is greater than ten, log the text Win. Else if score is exactly ten, log Tie. Else log Lose.",
+    "hint": "Start with if, then add else if, then finish with else.",
+    "solution": [
+      {
+        "path": "index.js",
+        "content": "let score = 12;\n\nif (score > 10) {\n  console.log('Win');\n} else if (score === 10) {\n  console.log('Tie');\n} else {\n  console.log('Lose');\n}"
+      }
+    ],
+    "tests": [
+      {
+        "description": "score is a number",
+        "assert": "typeof score === 'number'"
+      },
+      {
+        "description": "prints the right result for the chosen score",
+        "assert": "(score > 10 ? logs.includes('Win') : score === 10 ? logs.includes('Tie') : logs.includes('Lose'))"
+      },
+      {
+        "description": "only one message prints",
+        "assert": "logs.length === 1"
+      }
+    ]
+  }
+}

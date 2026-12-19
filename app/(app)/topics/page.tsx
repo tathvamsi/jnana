@@ -8,7 +8,7 @@ import { CourseGrid } from "@/components/learning/catalog-browser";
 import { PageFrame } from "@/components/learning/page-frame";
 import { loadCatalog, topicsOf } from "@/lib/learn/catalog";
 
-export const metadata = { title: "Topics · Jnana" };
+export const metadata = { title: "Topics · CodeScrim" };
 
 export default function TopicsPage() {
   const { cards, plans } = loadCatalog();

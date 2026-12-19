@@ -1,0 +1,24 @@
+{
+  "id": "learn-c-student-gradebook",
+  "title": "Project: Student gradebook",
+  "kind": "project",
+  "summary": "Use functions and arrays to record scores, calculate summaries, and report a class result.",
+  "lessons": [
+    "learn-c-student-gradebook-1",
+    "learn-c-student-gradebook-2",
+    "learn-c-student-gradebook-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-c-student-gradebook",
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Use functions and arrays to record scores, calculate summaries, and report a class result.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "Student gradebook",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit."
+}

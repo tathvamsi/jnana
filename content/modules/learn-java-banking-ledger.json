@@ -1,0 +1,24 @@
+{
+  "id": "learn-java-banking-ledger",
+  "title": "Project: Banking ledger",
+  "kind": "project",
+  "summary": "Create a simple console ledger that records transactions and calculates account balances.",
+  "lessons": [
+    "learn-java-banking-ledger-1",
+    "learn-java-banking-ledger-2",
+    "learn-java-banking-ledger-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-java-banking-ledger",
+  "stage": "beginner",
+  "learningObjectives": [
+    "Create a simple console ledger that records transactions and calculates account balances.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "Banking ledger",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals."
+}

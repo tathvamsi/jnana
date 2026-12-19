@@ -1,0 +1,141 @@
+{
+  "title": "While and do-while loops",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "Imagine you're building the guessing game. The player keeps typing numbers until they hit the secret. You don't know how many tries that takes, so you need a loop that keeps going until a condition changes.",
+      "show": "No code yet.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Here's the naive way. We check one guess, and if it's wrong, the game just ends. Not much of a game.",
+      "show": "Type into index.js:\nlet secret = 7;\nlet guess = 3;\nif (guess === secret) {\n  console.log(\"You got it!\");\n} else {\n  console.log(\"Wrong.\");\n}\nRun it.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "If the player wants another try, we'd copy and paste that check over and over. And we'd still never know when to stop.",
+      "show": "No code.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "A while loop is better. It runs a block while a condition stays true. Let's set the secret to seven and start the guess at one.",
+      "show": "Type: secret = 7;\nguess = 1;",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Now write the while header. While the guess does not equal the secret, keep going.",
+      "show": "Type: while (guess !== secret) {",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Inside the block, console dot log wrong try again, then add one to the guess. That moves us closer to the secret.",
+      "show": "Type: console.log(\"Wrong, try again.\");\nguess = guess + 1;",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "After the loop ends, console dot log that they got it.",
+      "show": "Type: console.log(\"You got it!\");",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Guess what this prints. We start at one, and the secret is seven. Then run it and see.",
+      "show": "Run it.",
+      "pauseAfterMs": 1200
+    },
+    {
+      "say": "Sometimes you want the code to run at least once, no matter what. That's do while. It runs the block first, then checks the condition.",
+      "show": "No code.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Let's try do while. Start the guess at zero, console dot log trying, add one, and keep going while guess is not secret.",
+      "show": "Type: guess = 0;\ndo {\n  console.log(\"Trying...\");\n  guess = guess + 1;\n} while (guess !== secret);\nconsole.log(\"You got it!\");",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Run it.",
+      "show": "Run it.",
+      "pauseAfterMs": 1200
+    },
+    {
+      "say": "See the difference? While checks first, but do while runs once before it ever checks. If the guess was already correct, do while would still print once.",
+      "show": "No code.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Here's the classic mistake. Forget to change the guess inside the loop, and the condition never becomes false, so the computer runs forever. We won't run that one.",
+      "show": "Type: guess = 1;\nwhile (guess !== secret) {\n  console.log(\"Wrong, try again.\");\n}\nDo not run.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "The fix is to add one to the guess inside the block. Now the guess moves toward the secret, and the loop ends.",
+      "show": "Type: guess = 1;\nwhile (guess !== secret) {\n  console.log(\"Wrong, try again.\");\n  guess = guess + 1;\n}\nconsole.log(\"You got it!\");",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Run it.",
+      "show": "Run it.",
+      "pauseAfterMs": 1200
+    },
+    {
+      "say": "So use while when you might not need to run at all. Use do while when you need at least one turn. And never forget to change the condition.",
+      "show": "No code.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "You'll use this in the guessing game to let the player keep trying until they win.",
+      "show": "No code.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Your turn. You're going to write a loop that keeps going until the guess is right. Clear the file. I'll type the task as comments, and you write the code to match. pause here",
+      "show": "Clear index.js. Type these comments:// Task: write a do while loop.\n// Declare secret as 7 and guess as 0.\n// Inside the loop, console dot log Trying... and add one to guess.\n// Keep looping while guess is not equal to secret.\n// After the loop, console dot log You got it!",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Here's how I'd do it.",
+      "show": "Type: let secret = 7;\nlet guess = 0;\ndo {\n  console.log(\"Trying...\");\n  guess = guess + 1;\n} while (guess !== secret);\nconsole.log(\"You got it!\");",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "While loops run while a condition is true, and do while runs at least once. Always change something inside so the loop ends. Next lesson is Loop patterns, where you'll use loops to build bigger games.",
+      "show": "No code.",
+      "pauseAfterMs": 1000
+    }
+  ],
+  "concepts": [
+    "repeating code until a condition changes",
+    "do while loops",
+    "avoiding endless loops"
+  ],
+  "challengeBeat": 17,
+  "challenge": {
+    "prompt": "Write a do while loop. Declare secret as 7 and guess as 0. Inside the loop, console dot log Trying... and add one to guess. Keep looping while guess is not equal to secret. After the loop, console dot log You got it!. Use the names secret and guess.",
+    "hint": "Start guess at zero so the loop runs at least once.",
+    "solution": [
+      {
+        "path": "index.js",
+        "content": "let secret = 7;\nlet guess = 0;\ndo {\n  console.log(\"Trying...\");\n  guess = guess + 1;\n} while (guess !== secret);\nconsole.log(\"You got it!\");\n"
+      }
+    ],
+    "tests": [
+      {
+        "description": "secret is 7",
+        "assert": "secret === 7"
+      },
+      {
+        "description": "guess ends at 7",
+        "assert": "guess === 7"
+      },
+      {
+        "description": "prints You got it!",
+        "assert": "logs.includes(\"You got it!\")"
+      }
+    ]
+  }
+}

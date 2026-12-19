@@ -1,0 +1,19 @@
+{
+  "id": "learn-python-roadmap",
+  "title": "Python: Practical Programming Roadmap",
+  "tagline": "A zero-to-job-ready roadmap through foundations, advanced projects, and professional practice.",
+  "targetRole": "Python programming foundations",
+  "level": "beginner",
+  "estimatedHours": 120,
+  "courses": [
+    "learn-python"
+  ],
+  "outcomes": [
+    "Write readable Python scripts",
+    "Process lists, dictionaries, and CSV data",
+    "Build practical command-line tools",
+    "Deliver a tested Python API with persistence, validation, safe configuration, CI, and repeatable deployment.",
+    "Build and present portfolio evidence across beginner, intermediate, and advanced work."
+  ],
+  "prerequisites": []
+}

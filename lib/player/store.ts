@@ -12,8 +12,17 @@ export function createStore<T>(
 
   const read = (key: string): T | null => {
     try {
-      const value: unknown = JSON.parse(storage().getItem(key) ?? "null");
-      return isValid(value) ? value : null;
+      // The platform was renamed from Jnana: migrate a saved value at its old
+      // key so learners keep their progress, then forget the old key.
+      const legacy = key.replace(/^codescrim/, "jnana");
+      const raw = storage().getItem(key) ?? (legacy !== key ? storage().getItem(legacy) : null);
+      const value: unknown = JSON.parse(raw ?? "null");
+      if (!isValid(value)) return null;
+      if (legacy !== key && raw !== null && storage().getItem(key) === null) {
+        storage().setItem(key, JSON.stringify(value));
+        storage().removeItem(legacy);
+      }
+      return value;
     } catch {
       return null;
     }

@@ -105,7 +105,7 @@ export function loadScrims(): ScrimCard[] {
     const file = lesson.files[0].path;
     const finished = stateAt(timeline, lesson.files, timeline.durationMs).files.get(file) ?? "";
     const code = finished.split("\n").filter((line) => line.trim()).slice(0, 5);
-    return [{ id, title: lesson.title, topic: lesson.topic, code, file, author: "Jnana AI", updatedAt }];
+    return [{ id, title: lesson.title, topic: lesson.topic, code, file, author: "CodeScrim AI", updatedAt }];
   });
 }
 
@@ -116,7 +116,7 @@ const PAGES: [string, string, string, string][] = [
   ["Career Paths", "/paths", "Routes to a role", "roles jobs"],
   ["Ask AI", "/ask", "Beta", "help assistant"],
   ["Teams", "/teams", "Learning in groups", "classroom"],
-  ["Docs", "/docs", "How Jnana works", "help shortcuts keyboard"],
+  ["Docs", "/docs", "How CodeScrim works", "help shortcuts keyboard"],
   ["Roadmap", "/roadmap", "What is planned", "upcoming"],
   ["Support", "/support", "Pricing and help", "pricing free contact community"],
 ];

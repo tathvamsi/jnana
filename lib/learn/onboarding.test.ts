@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { answer, dismiss, isOnboarding, shouldShow, stepOf } from "./onboarding";
 
 describe("onboarding", () => {
-  it("asks how they found Jnana first, then their goal, then stops", () => {
+  it("asks how they found CodeScrim first, then their goal, then stops", () => {
     expect(stepOf({})).toBe(1);
     expect(stepOf({ source: "Friend" })).toBe(2);
     expect(stepOf({ source: "Friend", goal: "Freelancing" })).toBeNull();

@@ -1,0 +1,203 @@
+{
+  "title": "Loop patterns",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "In the guessing game, you'll look at every guess a player makes. You might add them up. Count how many were too high. Or find the closest guess. Doing that one by one gets old fast. Let me show you a shorter way.",
+      "show": "No code yet.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Here's the long way. We add each number by hand. One, plus two, plus three, plus four, plus five.",
+      "show": "type:\nlet total = 0;\ntotal = total + 1;\ntotal = total + 2;\ntotal = total + 3;\ntotal = total + 4;\ntotal = total + 5;\nconsole.log(total);",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Guess what this prints.",
+      "show": "run.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "Fifteen. That works, but imagine adding ten numbers. Or a hundred. You'd be here all day.",
+      "show": "No code.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "A loop does the same work without writing every line. We start with a total of zero.",
+      "show": "replace everything with:\nlet total = 0;",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Then we count from one to five, and add each number to the total.",
+      "show": "type:\nfor (let i = 1; i <= 5; i = i + 1) {",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "That adds the current number to the total.",
+      "show": "type:\n  total = total + i;",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "And the closing brace.",
+      "show": "type:\n}",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Now print the total.",
+      "show": "type:\nconsole.log(total);",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Guess what this prints now.",
+      "show": "run.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "Now let's count how many of those numbers are bigger than two. We add a counter inside the loop.",
+      "show": "type:\nlet count = 0;",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Inside the loop, if the number is bigger than two, add one to the counter.",
+      "show": "type:\nif (i > 2) {",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Add one to the counter.",
+      "show": "type:\n  count = count + 1;",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Close the if block.",
+      "show": "type:\n}",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Print the counter after the loop.",
+      "show": "type:\nconsole.log(count);",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Guess what prints for both.",
+      "show": "run.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "Now the largest number. We start with a maximum of zero.",
+      "show": "type:\nlet max = 0;",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Inside the loop, if the current number is bigger than our maximum, we keep it.",
+      "show": "type:\nif (i > max) {",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Set maximum to the current number.",
+      "show": "type:\n  max = i;",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Close the if block.",
+      "show": "type:\n}",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Print the maximum after the loop.",
+      "show": "type:\nconsole.log(max);",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Guess the three numbers.",
+      "show": "run.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "Last pattern. We build a string by gluing each number onto the end.",
+      "show": "type:\nlet message = \"\";",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Glue the current number onto the message.",
+      "show": "type:\n  message = message + i + \" \";",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Print the message after the loop.",
+      "show": "type:\nconsole.log(message);",
+      "pauseAfterMs": 400
+    },
+    {
+      "say": "Guess what the string looks like.",
+      "show": "run.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "A common mistake is forgetting to start the total at zero. Without it, JavaScript doesn't know what to add to.",
+      "show": "remove the first line, then run.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Not a number. That's because a missing starting value plus one is not a number.",
+      "show": "No code.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Put the starting total back, and it works again.",
+      "show": "add let total = 0; at the top, then run.",
+      "pauseAfterMs": 900
+    },
+    {
+      "say": "Your turn. I have cleared the loop. Write a for loop that counts from one to ten. Add each number to a total starting at zero. Print the total after the loop. Try it yourself, then pause here.",
+      "show": "clear index.js and type comments:\n// Your task:\n// Write a for loop from one to ten.\n// Start a total at zero.\n// Add each number to the total inside the loop.\n// Print the total after the loop.",
+      "pauseAfterMs": 1200
+    },
+    {
+      "say": "Here is how I'd do it.",
+      "show": "type:\nlet total = 0;\nfor (let i = 1; i <= 10; i = i + 1) {\n  total = total + i;\n}\nconsole.log(total);",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "Run it and see.",
+      "show": "run.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "You now have four loop patterns. A running total. A counter. A maximum. And a string you build piece by piece. Next lesson is Build the guessing game. You'll use these patterns to check every guess the player makes.",
+      "show": "No code.",
+      "pauseAfterMs": 800
+    }
+  ],
+  "concepts": [
+    "running total",
+    "counter",
+    "maximum value",
+    "building a string"
+  ],
+  "challengeBeat": 29,
+  "challenge": {
+    "prompt": "Write a loop in index.js that counts from one to ten. Use a variable named total starting at zero. Add each number to total inside the loop. After the loop, print total with console.log.",
+    "hint": "Start total at zero, then add each number inside the loop.",
+    "solution": [
+      {
+        "path": "index.js",
+        "content": "let total = 0;\nfor (let i = 1; i <= 10; i = i + 1) {\n  total = total + i;\n}\nconsole.log(total);"
+      }
+    ],
+    "tests": [
+      {
+        "description": "total equals fifty five",
+        "assert": "total === 55"
+      },
+      {
+        "description": "prints fifty five",
+        "assert": "logs.some(log => String(log) === \"55\")"
+      }
+    ]
+  }
+}

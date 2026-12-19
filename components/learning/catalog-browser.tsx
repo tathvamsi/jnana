@@ -59,7 +59,7 @@ export function CourseBrowser({ cards, plans, initialFilter = "All" }: { cards: 
     <VStack gap={4}>
       <FilterBar filters={filters} items={cards} active={active} onActive={setActive} query={query} onQuery={setQuery} noun="courses" />
       <Count n={visible.length} one="course" many="courses" />
-      <Grid columns={{ minWidth: 300 }} gap={4}>{visible.map((card) => <CourseTile key={card.id} card={card} plan={plans[card.id]} journey={journey} />)}</Grid>
+      <Grid columns={{ minWidth: 260 }} gap={4}>{visible.map((card) => <CourseTile key={card.id} card={card} plan={plans[card.id]} journey={journey} />)}</Grid>
       {visible.length === 0 && <None title="No courses match that yet." detail="Try a different search, or choose All." />}
     </VStack>
   );
@@ -81,7 +81,7 @@ export function PathBrowser({ paths }: { paths: PathCard[] }) {
     <VStack gap={4}>
       <FilterBar filters={filters} items={paths} active={active} onActive={setActive} query={query} onQuery={setQuery} noun="career paths" />
       <Count n={visible.length} one="path" many="paths" />
-      <Grid columns={{ minWidth: 300 }} gap={4}>
+      <Grid columns={{ minWidth: 260 }} gap={4}>
         {visible.map((path) => (
           <ClickableCard key={path.id} label={path.title} href={`/paths#${path.id}`}>
             <VStack gap={3} id={path.id}>
@@ -103,5 +103,5 @@ export function PathBrowser({ paths }: { paths: PathCard[] }) {
 /** Course tiles with the learner's progress. */
 export function CourseGrid({ cards, plans }: { cards: CourseCard[]; plans: Record<string, Plan> }) {
   const journey = useJourney();
-  return <Grid columns={{ minWidth: 300 }} gap={4}>{cards.map((card) => <CourseTile key={card.id} card={card} plan={plans[card.id]} journey={journey} />)}</Grid>;
+  return <Grid columns={{ minWidth: 260 }} gap={4}>{cards.map((card) => <CourseTile key={card.id} card={card} plan={plans[card.id]} journey={journey} />)}</Grid>;
 }

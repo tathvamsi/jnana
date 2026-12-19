@@ -1,0 +1,23 @@
+{
+  "id": "learn-python-decisions-repetition",
+  "title": "Practice: decisions and repetition",
+  "kind": "practice",
+  "summary": "Practice conditions, loops, and decomposing a task into clear steps.",
+  "lessons": [
+    "learn-python-decisions-repetition-1",
+    "learn-python-decisions-repetition-2",
+    "learn-python-decisions-repetition-3"
+  ],
+  "stage": "beginner",
+  "learningObjectives": [
+    "Practice conditions, loops, and decomposing a task into clear steps.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "decisions and repetition",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk."
+}

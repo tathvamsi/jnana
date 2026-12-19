@@ -3,7 +3,7 @@
   "title": "Project: a quiz game",
   "kind": "project",
   "summary": "Put it all together in a quiz that scores the player.",
-  "projectDemoUrl": "https://jnana.example/demos/quiz-game",
+  "projectDemoUrl": "https://codescrim.example/demos/quiz-game",
   "lessons": [
     "js-modules",
     "js-classes",

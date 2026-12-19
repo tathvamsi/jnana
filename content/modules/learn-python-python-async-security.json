@@ -1,0 +1,23 @@
+{
+  "id": "learn-python-python-async-security",
+  "title": "Practice: Async Python, security, and performance",
+  "kind": "practice",
+  "summary": "Reason about event-loop behavior, authorization, safe configuration, and measured performance.",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Reason about event-loop behavior, authorization, safe configuration, and measured performance.",
+    "Apply event loop, coroutine, await to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Security checklist and reproducible performance note",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk.",
+  "lessons": [
+    "learn-python-python-async-security-1",
+    "learn-python-python-async-security-2",
+    "learn-python-python-async-security-3"
+  ]
+}

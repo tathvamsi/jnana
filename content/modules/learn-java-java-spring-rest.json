@@ -1,0 +1,24 @@
+{
+  "id": "learn-java-java-spring-rest",
+  "title": "Project: Spring REST service and SQL persistence",
+  "kind": "project",
+  "summary": "Build a layered REST API with validation, persistence, clear HTTP behavior, and integration tests.",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Build a layered REST API with validation, persistence, clear HTTP behavior, and integration tests.",
+    "Apply HTTP, REST, status code to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Database-backed API with documented endpoints and integration tests",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals.",
+  "lessons": [
+    "learn-java-java-spring-rest-1",
+    "learn-java-java-spring-rest-2",
+    "learn-java-java-spring-rest-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-java-java-spring-rest"
+}

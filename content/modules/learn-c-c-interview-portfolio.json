@@ -1,0 +1,23 @@
+{
+  "id": "learn-c-c-interview-portfolio",
+  "title": "Practice: C interviews and portfolio",
+  "kind": "practice",
+  "summary": "Practice memory tracing, problem solving, code review, and a concise technical walkthrough.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Practice memory tracing, problem solving, code review, and a concise technical walkthrough.",
+    "Apply stack, heap, lifetime to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "Portfolio README and mock interview outline",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit.",
+  "lessons": [
+    "learn-c-c-interview-portfolio-1",
+    "learn-c-c-interview-portfolio-2",
+    "learn-c-c-interview-portfolio-3"
+  ]
+}

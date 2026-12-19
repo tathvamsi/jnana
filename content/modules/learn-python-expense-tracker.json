@@ -1,0 +1,24 @@
+{
+  "id": "learn-python-expense-tracker",
+  "title": "Project: Expense tracker",
+  "kind": "project",
+  "summary": "Build a small command-line tracker for expenses, categories, and totals.",
+  "lessons": [
+    "learn-python-expense-tracker-1",
+    "learn-python-expense-tracker-2",
+    "learn-python-expense-tracker-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-python-expense-tracker",
+  "stage": "beginner",
+  "learningObjectives": [
+    "Build a small command-line tracker for expenses, categories, and totals.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "Expense tracker",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk."
+}

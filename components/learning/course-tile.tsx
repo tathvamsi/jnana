@@ -28,8 +28,8 @@ export function CourseTile({ card, plan, journey }: { card: CourseCard; plan?: P
         <Heading level={3}>{card.title}</Heading>
         <Text type="supporting" color="secondary">{card.modules} modules · {card.lessons} lessons · {card.hours} hours</Text>
         <HStack gap={1} wrap="wrap">
-          <Badge variant="green" label="free" />
-          {card.tags.map((tag) => <Badge key={tag} variant={tag === "new" ? "pink" : tag === "hot" ? "orange" : "neutral"} label={tag} />)}
+          <Badge variant="neutral" label="free" />
+          {card.tags.map((tag) => <Badge key={tag} variant={tag === "new" ? "info" : tag === "hot" ? "pink" : "neutral"} label={tag} />)}
         </HStack>
         {progress && started ? <ProgressBar label={`${progress.done} of ${progress.total} lessons`} value={progress.percent} hasValueLabel /> : null}
         <Text weight="semibold" color="accent">{progress && started ? (next ? `Continue: ${next.title}` : "Completed ✓") : "Start course"} ↗</Text>

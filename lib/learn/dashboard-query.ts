@@ -16,7 +16,7 @@ export interface DashboardQuery {
   q: string;
 }
 
-export const defaultQuery: DashboardQuery = { tab: "recent", sort: "recent", view: "grid", q: "" };
+export const defaultQuery: DashboardQuery = { tab: "discover", sort: "recent", view: "grid", q: "" };
 
 const pick = <T extends string>(allowed: readonly T[], value: string | null, fallback: T): T =>
   allowed.find((a) => a === value) ?? fallback;

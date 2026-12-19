@@ -1,6 +1,6 @@
-/* The lesson player. Every colour is an Astryx theme token (Nila). */
+/* Lesson workspace surfaces and syntax colors follow Signal theme tokens. */
 
-/* Nila editor colours, all drawn from theme tokens: mint keywords, sky strings, pink numbers. */
+/* Accent, info, and highlight syntax colors share the product semantic palette. */
 :root {
   --ed-bg: var(--color-background-muted);
   --ed-fg: var(--color-text-primary);
@@ -24,6 +24,7 @@
   grid-template-rows: auto minmax(0, 1fr) auto;
   grid-template-columns: minmax(0, 1fr);
   height: 100dvh;
+  min-width: 0;
   overflow: hidden;
   background: var(--color-background-body);
   color: var(--color-text-primary);
@@ -55,7 +56,7 @@
 
 /* Main area */
 .pl-main {
-  position: relative; display: grid; min-height: 0;
+  position: relative; display: grid; min-width: 0; min-height: 0; overflow: hidden;
   grid-template-columns: var(--side) minmax(0, 1fr);
 }
 .pl-side { display: flex; min-width: 0; flex-direction: column; overflow: hidden; border-right: 1px solid var(--color-border); background: var(--color-background-surface); }
@@ -78,7 +79,7 @@
 .pl-fold { display: grid; width: 26px; height: 26px; place-items: center; border: 0; border-radius: 8px; background: transparent; color: var(--color-text-secondary); cursor: pointer; }
 .pl-fold:hover { background: var(--color-background-muted); color: var(--color-text-primary); }
 
-.pl-centre { position: relative; display: flex; min-width: 0; min-height: 0; flex-direction: column; }
+.pl-centre { position: relative; display: flex; min-width: 0; min-height: 0; flex-direction: column; overflow: hidden; }
 .pl-status { display: inline-flex; flex: none; align-items: center; gap: 7px; padding: 4px 11px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-background-surface); color: var(--color-text-primary); font-size: 12px; font-weight: 600; white-space: nowrap; }
 .pl-status-dot { width: 8px; height: 8px; flex: none; border-radius: 50%; background: var(--color-text-secondary); }
 .pl-status[data-mode="watching"] .pl-status-dot { background: var(--color-text-pink); animation: pl-pulse 1.6s ease-in-out infinite; }
@@ -94,7 +95,7 @@
 
 /* The teacher's pointer, drawn over everything and never taking a click. */
 .pl-pointer { position: fixed; top: 0; left: 0; z-index: 60; width: 0; height: 0; pointer-events: none; transition-property: transform; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
-.pl-pointer svg { position: absolute; top: -2px; left: -3px; fill: var(--color-accent); stroke: var(--color-on-accent, #000); stroke-width: 1.4; stroke-linejoin: round; filter: drop-shadow(0 2px 4px var(--color-shadow)); }
+.pl-pointer svg { position: absolute; top: -2px; left: -3px; fill: var(--color-accent); stroke: var(--color-on-accent); stroke-width: 1.4; stroke-linejoin: round; filter: drop-shadow(0 2px 4px var(--color-shadow)); }
 .pl-ring { position: absolute; top: -14px; left: -14px; width: 28px; height: 28px; border: 2px solid var(--color-accent); border-radius: 50%; animation: pl-ring 0.45s ease-out forwards; }
 @keyframes pl-ring { from { opacity: 1; transform: scale(0.3); } to { opacity: 0; transform: scale(1.6); } }
 
@@ -174,7 +175,7 @@
 .pl[data-challenge="true"] .pl-bar { border-top-color: var(--color-info); background: color-mix(in srgb, var(--color-info) 16%, var(--color-background-surface)); }
 /* Captions: one whole sentence at a time, in a strip of their own under the code, so they never cover it. */
 .pl-caption-strip { display: flex; min-height: 76px; flex: none; align-items: center; justify-content: center; padding: 8px 16px; pointer-events: none; }
-.pl-caption { max-width: min(92%, 820px); margin: 0; padding: 8px 18px; border-radius: 10px; background: rgb(8 10 14 / 0.78); color: #f4f6fa; font-size: 18px; font-weight: 600; line-height: 1.4; text-align: center; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; animation: pl-caption-in 0.2s ease-out; }
+.pl-caption { max-width: min(92%, 820px); margin: 0; padding: 8px 18px; border: 1px solid var(--color-border); border-radius: 10px; background: color-mix(in srgb, var(--color-background-surface) 96%, transparent); color: var(--color-text-primary); font-size: 18px; font-weight: 600; line-height: 1.4; text-align: center; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; animation: pl-caption-in 0.2s ease-out; }
 @keyframes pl-caption-in { from { opacity: 0; } }
 /* Karaoke: words already said are dimmed a little, the one being said is lit, the rest wait. */
 .pl-caption [data-state="done"] { opacity: 0.72; }
@@ -199,9 +200,9 @@
 .pl-scrub input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 8px; }
 .pl-marker { position: absolute; top: -9px; z-index: 2; display: grid; width: 24px; height: 24px; place-items: center; padding: 0; border: 0; background: transparent; cursor: pointer; transform: translateX(-50%); }
 .pl-marker:hover { transform: translateX(-50%) scale(1.2); }
-.pl-flame { fill: var(--color-accent); }
-.pl-flame.lit { fill: var(--color-info); }
-.pl-bowl { fill: var(--color-text-pink); }
+.pl-challenge-mark { fill: var(--color-accent); stroke: var(--color-background-body); stroke-width: 1.5; }
+.pl-challenge-mark.lit { fill: var(--color-success); }
+.pl-challenge-check { fill: none; stroke: var(--color-on-success); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
 .pl-menu { position: relative; }
 .pl-chip svg { display: block; margin: auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 .pl-popover { position: absolute; right: 0; bottom: calc(100% + 10px); z-index: 20; display: flex; min-width: 220px; flex-direction: column; padding: 6px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-background-surface); box-shadow: 0 14px 40px var(--color-shadow); }
@@ -253,8 +254,8 @@
   .pl-versions { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0 0 0 auto; padding: 0; border: 0; }
   .pl-versions .pl-btn { padding: 3px 10px; font-size: 11px; }
   .pl-side[data-open="false"] .pl-file-name, .pl-side[data-open="false"] .pl-versions { display: initial; }
-  .pl-centre { flex: 1 1 auto; }
-  .pl-centre { position: static; }
+  .pl-main { min-height: 0; }
+  .pl-centre { position: relative; min-height: 0; flex: 1 1 0; }
   .pl-challenge { top: auto; right: 0; bottom: 0; left: 0; width: auto; max-height: 62%; border-radius: 18px 18px 0 0; border-bottom: 0; animation: pl-sheet-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
   .pl-challenge::before { content: ""; display: block; width: 40px; height: 4px; margin: -6px auto 10px; border-radius: 4px; background: var(--color-border); }
 }
@@ -269,9 +270,11 @@
   .pl-stats .streak-badge { display: none; }
   .pl-top .theme-toggle { padding-inline: 10px; font-size: 0; }
   .pl-top .theme-toggle span { font-size: 16px; }
+  .pl-lesson-count, .pl-stats { display: none; }
+  .pl-top .pl-status { max-width: 128px; overflow: hidden; text-overflow: ellipsis; }
   .pl-status { padding: 3px 9px; font-size: 11px; }
   .pl-caption { max-width: 100%; padding: 6px 12px; font-size: 15px; }
-  .pl-caption-strip { min-height: 66px; padding: 6px 8px; }
+  .pl-caption-strip { min-height: 56px; padding: 6px 8px; }
   .pl-bar { padding: 6px 10px 10px; }
   .pl-bar-row { flex-wrap: wrap; gap: 6px; }
   .pl-scrub { order: -1; flex: 1 0 100%; }
@@ -320,7 +323,19 @@
 .pl-splash-skip { padding: 6px 12px; border: 0; background: transparent; color: var(--color-text-secondary); font-size: 12px; text-decoration: underline; cursor: pointer; }
 .pl-splash-skip:hover { color: var(--color-text-primary); }
 
-.pl-caption-off { margin: 0; padding: 4px 12px; border-radius: 999px; background: rgb(8 10 14 / 0.78); color: #f4f6fa; font-size: 12px; }
+.pl-caption-off { margin: 0; padding: 4px 12px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-background-surface); color: var(--color-text-primary); font-size: 12px; }
+
+@media (max-width: 767px) {
+  .pl-side { display: none; }
+  .pl-exercise { min-width: 0; gap: 4px; }
+  .pl-exercise .pl-status, .pl-exercise .pl-btn:not(.pl-btn-primary) { display: none; }
+  .pl-exercise .pl-btn-primary { padding-inline: 9px; font-size: 11px; }
+  .pl-toolbar { min-width: 0; }
+  .pl-tabs { flex: 1; }
+  .pl-tabs button { padding-inline: 12px; }
+  .pl-dock[data-open="true"] { height: min(34vh, 260px); min-height: 132px; }
+  .pl-dock-hint { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
 
 /* Exercise mode: the top bar shows the challenge and its two actions, and Run stands out. */
 .pl-exercise { display: flex; flex: none; align-items: center; gap: 8px; }

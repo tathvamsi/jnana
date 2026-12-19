@@ -1,0 +1,23 @@
+{
+  "id": "learn-java-interfaces-exceptions",
+  "title": "Practice: interfaces and exceptions",
+  "kind": "practice",
+  "summary": "Separate behavior with interfaces and make expected failures clear to users.",
+  "lessons": [
+    "learn-java-interfaces-exceptions-1",
+    "learn-java-interfaces-exceptions-2",
+    "learn-java-interfaces-exceptions-3"
+  ],
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Separate behavior with interfaces and make expected failures clear to users.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "interfaces and exceptions",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals."
+}

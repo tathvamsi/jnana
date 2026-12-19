@@ -7,7 +7,7 @@ import { Annotation, EditorState, StateEffect, StateField } from "@codemirror/st
 import { Decoration, type DecorationSet } from "@codemirror/view";
 import { basicSetup, EditorView } from "codemirror";
 import { useEffect, useLayoutEffect, useRef } from "react";
-import { nilaTheme } from "./nila-theme";
+import { signalTheme } from "./signal-theme";
 
 /** Marks changes made by the player, which must not count as learner edits. */
 const fromPlayer = Annotation.define<boolean>();
@@ -33,7 +33,7 @@ const highlightField = StateField.define<DecorationSet>({
 });
 
 const language = (file: string) =>
-  file.endsWith(".css") ? css() : file.endsWith(".html") ? html() : javascript();
+  file.endsWith(".css") ? css() : file.endsWith(".html") ? html() : /\.(m?js|cjs)$/.test(file) ? javascript() : [];
 
 interface Props {
   /** A new key starts a fresh editor state, with its own undo history. */
@@ -82,7 +82,7 @@ export function CodeEditor({ stateKey, file, value, readOnly, cursor, highlight 
           doc: value,
           extensions: [
             basicSetup,
-            nilaTheme,
+            signalTheme,
             highlightField,
             EditorView.lineWrapping,
             language(file),

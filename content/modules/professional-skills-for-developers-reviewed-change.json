@@ -1,0 +1,24 @@
+{
+  "id": "professional-skills-for-developers-reviewed-change",
+  "title": "Project: Ship a reviewed change",
+  "kind": "project",
+  "summary": "Practice the full contribution loop: understand a ticket, make a focused change, and request review.",
+  "lessons": [
+    "professional-skills-for-developers-reviewed-change-1",
+    "professional-skills-for-developers-reviewed-change-2",
+    "professional-skills-for-developers-reviewed-change-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/professional-skills-for-developers-reviewed-change",
+  "stage": "beginner",
+  "learningObjectives": [
+    "Practice the full contribution loop: understand a ticket, make a focused change, and request review.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "Ship a reviewed change",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data."
+}

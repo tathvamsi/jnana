@@ -1,0 +1,19 @@
+{
+  "id": "learn-c-roadmap",
+  "title": "C: Foundations to Systems Roadmap",
+  "tagline": "A zero-to-job-ready roadmap through foundations, advanced projects, and professional practice.",
+  "targetRole": "C programming foundations",
+  "level": "beginner",
+  "estimatedHours": 120,
+  "courses": [
+    "learn-c"
+  ],
+  "outcomes": [
+    "Write and compile small C programs",
+    "Model data with structs and arrays",
+    "Read and write simple files",
+    "Deliver a documented C utility with safe memory handling, automated tests, reproducible builds, and a clear portfolio walkthrough.",
+    "Build and present portfolio evidence across beginner, intermediate, and advanced work."
+  ],
+  "prerequisites": []
+}

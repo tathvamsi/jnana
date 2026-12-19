@@ -15,7 +15,16 @@ export const DEFAULT_VOICE = "af_heart";
 export const DEFAULT_SPEED = "0.95";
 
 export function kokoroEngine({ voice, env, root }: TtsOptions): TtsEngine {
-  const folder = path.resolve(root, env.KOKORO_DIR || path.join(env.HOME || "", ".local/share/jnana-kokoro"));
+  // "jnana-kokoro" is the pre-rename cache folder, used while it is the one that exists.
+  const share = path.join(env.HOME || "", ".local/share");
+  const legacy = path.join(share, "jnana-kokoro");
+  const folder = path.resolve(
+    root,
+    env.KOKORO_DIR ||
+      (existsSync(path.join(share, "codescrim-kokoro")) || !existsSync(legacy)
+        ? path.join(share, "codescrim-kokoro")
+        : legacy),
+  );
   const model = path.join(folder, env.KOKORO_MODEL || "kokoro-v1.0.int8.onnx");
   const voices = path.join(folder, "voices-v1.0.bin");
   // The Python that has kokoro-onnx installed.

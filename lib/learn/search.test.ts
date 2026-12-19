@@ -3,7 +3,7 @@ import { search, type SearchItem } from "./search";
 
 const item = (id: string, kind: SearchItem["kind"], title: string, hint = "", keywords?: string): SearchItem => ({ id, kind, title, hint, href: `/${id}`, keywords });
 const items = [
-  item("docs", "page", "Docs", "How Jnana works"),
+  item("docs", "page", "Docs", "How CodeScrim works"),
   item("js", "course", "Learn JavaScript", "14 modules"),
   item("vars", "lesson", "Variables with let and const", "Learn JavaScript"),
   item("strings", "lesson", "Working with strings", "Learn JavaScript"),

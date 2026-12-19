@@ -17,7 +17,7 @@ export class CaptionBoundary extends Component<Props, { failedFor: string | null
   }
 
   componentDidCatch(error: Error) {
-    console.error("[jnana] captions failed:", error);
+    console.error("[codescrim] captions failed:", error);
   }
 
   render() {

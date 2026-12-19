@@ -1,0 +1,23 @@
+{
+  "id": "learn-c-debugging-build-habits",
+  "title": "Practice: debugging and build habits",
+  "kind": "practice",
+  "summary": "Practice reading compiler messages, using a debugger, and checking memory and input assumptions.",
+  "lessons": [
+    "learn-c-debugging-build-habits-1",
+    "learn-c-debugging-build-habits-2",
+    "learn-c-debugging-build-habits-3"
+  ],
+  "stage": "advanced",
+  "learningObjectives": [
+    "Practice reading compiler messages, using a debugger, and checking memory and input assumptions.",
+    "Apply compiler diagnostics, types, format specifiers to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "debugging and build habits",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit."
+}

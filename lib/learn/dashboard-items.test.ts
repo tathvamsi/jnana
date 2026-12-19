@@ -9,7 +9,7 @@ const plan = (id: string, ...ids: string[]): Plan => ({ id, title: id, descripti
 const card = (id: string, over: Partial<CourseCard> = {}): CourseCard => ({
   id, title: id, topic: "JavaScript", level: "beginner", hours: 2, modules: 1, lessons: 1, tags: [], blurb: `about ${id}`, paths: [], lessonIds: [`${id}1`], readyIds: [`${id}1`], firstLesson: `${id}1`, addedAt: "2026-01-01", popularity: 10, ...over,
 });
-const scrim = (id: string, over: Partial<ScrimCard> = {}): ScrimCard => ({ id, title: `Scrim ${id}`, topic: "Variables", code: ["let a = 1;"], file: "index.js", author: "Jnana AI", updatedAt: "2026-06-01T00:00:00Z", ...over });
+const scrim = (id: string, over: Partial<ScrimCard> = {}): ScrimCard => ({ id, title: `Scrim ${id}`, topic: "Variables", code: ["let a = 1;"], file: "index.js", author: "CodeScrim AI", updatedAt: "2026-06-01T00:00:00Z", ...over });
 
 const cards = [card("alpha", { addedAt: "2026-03-01", popularity: 5 }), card("beta", { addedAt: "2026-02-01", popularity: 50 })];
 const plans = { alpha: plan("alpha", "alpha1"), beta: plan("beta", "beta1") };

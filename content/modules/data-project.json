@@ -3,7 +3,7 @@
   "title": "Project: a shopping cart",
   "kind": "project",
   "summary": "Keep track of items and totals with arrays and objects.",
-  "projectDemoUrl": "https://jnana.example/demos/shopping-cart",
+  "projectDemoUrl": "https://codescrim.example/demos/shopping-cart",
   "lessons": [
     "js-arrays",
     "js-array-loops",

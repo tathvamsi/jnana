@@ -1,7 +1,7 @@
 /** Which challenges the learner has passed, kept in localStorage. */
 import { createStore } from "./store";
 
-export const progressKey = (lessonId: string) => `jnana:done:${lessonId}`;
+export const progressKey = (lessonId: string) => `codescrim:done:${lessonId}`;
 
 const isIndexList = (value: unknown): value is readonly number[] =>
   Array.isArray(value) && value.every((v) => Number.isInteger(v) && v >= 0);

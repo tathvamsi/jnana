@@ -1,0 +1,24 @@
+{
+  "id": "learn-cpp-cpp-packaged-app",
+  "title": "Capstone: Packaged C++ application",
+  "kind": "project",
+  "summary": "Deliver a contributor-friendly application with stable interfaces, CMake, CI, tests, and release steps.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Deliver a contributor-friendly application with stable interfaces, CMake, CI, tests, and release steps.",
+    "Apply interface, dependency direction, invariants to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "CMake application with installable targets, CI, tests, and portfolio demo",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics.",
+  "lessons": [
+    "learn-cpp-cpp-packaged-app-1",
+    "learn-cpp-cpp-packaged-app-2",
+    "learn-cpp-cpp-packaged-app-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-cpp-cpp-packaged-app"
+}

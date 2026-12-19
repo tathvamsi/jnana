@@ -1,0 +1,24 @@
+{
+  "id": "learn-python-python-deployed-backend",
+  "title": "Capstone: Deployed Python backend",
+  "kind": "project",
+  "summary": "Package a tested API with migrations, CI, operational logs, health checks, and repeatable deployment.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Package a tested API with migrations, CI, operational logs, health checks, and repeatable deployment.",
+    "Apply settings, adapter, dependency injection to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "Containerised service with CI, schema, docs, runbook, and demo data",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk.",
+  "lessons": [
+    "learn-python-python-deployed-backend-1",
+    "learn-python-python-deployed-backend-2",
+    "learn-python-python-deployed-backend-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-python-python-deployed-backend"
+}

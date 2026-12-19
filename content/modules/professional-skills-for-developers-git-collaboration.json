@@ -1,0 +1,23 @@
+{
+  "id": "professional-skills-for-developers-git-collaboration",
+  "title": "Practice: Git collaboration",
+  "kind": "practice",
+  "summary": "Build confidence with collaboration workflows, review responses, and resolving simple conflicts.",
+  "lessons": [
+    "professional-skills-for-developers-git-collaboration-1",
+    "professional-skills-for-developers-git-collaboration-2",
+    "professional-skills-for-developers-git-collaboration-3"
+  ],
+  "stage": "beginner",
+  "learningObjectives": [
+    "Build confidence with collaboration workflows, review responses, and resolving simple conflicts.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "Git collaboration",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data."
+}

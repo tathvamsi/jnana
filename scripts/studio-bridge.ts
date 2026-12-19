@@ -10,8 +10,8 @@ import { createSession } from "../lib/generate/providers";
 import { verifyLesson } from "../lib/generate/verify";
 import { loadEnv } from "../lib/env";
 import { loadCurriculum } from "../lib/curriculum/load";
-import { briefFor, courseOf, planOf } from "../lib/curriculum/plan";
-import { courseStatus, publishDraft, readDraft, runDraft, summarize, type AgentEvent } from "../lib/studio/agent";
+import { briefFor, courseOf, isScrimLanguage, planOf } from "../lib/curriculum/plan";
+import { courseStatus, listDrafts, publishDraft, readDraft, runDraft, summarize, type AgentEvent } from "../lib/studio/agent";
 import { createEngine } from "../lib/tts/engine";
 
 const emit = (event: AgentEvent) => process.stdout.write(`${JSON.stringify(event)}\n`);
@@ -29,7 +29,8 @@ async function main() {
     const { curriculum } = loadCurriculum(root);
     const course = planOf(curriculum, String(request.courseId || curriculum.courses[0]?.id));
     if (!course) throw new Error("There is no course plan.");
-    return emit({ type: "plan", course, status: await courseStatus(root, course) });
+    const [status, drafts] = await Promise.all([courseStatus(root, course), listDrafts(root)]);
+    return emit({ type: "plan", course, status, drafts });
   }
   if (request.command === "open") {
     return emit({ type: "draft", ...summarize(await readDraft(root, String(request.draftId))) });
@@ -41,6 +42,7 @@ async function main() {
     const course = id ? planOf(curriculum, id) : null;
     const planned = course && briefFor(course, String(request.lessonId));
     if (!planned) throw new Error("That lesson is not in the course plan.");
+    if (!isScrimLanguage(planned.language)) throw new Error(`The ${planned.language} roadmap is available, but Studio cannot create this lesson format yet.`);
     Object.assign(request, { ...planned, message: planned.topic });
   }
 

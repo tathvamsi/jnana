@@ -24,7 +24,7 @@ export const legacyScriptSchema = z.strictObject({
   title: prose,
   topic: prose,
   level: z.enum(["beginner", "intermediate", "advanced"]),
-  language: z.enum(["javascript", "html", "css"]),
+  language: z.enum(["javascript", "html", "css", "c", "cpp", "java", "python"]),
   files: z.array(fileSchema).min(1),
   steps: z.array(stepSchema).min(1),
 });

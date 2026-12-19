@@ -1,0 +1,23 @@
+{
+  "id": "professional-skills-for-developers-incident-security-response",
+  "title": "Practice: Debugging, security, and incident response",
+  "kind": "practice",
+  "summary": "Reproduce defects, protect user data, and communicate incidents with evidence and follow-up.",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Reproduce defects, protect user data, and communicate incidents with evidence and follow-up.",
+    "Apply reproduction, hypothesis, instrumentation to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Reproducible bug report, security checklist, and incident note",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data.",
+  "lessons": [
+    "professional-skills-for-developers-incident-security-response-1",
+    "professional-skills-for-developers-incident-security-response-2",
+    "professional-skills-for-developers-incident-security-response-3"
+  ]
+}

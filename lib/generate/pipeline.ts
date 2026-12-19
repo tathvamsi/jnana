@@ -12,6 +12,7 @@ import { checkQuality, formatReport, type Finding } from "./quality";
 export const WPM = 140;
 export const MAX_ATTEMPTS = 3;
 export const SPOKEN = { minWords: 260, maxWords: 600, maxBeatWords: 45, maxSentenceWords: 24 } as const;
+const EXECUTABLE_LANGUAGES = new Set(["javascript", "html", "css"]);
 
 export const teacherSchema = z.strictObject({
   title: z.string().trim().min(1),
@@ -21,21 +22,21 @@ export const teacherSchema = z.strictObject({
       z.strictObject({
         say: z.string().trim().min(1),
         show: z.string().trim().min(1),
-        pauseAfterMs: z.int().min(0).max(8000).default(500),
+        pauseAfterMs: z.int().min(0).max(700).default(180),
       }),
     )
     .min(6),
   /** The ideas the lesson teaches. The narration may use technical terms only if they are here or in the code. */
   concepts: z.array(z.string().trim().min(1)).max(8).default([]),
-  challengeBeat: z.int().min(0),
-  challenge: challengeSchema,
+  challengeBeat: z.int().min(0).optional(),
+  challenge: challengeSchema.optional(),
 });
 export type TeacherScript = z.infer<typeof teacherSchema>;
 
 /** Characters that mean the teacher read code aloud instead of saying it. */
 const CODE_IN_SPEECH = /[`;{}=<>()[\]]|=>|\$\{/;
 
-export function checkTeacher(data: unknown): { ok: true; script: TeacherScript } | { ok: false; errors: string[] } {
+export function checkTeacher(data: unknown, request?: Pick<Request, "language">): { ok: true; script: TeacherScript } | { ok: false; errors: string[] } {
   const parsed = teacherSchema.safeParse(data);
   if (!parsed.success) {
     return { ok: false, errors: parsed.error.issues.map((i) => `${i.path.join(".") || "(root)"}: ${i.message}`) };
@@ -54,8 +55,11 @@ export function checkTeacher(data: unknown): { ok: true; script: TeacherScript }
       if (wordsOf(sentence).length > SPOKEN.maxSentenceWords) errors.push(`beats.${i}.say: a sentence is over ${SPOKEN.maxSentenceWords} words. Break it up.`);
     }
   });
-  if (script.challengeBeat >= script.beats.length - 1) errors.push("challengeBeat: at least one beat (the recap) must follow it");
-  else if (script.challengeBeat < Math.floor(script.beats.length * 0.6)) errors.push("challengeBeat: the challenge belongs near the end, about 85% of the way in");
+  const executable = EXECUTABLE_LANGUAGES.has(request?.language ?? "javascript");
+  if (executable && (!script.challenge || script.challengeBeat === undefined)) errors.push("challenge: executable lessons need one auto-checked learner challenge");
+  if (!executable && (script.challenge || script.challengeBeat !== undefined)) errors.push("challenge: non-executable language walkthroughs use a pause-and-try task without auto-checking");
+  if (script.challengeBeat !== undefined && script.challengeBeat >= script.beats.length - 1) errors.push("challengeBeat: at least one beat (the recap) must follow it");
+  else if (script.challengeBeat !== undefined && script.challengeBeat < Math.floor(script.beats.length * 0.6)) errors.push("challengeBeat: the challenge belongs near the end, about 85% of the way in");
   return errors.length ? { ok: false, errors } : { ok: true, script };
 }
 
@@ -69,10 +73,13 @@ const parseJson = (reply: string): { ok: true; data: unknown } | { ok: false; er
 
 /** Pass 1. */
 export async function writeTeacherScript(request: Request, session: Session, report: (m: string) => void = () => {}): Promise<TeacherScript> {
-  let message = `Write a lesson.\nTopic: ${request.topic}\nLevel: ${request.level}\nProgramming language: ${request.language}`;
+  const mode = EXECUTABLE_LANGUAGES.has(request.language)
+    ? "Include one runnable code demo and one auto-checked challenge."
+    : "Create a narrated code walkthrough. Do not include run actions or an auto-checked challenge; end with a spoken pause-and-try task.";
+  let message = `Write a lesson.\nTopic: ${request.topic}\nLevel: ${request.level}\nProgramming language: ${request.language}\n${mode}`;
   for (let attempt = 0; ; attempt++) {
     const json = parseJson(await session(message));
-    const checked = json.ok ? checkTeacher(json.data) : { ok: false as const, errors: [json.error] };
+    const checked = json.ok ? checkTeacher(json.data, request) : { ok: false as const, errors: [json.error] };
     if (checked.ok) return checked.script;
     const list = checked.errors.slice(0, 20).map((e) => `- ${e}`).join("\n");
     if (attempt === MAX_ATTEMPTS) throw new Error(`The teacher script was rejected ${attempt + 1} times:\n${list}`);
@@ -112,8 +119,15 @@ export function checkDirected(
     });
   }
   const challenges = lesson.beats.flatMap((b, i) => b.actions.filter((a) => a.do === "challenge").map(() => i));
-  if (challenges.length !== 1 || challenges[0] !== teacher.challengeBeat) {
-    errors.push(`There must be exactly one challenge action, in beat ${teacher.challengeBeat + 1}.`);
+  if (EXECUTABLE_LANGUAGES.has(request.language)) {
+    if (challenges.length !== 1 || challenges[0] !== teacher.challengeBeat) {
+      errors.push(`There must be exactly one challenge action, in beat ${(teacher.challengeBeat ?? 0) + 1}.`);
+    }
+  } else if (challenges.length > 0) {
+    errors.push("Non-executable language walkthroughs must not include auto-checked challenge actions.");
+  }
+  if (!EXECUTABLE_LANGUAGES.has(request.language) && lesson.beats.some((beat) => beat.actions.some((action) => action.do === "run"))) {
+    errors.push("Non-executable language walkthroughs must not include run actions.");
   }
   return errors.length ? { ok: false, errors } : { ok: true, lesson };
 }

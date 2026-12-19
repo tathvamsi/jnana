@@ -1,0 +1,23 @@
+{
+  "id": "learn-python-python-interview-portfolio",
+  "title": "Practice: Python interviews and portfolio",
+  "kind": "practice",
+  "summary": "Explain Python behavior and backend decisions, solve realistic tasks, and present evidence from a deployed project.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Explain Python behavior and backend decisions, solve realistic tasks, and present evidence from a deployed project.",
+    "Apply identity, mutation, copy to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "Portfolio walkthrough and interview practice plan",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk.",
+  "lessons": [
+    "learn-python-python-interview-portfolio-1",
+    "learn-python-python-interview-portfolio-2",
+    "learn-python-python-interview-portfolio-3"
+  ]
+}

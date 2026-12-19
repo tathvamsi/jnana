@@ -1,0 +1,24 @@
+{
+  "id": "learn-cpp-task-planner",
+  "title": "Project: Task planner",
+  "kind": "project",
+  "summary": "Build a command-line task planner with clear types, status updates, and saved data.",
+  "lessons": [
+    "learn-cpp-task-planner-1",
+    "learn-cpp-task-planner-2",
+    "learn-cpp-task-planner-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-cpp-task-planner",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Build a command-line task planner with clear types, status updates, and saved data.",
+    "Apply class design, enum, invariants to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Task planner",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics."
+}

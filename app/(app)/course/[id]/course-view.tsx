@@ -22,6 +22,8 @@ interface Meta {
   title: string;
   tech: string;
   level: string;
+  progression?: string;
+  jobReadyMilestone?: string;
   hours: number;
   whoItsFor: string;
   build: string[];
@@ -58,8 +60,8 @@ export function CourseView({ course, plan, ready }: { course: Meta; plan: Plan; 
     <PageFrame title={course.title} width={1000}>
       <VStack gap={8}>
         <Link href="/courses">← All courses</Link>
-        <HStack gap={2} wrap="wrap"><Badge variant="info" label={course.level} /><Badge variant="teal" label={course.tech} /><Badge variant="green" label="free" /></HStack>
-        <Grid columns={{ minWidth: 300 }} gap={6}>
+        <HStack gap={2} wrap="wrap"><Badge variant="info" label={course.level} /><Badge variant="teal" label={course.tech} />{course.progression && <Badge variant="neutral" label={course.progression} />}<Badge variant="neutral" label="free" /></HStack>
+        <Grid columns={{ minWidth: 260 }} gap={6}>
           <VStack gap={2} as="ul" aria-label="Course facts">
             {facts.map(([big, small]) => <HStack as="li" key={small} gap={2} align="center"><Text weight="semibold">{big}</Text><Text type="supporting" color="secondary">{small}</Text></HStack>)}
           </VStack>
@@ -76,7 +78,7 @@ export function CourseView({ course, plan, ready }: { course: Meta; plan: Plan; 
           </Card>
         </Grid>
 
-        <Grid columns={{ minWidth: 300 }} gap={6}>
+        <Grid columns={{ minWidth: 260 }} gap={6}>
           <VStack gap={2}><Eyebrow>WHO IT&apos;S FOR</Eyebrow><Text type="large">{course.whoItsFor}</Text></VStack>
           <VStack gap={2}><Eyebrow>WHAT YOU&apos;LL BUILD</Eyebrow><Bullets items={course.build} /></VStack>
         </Grid>
@@ -98,27 +100,50 @@ export function CourseView({ course, plan, ready }: { course: Meta; plan: Plan; 
                     <HStack justify="between" align="center" gap={3} width="100%">
                       <HStack gap={3} align="center">
                         <Text color="secondary" hasTabularNumbers>{String(index + 1).padStart(2, "0")}</Text>
-                        <VStack gap={0.5}><Text weight="semibold">{module.title.replace(/^(Project|Practice): /, "")}</Text><Text type="supporting" color="secondary">{module.kind === "project" ? "Project" : "Practice"} · {min} min</Text></VStack>
+                        <VStack gap={0.5}><Text weight="semibold">{module.title.replace(/^(Project|Practice): /, "")}</Text><Text type="supporting" color="secondary">{module.stage ? `${module.stage} · ` : ""}{module.kind === "project" ? "Project" : "Practice"} · {min} min</Text></VStack>
                       </HStack>
                       <Text type="supporting" color="secondary" aria-label={`${mp.done} of ${mp.total} lessons done`}>{mp.done}/{mp.total}</Text>
                     </HStack>
                   }
                 >
-                  <VStack gap={1} as="ol">
+                  <VStack gap={3}>
+                    <VStack gap={2}>
+                      <Text color="secondary">{module.summary}</Text>
+                      {module.learningObjectives?.map((objective) => <Text key={objective} type="supporting" color="secondary">✓ {objective}</Text>)}
+                      {module.portfolioArtifact && <Text type="supporting" color="secondary">Portfolio artifact: {module.portfolioArtifact}</Text>}
+                      {module.assessment && <Text type="supporting" color="secondary">Done when: {module.assessment}</Text>}
+                    </VStack>
+                    <VStack gap={1} as="ol">
                     {module.lessons.map((lesson) => {
                       const done = journey.lessons[lesson.id] === "done";
                       const open = available.has(lesson.id);
-                      const row = (
+                      return <li key={lesson.id}>
+                        <VStack gap={2}>
                         <HStack gap={3} align="center" justify="between" width="100%">
                           <HStack gap={3} align="center">
                             <Text color={done ? "accent" : "secondary"} aria-label={done ? "Completed" : "Not completed"}>{done ? "✓" : "○"}</Text>
-                            <VStack gap={0.5}><Text weight="semibold">{lesson.title}</Text><Text type="supporting" color="secondary">{open ? lesson.summary : "Coming soon"}</Text></VStack>
+                            <VStack gap={0.5}>{open ? <Link href={`/lesson/${lesson.id}`}><Text weight="semibold">{lesson.title}</Text></Link> : <Text weight="semibold">{lesson.title}</Text>}<Text type="supporting" color="secondary">{lesson.summary}</Text></VStack>
                           </HStack>
-                          <Text type="supporting" color="secondary">{minutes(lesson.durationSec)} min</Text>
+                          <VStack gap={0.5} align="end"><Text type="supporting" color="secondary">{minutes(lesson.durationSec)} min</Text>{!open && <Text type="label" color="secondary">Coming soon</Text>}</VStack>
                         </HStack>
-                      );
-                      return <li key={lesson.id}>{open ? <Link href={`/lesson/${lesson.id}`}>{row}</Link> : row}</li>;
+                        {lesson.teachingPlan && <details>
+                          <summary>Teaching and video plan</summary>
+                          <VStack gap={2}>
+                            <Text><strong>Goal:</strong> {lesson.teachingPlan.objective}</Text>
+                            <Text color="secondary"><strong>Before this lesson:</strong> {lesson.teachingPlan.priorKnowledge.join("; ") || "No prior programming knowledge required."}</Text>
+                            <Text color="secondary"><strong>Worked example:</strong> {lesson.teachingPlan.workedExample}</Text>
+                            <Text color="secondary"><strong>Guided practice:</strong> {lesson.teachingPlan.guidedPractice}</Text>
+                            <Text color="secondary"><strong>Common mistake:</strong> {lesson.teachingPlan.commonMistake}</Text>
+                            <Text color="secondary"><strong>Success check:</strong> {lesson.teachingPlan.successCriteria.join("; ")}</Text>
+                            {lesson.videoPlan && <VStack gap={1} as="ol" aria-label={`Video sequence for ${lesson.title}`}>
+                              {lesson.videoPlan.map((beat) => <li key={`${beat.startSec}-${beat.section}`}><Text color="secondary"><strong>{String(Math.floor(beat.startSec / 60)).padStart(2, "0")}:{String(beat.startSec % 60).padStart(2, "0")} · {beat.section}.</strong> {beat.visual} {beat.narrationGoal} Learner: {beat.learnerAction}</Text></li>)}
+                            </VStack>}
+                          </VStack>
+                        </details>}
+                        </VStack>
+                      </li>;
                     })}
+                    </VStack>
                   </VStack>
                 </Collapsible>
               );
@@ -126,7 +151,7 @@ export function CourseView({ course, plan, ready }: { course: Meta; plan: Plan; 
           </CollapsibleGroup>
         </VStack>
 
-        <Grid columns={{ minWidth: 300 }} gap={6}>
+        <Grid columns={{ minWidth: 260 }} gap={6}>
           <VStack gap={2}><Eyebrow>LEARNING OBJECTIVES</Eyebrow><Bullets items={course.objectives} /></VStack>
           <VStack gap={2}>
             <Eyebrow>PREREQUISITES</Eyebrow>
@@ -134,9 +159,11 @@ export function CourseView({ course, plan, ready }: { course: Meta; plan: Plan; 
           </VStack>
         </Grid>
 
+        {course.jobReadyMilestone && <Card><VStack gap={2}><Eyebrow>JOB-READY MILESTONE</Eyebrow><Text type="large">{course.jobReadyMilestone}</Text></VStack></Card>}
+
         <Card>
           <HStack gap={4} align="start">
-            <Avatar name="Jnana AI" size="lg" tooltip={false} />
+            <Avatar name="CodeScrim AI" size="lg" tooltip={false} />
             <VStack gap={1}><Eyebrow>YOUR NARRATOR</Eyebrow><Heading level={3}>An AI teacher, with the code on screen</Heading><Text color="secondary">Every scrim is written by AI from a reviewed plan, voiced by open-source text to speech, and its challenges are run before it is published. Reviewed for {course.techVersion} on {reviewed}.</Text></VStack>
           </HStack>
         </Card>

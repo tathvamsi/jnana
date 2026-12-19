@@ -1,0 +1,24 @@
+{
+  "id": "learn-c-terminal-calculator",
+  "title": "Project: Terminal calculator",
+  "kind": "project",
+  "summary": "Set up a small C program and build a calculator that validates input and handles common arithmetic.",
+  "lessons": [
+    "learn-c-terminal-calculator-1",
+    "learn-c-terminal-calculator-2",
+    "learn-c-terminal-calculator-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-c-terminal-calculator",
+  "stage": "beginner",
+  "learningObjectives": [
+    "Set up a small C program and build a calculator that validates input and handles common arithmetic.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "Terminal calculator",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit."
+}

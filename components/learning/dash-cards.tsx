@@ -1,7 +1,7 @@
 "use client";
 
-import { Avatar } from "@astryxdesign/core/Avatar";
 import { Badge } from "@astryxdesign/core/Badge";
+import { Avatar } from "@astryxdesign/core/Avatar";
 import { Card } from "@astryxdesign/core/Card";
 import { Heading } from "@astryxdesign/core/Heading";
 import { HStack } from "@astryxdesign/core/HStack";
@@ -9,8 +9,8 @@ import { Link } from "@astryxdesign/core/Link";
 import { ProgressBar } from "@astryxdesign/core/ProgressBar";
 import { Text } from "@astryxdesign/core/Text";
 import { VStack } from "@astryxdesign/core/VStack";
-import { CodePreview } from "@/components/jnana/code-preview";
-import { TechMark, techStyle } from "@/components/jnana/tech-mark";
+import { CodePreview } from "@/components/codescrim/code-preview";
+import { TechMark } from "@/components/codescrim/tech-mark";
 import { useNow } from "@/components/learning/use-now";
 import { Icon, type IconName } from "@/components/shell/icons";
 import type { ScrimCard } from "@/lib/learn/catalog";
@@ -18,7 +18,7 @@ import type { Entry } from "@/lib/learn/dashboard-items";
 import { timeAgo } from "@/lib/learn/time-ago";
 import { courseProgress, nextLesson, type Journey } from "@/lib/player/journey";
 import styles from "./dash.module.css";
-import jnana from "@/components/jnana/jnana.module.css";
+import codescrim from "@/components/codescrim/codescrim.module.css";
 
 type CourseEntry = Extract<Entry, { kind: "course" }>;
 
@@ -40,20 +40,20 @@ export function DashCourseCard({ entry, journey, testId = "dash-card" }: { entry
     <div className={styles.lift}>
       <Card padding={0}>
         <VStack gap={0} className={styles.cardBody} as="article" data-testid={testId}>
-          <div className={jnana.band} style={techStyle(card.topic)}>
-            <div className={jnana.bandTop}>
-              <TechMark topic={card.topic} />
+          <div className={codescrim.band}>
+            <div className={codescrim.bandTop}>
+              <TechMark topic={card.topic} neutral />
               <HStack gap={1} wrap="wrap" justify="end">
-                <Badge variant="green" label="FREE" />
+                <Badge variant="neutral" label="FREE" />
                 {card.tags.includes("new") && <Badge variant="info" label="NEW" />}
-                {card.tags.includes("hot") && <Badge variant="orange" label="HOT" />}
+                {card.tags.includes("hot") && <Badge variant="pink" label="HOT" />}
               </HStack>
             </div>
-            <Heading level={3} className={jnana.bandTitle}>
+            <Heading level={3} className={codescrim.bandTitle}>
               <Link href={`/course/${card.id}`} color="primary" type="inherit" weight="semibold" className={styles.stretch}>{card.title}</Link>
             </Heading>
           </div>
-          <VStack gap={3} padding={4}>
+          <VStack gap={3} padding={4} className={styles.cardDetails}>
             <Text color="secondary" maxLines={3} className={styles.blurb}>{card.blurb}</Text>
             <HStack gap={4} align="center" wrap="wrap" aria-label="Course facts" role="list">
               <Fact icon="layers">{`${card.modules} modules`}</Fact>
@@ -64,24 +64,23 @@ export function DashCourseCard({ entry, journey, testId = "dash-card" }: { entry
               <ProgressBar label={`${card.title} progress`} isLabelHidden value={progress.percent} />
               {started ? <Text type="supporting" weight="semibold" color="accent">{progress.percent}% complete</Text> : <Text type="supporting" color="secondary">Not started</Text>}
             </VStack>
-            <HStack gap={2} align="center" justify="between">
-              {started && next ? (
-                playable ? (
-                  <Link href={`/lesson/${next.id}`} className={`${styles.chip} ${styles.raised}`} color="accent" hasUnderline={false}>
-                    <Icon name="play" size={12} />
-                    <span>Continue learning</span>
-                    <span className={styles.chipLesson}>{next.title}</span>
-                  </Link>
+            {started && (
+              <HStack gap={2} align="center" justify="between">
+                {next ? (
+                  playable ? (
+                    <Link href={`/lesson/${next.id}`} className={`${styles.chip} ${styles.raised}`} color="accent" hasUnderline={false}>
+                      <Icon name="play" size={12} />
+                      <span>Continue learning</span>
+                      <span className={styles.chipLesson}>{next.title}</span>
+                    </Link>
+                  ) : (
+                    <Badge variant="neutral" label={`${next.title} · soon`} />
+                  )
                 ) : (
-                  <Badge variant="neutral" label={`${next.title} · soon`} />
-                )
-              ) : started ? (
-                <Text type="supporting" color="secondary">All lessons finished</Text>
-              ) : (
-                <span />
-              )}
-              <Avatar name="Jnana AI" size="sm" tooltip="Narrated by Jnana AI" />
-            </HStack>
+                  <Text type="supporting" color="secondary">All lessons finished</Text>
+                )}
+              </HStack>
+            )}
           </VStack>
         </VStack>
       </Card>
@@ -97,7 +96,7 @@ export function DashScrimCard({ scrim, testId = "dash-card" }: { scrim: ScrimCar
       <Card padding={0}>
         <VStack gap={0} as="article" className={styles.cardBody} data-testid={testId}>
           <CodePreview lines={scrim.code} href={`/lesson/${scrim.id}`} label={`Code preview for ${scrim.title}`} file={scrim.file} />
-          <VStack gap={2} padding={4}>
+          <VStack gap={2} padding={4} className={styles.cardDetails}>
             <HStack justify="between" align="start" gap={3}>
               <Heading level={3} className={styles.clamp}>
                 <Link href={`/lesson/${scrim.id}`} color="primary" type="inherit" weight="semibold" className={styles.stretch}>{scrim.title}</Link>

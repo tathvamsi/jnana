@@ -1,6 +1,6 @@
 import { InfoCard, InfoGrid, PageFrame } from "@/components/learning/page-frame";
 
-export const metadata = { title: "Roadmap · Jnana" };
+export const metadata = { title: "Roadmap · CodeScrim" };
 
 const items = [
   ["Now", "info", "Learn JavaScript", "The first course. Lessons are voiced and published one at a time."],

@@ -1,0 +1,24 @@
+{
+  "id": "professional-skills-for-developers-delivery-portfolio-capstone",
+  "title": "Capstone: End-to-end delivery portfolio",
+  "kind": "project",
+  "summary": "Turn a real or realistic project into a complete delivery record with a working demo and transparent evidence.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Turn a real or realistic project into a complete delivery record with a working demo and transparent evidence.",
+    "Apply audience, problem statement, outcome to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "Working project, case study, demo, and release record",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data.",
+  "lessons": [
+    "professional-skills-for-developers-delivery-portfolio-capstone-1",
+    "professional-skills-for-developers-delivery-portfolio-capstone-2",
+    "professional-skills-for-developers-delivery-portfolio-capstone-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/professional-skills-for-developers-delivery-portfolio-capstone"
+}

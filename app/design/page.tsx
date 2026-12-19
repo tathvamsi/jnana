@@ -1,7 +1,7 @@
-import { NilaShowcase } from "./nila-showcase";
+import { SignalShowcase } from "./signal-showcase";
 
-export const metadata = { title: "Nila · Jnana design system" };
+export const metadata = { title: "Signal · CodeScrim design system" };
 
 export default function DesignPage() {
-  return <NilaShowcase />;
+  return <SignalShowcase />;
 }

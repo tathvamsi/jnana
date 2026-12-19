@@ -1,0 +1,43 @@
+{
+  "id": "learn-java",
+  "title": "Learn Java: From Basics to Applications",
+  "tech": "Java",
+  "level": "beginner",
+  "estimatedHours": 160,
+  "whoItsFor": "Beginners who want a structured introduction to Java, object-oriented programming, and practical application patterns.",
+  "whatYoullBuild": [
+    "A console banking ledger",
+    "A library catalog",
+    "A personal task planner",
+    "Database-backed API with documented endpoints and integration tests",
+    "Container-ready service with CI, migrations, API docs, health checks, and runbook"
+  ],
+  "learningObjectives": [
+    "Compile and run Java programs",
+    "Use control flow, collections, and methods",
+    "Design classes with clear responsibilities",
+    "Handle exceptions and organise a small application",
+    "Progress through beginner, intermediate, advanced, and job-ready stages",
+    "Build portfolio artifacts and explain decisions with tests and evidence"
+  ],
+  "prerequisites": [],
+  "modules": [
+    "learn-java-banking-ledger",
+    "learn-java-control-flow-methods",
+    "learn-java-library-catalog",
+    "learn-java-interfaces-exceptions",
+    "learn-java-personal-task-planner",
+    "learn-java-testing-clean-java",
+    "learn-java-java-spring-rest",
+    "learn-java-java-security-concurrency",
+    "learn-java-java-deployable-service",
+    "learn-java-java-interview-design"
+  ],
+  "tags": [
+    "new"
+  ],
+  "lastReviewed": "2026-12-19",
+  "techVersion": "Core Java curriculum",
+  "progression": "Zero to advanced · job-ready",
+  "jobReadyMilestone": "Deliver a tested Java backend with REST, SQL persistence, validation, security boundaries, CI, and operational documentation."
+}

@@ -21,11 +21,11 @@ const pages = [
 async function open(page: Page, theme: "dark" | "light", path: string, heading: string) {
   await page.addInitScript((t) => {
     if (window !== window.top) return;
-    localStorage.setItem("jnana-theme", t);
+    localStorage.setItem("codescrim-theme", t);
     // Fixed progress, so that the pages never change between runs.
-    localStorage.setItem("jnana:profile", JSON.stringify({ xp: 240, streak: 7, lastDay: new Date().toLocaleDateString("en-CA"), awarded: [] }));
+    localStorage.setItem("codescrim:profile", JSON.stringify({ xp: 240, streak: 7, lastDay: new Date().toLocaleDateString("en-CA"), awarded: [] }));
     localStorage.setItem(
-      "jnana:journey",
+      "codescrim:journey",
       JSON.stringify({ lessons: { "js-hello-world": "done", "js-variables": "started" }, last: "js-variables", order: ["js-hello-world", "js-variables"] }),
     );
   }, theme);

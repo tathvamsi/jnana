@@ -1,0 +1,150 @@
+{
+  "title": "Short-circuiting and default values",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "Imagine you're building the guessing game. A player skips typing their name. Your code tries to use that name anyway, and everything stops. Today you'll give the game safe fallbacks so it keeps running.",
+      "show": "Open index.js. It is empty.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Let's start the long way. First we make a box called player name and leave it empty.",
+      "show": "Add to index.js: let playerName = '';",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "Next we make a box called welcome. If the name's empty, we say hello player. Otherwise we use the name they typed. Then we print it with console dot log.",
+      "show": "Add to index.js:\nlet welcome = playerName === '' ? 'Hello, player!' : 'Hello, ' + playerName + '!;\nconsole.log(welcome);",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Guess what this prints.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "It prints hello player. That works, but it takes several lines just to say hello.",
+      "show": "Replace the welcome lines in index.js with: let welcome = 'Hello, ' + (playerName || 'player') + '!';",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "The or symbol checks the first part. If it's empty, it uses the backup word player.",
+      "show": "Add console dot log welcome below that line.",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "Guess what this prints now.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Still hello player. The backup works. But now watch what happens with a score of zero. We make a box called score set to zero. Then we make show score, falling back to ten if score's missing.",
+      "show": "Add to index.js:\nlet score = 0;\nlet showScore = score || 10;",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Guess what show score prints.",
+      "show": "Add console dot log show score then run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "It prints ten. Zero counts as missing, so we lost the actual score. Oops. Not what we wanted.",
+      "show": "Replace || with ?? in the show score line.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Two question marks only fall back when the value is truly missing or null.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Now it prints zero. Much better.",
+      "show": "No code change.",
+      "pauseAfterMs": 500
+    },
+    {
+      "say": "Next is the and symbol. We make a box called ready. It checks the name and the score together.",
+      "show": "Add to index.js:\nlet ready = playerName !== '' && score > 0;\nconsole.log(ready);",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Guess what ready prints.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "It prints false. Because the name is empty, the second check never runs. That is short-circuiting.",
+      "show": "No code change.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Last tool is optional chaining. We make a box called game set to null. Then we try to read a clue from it without crashing.",
+      "show": "Add to index.js:\nlet game = null;\nconsole.log(game?.clue);",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Guess what this prints.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "It prints undefined. Optional chaining stops early instead of throwing an error. Those are all four tools.",
+      "show": "No code change.",
+      "pauseAfterMs": 600
+    },
+    {
+      "say": "Your turn. Clear the file. Write player name, welcome, score, show score, ready, game, and clue. Print the four results. pause here",
+      "show": "Clear index.js. Type these comments:\n// Your turn.\n// Make a box called playerName and set it to an empty string.\n// Make a box called welcome that says 'Hello, player!' when playerName is empty,\n// and uses playerName otherwise. Use ||.\n// Make a box called score and set it to 0.\n// Make a box called showScore that shows 0 when score is 0, and 10 when score is missing.\n// Use ??.\n// Make a box called ready that is true only when playerName is not empty and score\n// is greater than 0. Use &&.\n// Make a box called game and set it to null.\n// Make a box called clue that reads game.clue safely. Use ?..\n// Print welcome, showScore, ready, and clue.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Here's how I'd do it.",
+      "show": "Replace the comments with this solution:\nlet playerName = '';\nlet welcome = 'Hello, ' + (playerName || 'player') + '!;\nlet score = 0;\nlet showScore = score ?? 10;\nlet ready = playerName !== '' && score > 0;\nlet game = null;\nlet clue = game?.clue;\nconsole.log(welcome);\nconsole.log(showScore);\nconsole.log(ready);\nconsole.log(clue);",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "You learned to give fallbacks, stop early, and read missing data safely. Next lesson is for loops. That will let you repeat code, like asking the player to guess again and again.",
+      "show": "No code change.",
+      "pauseAfterMs": 800
+    }
+  ],
+  "concepts": [
+    "default values",
+    "short-circuiting",
+    "optional chaining"
+  ],
+  "challengeBeat": 18,
+  "challenge": {
+    "prompt": "Make a box called playerName and set it to an empty string. Make a box called welcome that says Hello, player! when playerName is empty, and uses playerName otherwise. Use ||. Make a box called score and set it to 0. Make a box called showScore that shows 0 when score is 0, and 10 when score is missing. Use ??. Make a box called ready that is true only when playerName is not empty and score is greater than 0. Use &&. Make a box called game and set it to null. Make a box called clue that reads game.clue safely. Use ?.. Print welcome, showScore, ready, and clue.",
+    "hint": "Start with the fallbacks, then add the checks.",
+    "solution": [
+      {
+        "path": "index.js",
+        "content": "let playerName = '';\nlet welcome = 'Hello, ' + (playerName || 'player') + '!;\nlet score = 0;\nlet showScore = score ?? 10;\nlet ready = playerName !== '' && score > 0;\nlet game = null;\nlet clue = game?.clue;\nconsole.log(welcome);\nconsole.log(showScore);\nconsole.log(ready);\nconsole.log(clue);"
+      }
+    ],
+    "tests": [
+      {
+        "description": "prints the right greeting",
+        "assert": "logs.includes('Hello, player!')"
+      },
+      {
+        "description": "showScore handles zero correctly",
+        "assert": "showScore === 0"
+      },
+      {
+        "description": "ready is false when name is empty",
+        "assert": "ready === false"
+      },
+      {
+        "description": "clue is undefined for a null game",
+        "assert": "clue === undefined"
+      }
+    ]
+  }
+}

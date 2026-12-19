@@ -3,7 +3,7 @@
   "title": "Project: a word toolkit",
   "kind": "project",
   "summary": "Build small reusable functions that work on words.",
-  "projectDemoUrl": "https://jnana.example/demos/word-toolkit",
+  "projectDemoUrl": "https://codescrim.example/demos/word-toolkit",
   "lessons": [
     "javascript-functions",
     "js-function-defaults",

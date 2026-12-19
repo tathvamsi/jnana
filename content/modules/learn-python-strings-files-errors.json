@@ -1,0 +1,23 @@
+{
+  "id": "learn-python-strings-files-errors",
+  "title": "Practice: strings, files, and errors",
+  "kind": "practice",
+  "summary": "Handle text and files carefully while making failures useful and understandable.",
+  "lessons": [
+    "learn-python-strings-files-errors-1",
+    "learn-python-strings-files-errors-2",
+    "learn-python-strings-files-errors-3"
+  ],
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Handle text and files carefully while making failures useful and understandable.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "strings, files, and errors",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk."
+}

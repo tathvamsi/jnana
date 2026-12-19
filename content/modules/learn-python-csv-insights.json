@@ -1,0 +1,24 @@
+{
+  "id": "learn-python-csv-insights",
+  "title": "Project: CSV insights report",
+  "kind": "project",
+  "summary": "Read a small CSV dataset and produce a useful summary with lists and dictionaries.",
+  "lessons": [
+    "learn-python-csv-insights-1",
+    "learn-python-csv-insights-2",
+    "learn-python-csv-insights-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-python-csv-insights",
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Read a small CSV dataset and produce a useful summary with lists and dictionaries.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "CSV insights report",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk."
+}

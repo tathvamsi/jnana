@@ -12,9 +12,9 @@ for (const [name, size] of Object.entries(sizes)) {
         await page.setViewportSize(size);
         await page.addInitScript(([t, j]) => {
           if (window !== window.top) return;
-          localStorage.setItem("jnana-theme", t as string);
-          localStorage.setItem("jnana:onboarding", JSON.stringify({ dismissed: true }));
-          if (j) localStorage.setItem("jnana:journey", j as string);
+          localStorage.setItem("codescrim-theme", t as string);
+          localStorage.setItem("codescrim:onboarding", JSON.stringify({ dismissed: true }));
+          if (j) localStorage.setItem("codescrim:journey", j as string);
         }, [theme, state === "with progress" ? JSON.stringify(STARTED) : ""]);
         await page.goto(state === "with progress" ? "/dashboard" : "/dashboard?tab=completed");
         await expect(page.getByRole("tablist")).toBeVisible();

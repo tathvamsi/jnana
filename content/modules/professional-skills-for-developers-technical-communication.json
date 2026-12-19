@@ -1,0 +1,23 @@
+{
+  "id": "professional-skills-for-developers-technical-communication",
+  "title": "Practice: Technical communication",
+  "kind": "practice",
+  "summary": "Write clear async updates, useful documentation, and constructive feedback.",
+  "lessons": [
+    "professional-skills-for-developers-technical-communication-1",
+    "professional-skills-for-developers-technical-communication-2",
+    "professional-skills-for-developers-technical-communication-3"
+  ],
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Write clear async updates, useful documentation, and constructive feedback.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "Technical communication",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data."
+}

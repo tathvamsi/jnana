@@ -1,0 +1,24 @@
+{
+  "id": "learn-java-java-deployable-service",
+  "title": "Capstone: Deployable Java backend",
+  "kind": "project",
+  "summary": "Ship a service with migrations, API documentation, automated verification, health signals, and repeatable release.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Ship a service with migrations, API documentation, automated verification, health signals, and repeatable release.",
+    "Apply API version, DTO, domain boundary to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "Container-ready service with CI, migrations, API docs, health checks, and runbook",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Keep responsibilities clear, validate trust boundaries, preserve useful errors, and test behavior rather than framework internals.",
+  "lessons": [
+    "learn-java-java-deployable-service-1",
+    "learn-java-java-deployable-service-2",
+    "learn-java-java-deployable-service-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-java-java-deployable-service"
+}

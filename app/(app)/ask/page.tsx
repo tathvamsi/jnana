@@ -1,6 +1,6 @@
 import { InfoCard, InfoGrid, PageFrame } from "@/components/learning/page-frame";
 
-export const metadata = { title: "Ask AI · Jnana" };
+export const metadata = { title: "Ask AI · CodeScrim" };
 
 export default function AskPage() {
   return (

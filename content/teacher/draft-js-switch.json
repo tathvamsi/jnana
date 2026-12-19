@@ -1,0 +1,120 @@
+{
+  "title": "Switch and the ternary operator",
+  "files": [
+    {
+      "path": "index.js",
+      "content": ""
+    }
+  ],
+  "beats": [
+    {
+      "say": "In our guessing game, you can pick a difficulty: easy, medium, or hard. Each one gives you a different number of lives. Let's set that up cleanly.",
+      "show": "Open the preview pane.",
+      "pauseAfterMs": 700
+    },
+    {
+      "say": "Here is the long way with if and else if. It works, but it is wordy.",
+      "show": "Type this into index.js:\n\nlet level = \"medium\";\nlet lives;\n\nif (level === \"easy\") {\n  lives = 10;\n} else if (level === \"medium\") {\n  lives = 5;\n} else {\n  lives = 3;\n}\n\nconsole.log(\"You get \" + lives + \" lives.\");",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Guess what it prints for medium.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "It prints You get 5 lives. That works, but we compare level three times. Switch checks one value once, then matches a case.",
+      "show": "Point at level in the if chain.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Let's write the same logic with switch.",
+      "show": "Replace the code with:\n\nlet level = \"medium\";\nlet lives;\n\nswitch (level) {\n  case \"easy\":\n    lives = 10;\n    break;\n  case \"medium\":\n    lives = 5;\n    break;\n  default:\n    lives = 3;\n}\n\nconsole.log(\"You get \" + lives + \" lives.\");",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Guess what it prints for medium.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Same answer, less repetition. Each case ends with break so it stops there.",
+      "show": "Highlight the break statements.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Now watch what happens if I forget break on easy, and set level to easy.",
+      "show": "Change level to easy, and remove the break after the easy case:\n\nlet level = \"easy\";\nlet lives;\n\nswitch (level) {\n  case \"easy\":\n    lives = 10;\n  case \"medium\":\n    lives = 5;\n    break;\n  default:\n    lives = 3;\n}\n\nconsole.log(\"You get \" + lives + \" lives.\");",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Guess what prints.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Oops. Not what we wanted. Without break, switch keeps falling through to the next case.",
+      "show": "Point at the missing break statement.",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Adding break back stops at easy. Let's fix it.",
+      "show": "Add the break back. Level stays easy:\n\nlet level = \"easy\";\nlet lives;\n\nswitch (level) {\n  case \"easy\":\n    lives = 10;\n    break;\n  case \"medium\":\n    lives = 5;\n    break;\n  default:\n    lives = 3;\n}\n\nconsole.log(\"You get \" + lives + \" lives.\");",
+      "pauseAfterMs": 800
+    },
+    {
+      "say": "Guess what prints now.",
+      "show": "Run index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Switch is great for three or more choices. But sometimes you only have two. Like whether the game is over. The ternary operator picks one of two values in one line. Guess what this prints.",
+      "show": "Replace the code with:\n\nlet gameOver = true;\nlet status = gameOver ? \"Game over\" : \"Keep playing\";\nconsole.log(status);\nRun index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Now flip game over to false. Guess what prints.",
+      "show": "Change true to false.\nRun index.js.",
+      "pauseAfterMs": 1000
+    },
+    {
+      "say": "Your turn. Use switch to set lives. Easy gets ten, medium gets five, anything else gets three. Then use a ternary for message. You win if guess equals secret, otherwise Try again. Log both, then pause here.",
+      "show": "Clear index.js. Type these lines:\n\nlet difficulty = \"hard\";\nlet guess = 7;\nlet secret = 7;\nlet lives;\nlet message;\n\n// Your turn:\n// - Set lives with a switch: easy is 10, medium is 5, anything else is 3.\n// - Set message with a ternary: \"You win\" if guess equals secret, else \"Try again\".\n// - Log lives, then message.",
+      "pauseAfterMs": 1200
+    },
+    {
+      "say": "Here is how I would do it. Switch handles the difficulty. Ternary handles the win. You learned switch for many cases and ternary for two. Next lesson is Short-circuiting and default values. It will let you set a fallback when a value is missing.",
+      "show": "Type the solution:\n\nlet difficulty = \"hard\";\nlet guess = 7;\nlet secret = 7;\nlet lives;\nlet message;\n\nswitch (difficulty) {\n  case \"easy\":\n    lives = 10;\n    break;\n  case \"medium\":\n    lives = 5;\n    break;\n  default:\n    lives = 3;\n}\n\nmessage = guess === secret ? \"You win\" : \"Try again\";\n\nconsole.log(lives);\nconsole.log(message);\nRun index.js.",
+      "pauseAfterMs": 1000
+    }
+  ],
+  "concepts": [
+    "switch",
+    "ternary"
+  ],
+  "challengeBeat": 14,
+  "challenge": {
+    "prompt": "Use switch to set lives based on difficulty. Easy gets ten lives, medium gets five, anything else gets three. Then use a ternary to set message to You win if guess equals secret, otherwise Try again. Log lives, then message.",
+    "hint": "Start with the switch on difficulty, then add the ternary for message.",
+    "solution": [
+      {
+        "path": "index.js",
+        "content": "let difficulty = \"hard\";\nlet guess = 7;\nlet secret = 7;\nlet lives;\nlet message;\n\nswitch (difficulty) {\n  case \"easy\":\n    lives = 10;\n    break;\n  case \"medium\":\n    lives = 5;\n    break;\n  default:\n    lives = 3;\n}\n\nmessage = guess === secret ? \"You win\" : \"Try again\";\n\nconsole.log(lives);\nconsole.log(message);"
+      }
+    ],
+    "tests": [
+      {
+        "description": "lives is set correctly for hard difficulty",
+        "assert": "lives === 3"
+      },
+      {
+        "description": "message is set correctly when guess equals secret",
+        "assert": "message === \"You win\""
+      },
+      {
+        "description": "both values are logged",
+        "assert": "logs.includes(3) && logs.includes(\"You win\")"
+      }
+    ]
+  }
+}

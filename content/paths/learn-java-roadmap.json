@@ -1,0 +1,19 @@
+{
+  "id": "learn-java-roadmap",
+  "title": "Java: From Basics to Applications Roadmap",
+  "tagline": "A zero-to-job-ready roadmap through foundations, advanced projects, and professional practice.",
+  "targetRole": "Java programming foundations",
+  "level": "beginner",
+  "estimatedHours": 160,
+  "courses": [
+    "learn-java"
+  ],
+  "outcomes": [
+    "Write Java programs with confidence",
+    "Use collections to organise application data",
+    "Build small object-oriented applications",
+    "Deliver a tested Java backend with REST, SQL persistence, validation, security boundaries, CI, and operational documentation.",
+    "Build and present portfolio evidence across beginner, intermediate, and advanced work."
+  ],
+  "prerequisites": []
+}

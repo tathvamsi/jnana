@@ -1,0 +1,23 @@
+{
+  "id": "learn-cpp-cpp-interview-review",
+  "title": "Practice: C++ interviews and code review",
+  "kind": "practice",
+  "summary": "Explain value semantics, ownership, abstractions, algorithms, and engineering trade-offs with concrete examples.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Explain value semantics, ownership, abstractions, algorithms, and engineering trade-offs with concrete examples.",
+    "Apply RAII, move, destructor to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "Mock interview notebook and review checklist",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics.",
+  "lessons": [
+    "learn-cpp-cpp-interview-review-1",
+    "learn-cpp-cpp-interview-review-2",
+    "learn-cpp-cpp-interview-review-3"
+  ]
+}

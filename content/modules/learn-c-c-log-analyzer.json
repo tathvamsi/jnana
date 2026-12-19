@@ -1,0 +1,24 @@
+{
+  "id": "learn-c-c-log-analyzer",
+  "title": "Capstone: Production log analyzer",
+  "kind": "project",
+  "summary": "Build a robust streaming utility with a documented CLI, modular design, tests, and reproducible builds.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Build a robust streaming utility with a documented CLI, modular design, tests, and reproducible builds.",
+    "Apply arguments, exit status, acceptance criteria to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "CLI log analyzer with tests, CI, sample data, and release notes",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "C does not manage memory or string bounds for you; ownership, lengths, return codes, and error paths must be explicit.",
+  "lessons": [
+    "learn-c-c-log-analyzer-1",
+    "learn-c-c-log-analyzer-2",
+    "learn-c-c-log-analyzer-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-c-c-log-analyzer"
+}

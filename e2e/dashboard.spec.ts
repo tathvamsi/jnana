@@ -10,9 +10,9 @@ const STARTED = { lessons: { "js-hello-world": "done", "js-variables": "started"
 async function seed(page: Page, theme: "dark" | "light", { journey = true }: { journey?: boolean } = {}) {
   await page.addInitScript(([t, j]) => {
     if (window !== window.top) return;
-    localStorage.setItem("jnana-theme", t as string);
-    localStorage.setItem("jnana:profile", JSON.stringify({ xp: 240, streak: 3, lastDay: new Date().toLocaleDateString("en-CA"), awarded: [] }));
-    if (j) localStorage.setItem("jnana:journey", j as string);
+    localStorage.setItem("codescrim-theme", t as string);
+    localStorage.setItem("codescrim:profile", JSON.stringify({ xp: 240, streak: 3, lastDay: new Date().toLocaleDateString("en-CA"), awarded: [] }));
+    if (j) localStorage.setItem("codescrim:journey", j as string);
   }, [theme, journey ? JSON.stringify(STARTED) : ""]);
 }
 
@@ -118,7 +118,7 @@ test.describe("dashboard behaviour", () => {
     const scrim = cards(page).filter({ hasText: "PUBLIC" }).filter({ hasText: "Variables with let and const" });
     await expect(scrim.getByLabel(/Code preview/)).toContainText("let");
     await expect(scrim).toContainText("PUBLIC");
-    await expect(scrim).toContainText("Jnana AI");
+    await expect(scrim).toContainText("CodeScrim AI");
     await expect(scrim.locator("time")).toContainText(/ago|just now/);
     await expect(scrim.getByRole("link", { name: "Variables with let and const", exact: true })).toHaveAttribute("href", "/lesson/js-variables");
   });
@@ -127,7 +127,7 @@ test.describe("dashboard behaviour", () => {
     await seed(page, "dark", { journey: false });
     await page.goto("/");
     await expect(page.getByText("Step 1 of 2")).toBeVisible();
-    await expect(page.getByRole("heading", { name: "How did you find Jnana?" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "How did you find CodeScrim?" })).toBeVisible();
     const card = page.getByRole("region", { name: "Two quick questions" });
     for (const label of ["Friend", "College", "YouTube", "Instagram", "Search", "Other"]) await expect(card.getByRole("button", { name: label, exact: true })).toBeVisible();
     await card.getByRole("button", { name: "YouTube" }).click();
@@ -135,7 +135,7 @@ test.describe("dashboard behaviour", () => {
     for (const label of ["Placements", "College exams", "Freelancing", "Just curious"]) await expect(card.getByRole("button", { name: label })).toBeVisible();
     await card.getByRole("button", { name: "Freelancing" }).click();
     await expect(card).toBeHidden();
-    const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("jnana:onboarding")!));
+    const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("codescrim:onboarding")!));
     expect(saved).toEqual({ source: "YouTube", goal: "Freelancing" });
     await page.reload();
     await expect(card).toBeHidden();

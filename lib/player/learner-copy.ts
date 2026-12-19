@@ -3,7 +3,7 @@ import { createStore } from "./store";
 
 export type LearnerCopy = Readonly<Record<string, string>>;
 
-export const copyKey = (lessonId: string) => `jnana:copy:${lessonId}`;
+export const copyKey = (lessonId: string) => `codescrim:copy:${lessonId}`;
 
 const isCopy = (value: unknown): value is LearnerCopy =>
   typeof value === "object" &&

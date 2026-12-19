@@ -1,6 +1,6 @@
-# Jnana learning website
+# CodeScrim learning website
 
-This is the learner-facing Jnana application. It contains the interactive
+This is the learner-facing CodeScrim application. It contains the interactive
 lesson player, lesson format, example content, lesson generation tooling, and
 browser/unit tests.
 
@@ -56,7 +56,7 @@ questions rise, short sentences land, and the pace follows the punctuation.
 Nothing is sent anywhere.
 
 ```bash
-D=~/.local/share/jnana-kokoro && mkdir -p $D && cd $D
+D=~/.local/share/codescrim-kokoro && mkdir -p $D && cd $D
 uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python kokoro-onnx soundfile
 curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx
 curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin

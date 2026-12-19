@@ -1,0 +1,19 @@
+{
+  "id": "professional-skills-for-developers-roadmap",
+  "title": "Professional Skills for Developers Roadmap",
+  "tagline": "A zero-to-job-ready roadmap through foundations, advanced projects, and professional practice.",
+  "targetRole": "Early-career software developer",
+  "level": "beginner",
+  "estimatedHours": 80,
+  "courses": [
+    "professional-skills-for-developers"
+  ],
+  "outcomes": [
+    "Collaborate through Git and code review",
+    "Communicate technical work clearly",
+    "Present project decisions and debugging process",
+    "Demonstrate a complete delivery cycle: clarify a user problem, make and review a change, test and document it, and present credible evidence.",
+    "Build and present portfolio evidence across beginner, intermediate, and advanced work."
+  ],
+  "prerequisites": []
+}

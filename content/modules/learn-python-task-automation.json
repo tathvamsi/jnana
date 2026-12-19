@@ -1,0 +1,24 @@
+{
+  "id": "learn-python-task-automation",
+  "title": "Project: Task automation tool",
+  "kind": "project",
+  "summary": "Create a small repeatable tool that organises files and records a clear activity report.",
+  "lessons": [
+    "learn-python-task-automation-1",
+    "learn-python-task-automation-2",
+    "learn-python-task-automation-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/learn-python-task-automation",
+  "stage": "advanced",
+  "learningObjectives": [
+    "Create a small repeatable tool that organises files and records a clear activity report.",
+    "Apply imports, modules, main guard to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Task automation tool",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Watch mutability, exception scope, external input, hidden side effects, and assumptions that async removes risk."
+}

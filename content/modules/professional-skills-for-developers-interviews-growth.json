@@ -1,0 +1,23 @@
+{
+  "id": "professional-skills-for-developers-interviews-growth",
+  "title": "Practice: Interviews and growth",
+  "kind": "practice",
+  "summary": "Practice explaining your work, reasoning through unfamiliar tasks, and planning the next learning step.",
+  "lessons": [
+    "professional-skills-for-developers-interviews-growth-1",
+    "professional-skills-for-developers-interviews-growth-2",
+    "professional-skills-for-developers-interviews-growth-3"
+  ],
+  "stage": "advanced",
+  "learningObjectives": [
+    "Practice explaining your work, reasoning through unfamiliar tasks, and planning the next learning step.",
+    "Apply context, action, result to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "Interviews and growth",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data."
+}

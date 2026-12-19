@@ -44,7 +44,7 @@ export function parseProfile(value: unknown): Profile {
 }
 
 type Backend = Pick<Storage, "getItem" | "setItem">;
-export const profileKey = "jnana:profile";
+export const profileKey = "codescrim:profile";
 
 /** A store React can subscribe to. `load` returns the same object until something changes. */
 export function createProfileStore(storage: () => Backend) {

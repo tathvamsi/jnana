@@ -3,7 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 const seed = (page: Page, journey: object) =>
   page.addInitScript((j) => {
     if (window !== window.top) return;
-    if (!localStorage.getItem("jnana:journey")) localStorage.setItem("jnana:journey", JSON.stringify(j));
+    if (!localStorage.getItem("codescrim:journey")) localStorage.setItem("codescrim:journey", JSON.stringify(j));
   }, journey);
 
 test.describe("app shell", () => {
@@ -81,7 +81,7 @@ test.describe("app shell", () => {
   });
 
   test("every section opens a real page", async ({ page }) => {
-    for (const [path, heading] of [["/topics", "Start from a subject"], ["/teams", "Learning together"], ["/docs", "How Jnana works"], ["/support", "Free, and staying free"], ["/ask", "Ask while you learn"], ["/roadmap", "What is planned"], ["/privacy", "Your data stays with you"], ["/terms", "Plain terms"]] as const) {
+    for (const [path, heading] of [["/topics", "Start from a subject"], ["/teams", "Learning together"], ["/docs", "How CodeScrim works"], ["/support", "Free, and staying free"], ["/ask", "Ask while you learn"], ["/roadmap", "What is planned"], ["/privacy", "Your data stays with you"], ["/terms", "Plain terms"]] as const) {
       await page.goto(path);
       await expect(page.getByRole("heading", { level: 1, name: heading })).toBeVisible();
     }
@@ -131,7 +131,7 @@ test.describe("lesson splash and workspace", () => {
     await splash.getByRole("button", { name: "Start lesson" }).click();
     await expect(splash).toBeHidden();
     await expect(page.getByRole("button", { name: "Pause" })).toBeVisible();
-    const journey = await page.evaluate(() => JSON.parse(localStorage.getItem("jnana:journey")!));
+    const journey = await page.evaluate(() => JSON.parse(localStorage.getItem("codescrim:journey")!));
     expect(journey.lessons["js-variables"]).toBe("started");
   });
 

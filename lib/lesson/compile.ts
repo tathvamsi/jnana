@@ -22,6 +22,8 @@ export const TIMING = {
   indentFactor: 0.3,
   /** Pause between two actions of a beat. */
   gapMs: 250,
+  /** Keep scene changes close to the narration, even for older generated scripts. */
+  maxBeatTransitionPauseMs: 250,
   /** The pointer takes this long to glide to its target. */
   glideMs: 400,
   /** How long a highlight stays when it has no length of its own. */
@@ -111,7 +113,9 @@ export function compile(
       free = end + TIMING.gapMs;
     }
 
-    now = Math.max(speechEnd, busyUntil) + beat.pauseAfterMs;
+    // Older scripts may contain 700–1200ms pauses after every beat. Those
+    // pauses accumulate into conspicuous blank gaps between video frames.
+    now = Math.max(speechEnd, busyUntil) + Math.min(beat.pauseAfterMs, TIMING.maxBeatTransitionPauseMs);
 
     /** Emits the events of one action starting at `begin`. Returns when it is over. */
     function perform(action: Action, begin: number): number {
@@ -218,6 +222,7 @@ export function compile(
   const last = events.at(-1)?.atMs ?? 0;
   return {
     lessonId: script.id,
+    language: script.language,
     durationMs: Math.max(now, last),
     files: script.files.map((f) => ({ ...f })),
     previewOpenAtStart: !usesPreviewCues,

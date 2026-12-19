@@ -1,0 +1,23 @@
+{
+  "id": "professional-skills-for-developers-job-search-interviews",
+  "title": "Practice: Job search, interviews, and growth plan",
+  "kind": "practice",
+  "summary": "Prepare credible application materials and practice technical, behavioral, and team conversations.",
+  "stage": "job-ready",
+  "learningObjectives": [
+    "Prepare credible application materials and practice technical, behavioral, and team conversations.",
+    "Apply scope, action, outcome to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the advanced stage and be comfortable working with tests, tools, and documentation."
+  ],
+  "portfolioArtifact": "Tailored resume, project narrative, and mock interview reflection",
+  "assessment": "The learner completes the task, handles a boundary case, and explains the result.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data.",
+  "lessons": [
+    "professional-skills-for-developers-job-search-interviews-1",
+    "professional-skills-for-developers-job-search-interviews-2",
+    "professional-skills-for-developers-job-search-interviews-3"
+  ]
+}

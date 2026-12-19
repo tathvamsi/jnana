@@ -7,7 +7,7 @@ import type { Files } from "@/lib/lesson/edits";
 import type { ChallengeTest } from "@/lib/lesson/script";
 import { buildPreview } from "./preview";
 
-export const CHECK_SOURCE = "jnana-check";
+export const CHECK_SOURCE = "codescrim-check";
 export const TIMEOUT_MS = 3000;
 /** Time for the learner's timers to finish after the page has loaded. */
 const SETTLE_MS = 100;

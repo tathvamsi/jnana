@@ -1,0 +1,24 @@
+{
+  "id": "professional-skills-for-developers-project-case-study",
+  "title": "Project: Explain a project clearly",
+  "kind": "project",
+  "summary": "Turn a project into a concise case study with a problem, decisions, trade-offs, and outcome.",
+  "lessons": [
+    "professional-skills-for-developers-project-case-study-1",
+    "professional-skills-for-developers-project-case-study-2",
+    "professional-skills-for-developers-project-case-study-3"
+  ],
+  "projectDemoUrl": "https://codescrim.example/demos/professional-skills-for-developers-project-case-study",
+  "stage": "intermediate",
+  "learningObjectives": [
+    "Turn a project into a concise case study with a problem, decisions, trade-offs, and outcome.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "Complete the beginner stage and be comfortable editing, running, and testing small programs."
+  ],
+  "portfolioArtifact": "Explain a project clearly",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Communicate context, evidence, impact, and next actions; do not invent outcomes or expose sensitive data."
+}

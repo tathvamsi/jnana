@@ -1,0 +1,23 @@
+{
+  "id": "learn-cpp-standard-library-testing",
+  "title": "Practice: standard library and testing",
+  "kind": "practice",
+  "summary": "Use standard algorithms, handle invalid input, and test important cases.",
+  "lessons": [
+    "learn-cpp-standard-library-testing-1",
+    "learn-cpp-standard-library-testing-2",
+    "learn-cpp-standard-library-testing-3"
+  ],
+  "stage": "advanced",
+  "learningObjectives": [
+    "Use standard algorithms, handle invalid input, and test important cases.",
+    "Apply algorithms, lambdas, iterators to a realistic task.",
+    "Explain the design choice and prove behavior with a focused check."
+  ],
+  "prerequisites": [
+    "Complete the foundations and intermediate stages; be able to build and debug a small application."
+  ],
+  "portfolioArtifact": "standard library and testing",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics."
+}

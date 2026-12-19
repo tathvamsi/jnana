@@ -12,7 +12,7 @@ import { search, type SearchItem, type SearchKind } from "@/lib/learn/search";
 const KIND: Record<SearchKind, string> = { course: "Course", lesson: "Lesson", topic: "Topic", page: "Page" };
 type Result = { id: string; label: string; item: SearchItem };
 
-/** Ctrl/Cmd+K: find a course, lesson, topic or page and open it. Ranking is Jnana's own (lib/learn/search). */
+/** Ctrl/Cmd+K: find a course, lesson, topic or page and open it. Ranking is CodeScrim's own (lib/learn/search). */
 export function CommandPalette({ items, open, onClose }: { items: SearchItem[]; open: boolean; onClose: () => void }) {
   const router = useRouter();
   const source = useMemo(

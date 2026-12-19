@@ -4,15 +4,16 @@ import Link from "next/link";
 import { createContext, useCallback, useContext, useSyncExternalStore, type ReactNode } from "react";
 import { LinkProvider } from "@astryxdesign/core/Link";
 import { Theme } from "@astryxdesign/core/theme";
-import { nilaTheme } from "../themes/nila";
+import { signalTheme } from "../themes/signal";
 
 export type ThemeChoice = "light" | "dark" | "system";
-const KEY = "jnana-theme";
+const KEY = "codescrim-theme";
 const listeners = new Set<() => void>();
 
 /** The saved choice. Dark is the default; the inline script in the root layout applies it before first paint. */
 function readChoice(): ThemeChoice {
-  const saved = localStorage.getItem(KEY);
+  // "jnana-theme" is the pre-rename key, kept as a fallback for saved choices.
+  const saved = localStorage.getItem(KEY) ?? localStorage.getItem("jnana-theme");
   return saved === "light" || saved === "system" ? saved : "dark";
 }
 
@@ -51,7 +52,7 @@ export function Providers({ children }: { children: ReactNode }) {
 
   return (
     <ThemeChoiceContext.Provider value={{ choice, setChoice }}>
-      <Theme theme={nilaTheme} mode={mode}>
+      <Theme theme={signalTheme} mode={mode}>
         <LinkProvider component={Link}>{children}</LinkProvider>
       </Theme>
     </ThemeChoiceContext.Provider>

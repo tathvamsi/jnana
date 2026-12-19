@@ -1,0 +1,23 @@
+{
+  "id": "learn-cpp-conditions-functions",
+  "title": "Practice: conditions and functions",
+  "kind": "practice",
+  "summary": "Build fluency with branching, loops, and small reusable functions.",
+  "lessons": [
+    "learn-cpp-conditions-functions-1",
+    "learn-cpp-conditions-functions-2",
+    "learn-cpp-conditions-functions-3"
+  ],
+  "stage": "beginner",
+  "learningObjectives": [
+    "Build fluency with branching, loops, and small reusable functions.",
+    "Complete the task and explain the main design choices.",
+    "Verify normal behavior and one boundary or failure case."
+  ],
+  "prerequisites": [
+    "No programming experience required."
+  ],
+  "portfolioArtifact": "conditions and functions",
+  "assessment": "Demonstrate the task, verify a boundary case, and explain one trade-off.",
+  "commonMistake": "Avoid unclear ownership, accidental copies, unnecessary inheritance, and unmeasured complexity; use RAII and clear value semantics."
+}
